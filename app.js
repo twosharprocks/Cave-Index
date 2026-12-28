@@ -123,8 +123,8 @@ function openRecord(x){
  if(!x){$('entry').innerHTML='<h2 id="title">Record unavailable</h2><p>This entry may have been renamed or removed.</p>';return}
  document.title=x.n+' · CaveIndex';
  const browse=x.p.map((v,i)=>countries.includes(x.p[0])&&(!i||sites.some(z=>z.p[0]===x.p[0]&&z.p.slice(1).includes(v)))?'<a class="pill" href="'+esc(href(i?{country:x.p[0],region:v}:{country:v}))+'">'+esc(v)+' →</a>':'').join('');
- const db=x.a.cavedb;
- const more=typeof db==='string'&&/^https?:\/\//i.test(db)?'<a href="'+esc(db)+'" target="_blank" rel="noopener">CaveDB ↗</a>':'';
+ const db=x.a.external_record;
+ const more=typeof db==='string'&&/^https?:\/\//i.test(db)?'<a href="'+esc(db)+'" target="_blank" rel="noopener noreferrer">Related record ↗</a>':'';
  $('entry').innerHTML='<div class="eyebrow">'+esc(x.f)+(x.u?' · Updated '+esc(x.u):'')+'</div><h2 id="title">'+esc(x.title||x.n)+'</h2><div class="geo">'+browse+'</div><div id="jump"></div><div id="notes">'+x.b+'</div><div class="source"><a href="'+esc(remote(x))+'" target="_blank" rel="noopener">Public record on GitHub ↗</a>'+more+'<p>Reference only. A listing does not establish access, safety or permission to enter.</p></div>';
  styleRecord(x);
  for(const a of $('notes').querySelectorAll('a[href]'))if(a.protocol==='https:'||a.protocol==='http:'){a.target='_blank';a.rel='noopener noreferrer'}
