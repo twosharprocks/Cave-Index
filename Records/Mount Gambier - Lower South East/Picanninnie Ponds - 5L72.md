@@ -31,7 +31,7 @@ family: "Bad"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/c1879d03-ef2d-4973-886b-2d991e600c55.html"
+external_record: "https://app.cavedb.net/share/c1879d03-ef2d-4973-886b-2d991e600c55.html"
 tags:
   - caving
 status: seed

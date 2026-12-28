@@ -15,7 +15,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 tourism_potential: "Medium"
 source: "Darren Mitchell"
-cavedb: "https://app.cavedb.net/share/2706e0de-d89c-4f6e-a44d-d9ee93cc3383.html"
+external_record: "https://app.cavedb.net/share/2706e0de-d89c-4f6e-a44d-d9ee93cc3383.html"
 tags:
   - caving
 status: seed

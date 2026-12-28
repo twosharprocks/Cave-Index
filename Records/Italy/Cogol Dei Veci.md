@@ -11,7 +11,7 @@ longitude: 11.668586000000005
 altitude: "188 m"
 goes_to_water: "Yes"
 source: "Cave Atlas"
-cavedb: "https://app.cavedb.net/share/bfaed176-b0b3-48bb-8d8b-270c5a7e2f7c.html"
+external_record: "https://app.cavedb.net/share/bfaed176-b0b3-48bb-8d8b-270c5a7e2f7c.html"
 tags:
   - caving
 status: seed

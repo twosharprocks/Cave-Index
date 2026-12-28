@@ -9,7 +9,7 @@ address: "31, Ehret St, Mount Gambier, South Australia, AUS, 5290"
 latitude: -37.821752000000004
 longitude: 140.77007300000002
 altitude: "44 m"
-cavedb: "https://app.cavedb.net/share/6003fca7-e5c2-48f2-92a7-fdcef5ddea21.html"
+external_record: "https://app.cavedb.net/share/6003fca7-e5c2-48f2-92a7-fdcef5ddea21.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "River Fire Ln, Glenelg Shire, Victoria, AUS, 3304"
 latitude: -38.010769
 longitude: 141.08767
 altitude: "15 m"
-cavedb: "https://app.cavedb.net/share/50aaa175-d560-4b49-94dc-919754ac75c5.html"
+external_record: "https://app.cavedb.net/share/50aaa175-d560-4b49-94dc-919754ac75c5.html"
 tags:
   - caving
 status: seed

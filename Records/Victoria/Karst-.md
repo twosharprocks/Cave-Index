@@ -9,7 +9,7 @@ address: "8352-8074, A1, Glenelg Shire, Victoria, AUS, 3304"
 latitude: -37.863392
 longitude: 141.057758
 altitude: "66 m"
-cavedb: "https://app.cavedb.net/share/26f5a872-a15d-47d3-a4e8-9ac19b12d738.html"
+external_record: "https://app.cavedb.net/share/26f5a872-a15d-47d3-a4e8-9ac19b12d738.html"
 tags:
   - caving
 status: seed

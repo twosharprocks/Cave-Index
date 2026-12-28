@@ -8,7 +8,7 @@ address: "1996, MO-64, Windyville, Missouri, USA, 65783"
 latitude: 37.73652920241756
 longitude: -92.86215841770172
 altitude: "257 m"
-cavedb: "https://app.cavedb.net/share/499a3724-70a5-481b-8556-4730703d3810.html"
+external_record: "https://app.cavedb.net/share/499a3724-70a5-481b-8556-4730703d3810.html"
 tags:
   - caving
 status: seed

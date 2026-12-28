@@ -10,7 +10,7 @@ address: "Buchan-Orbost Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.50186200000002
 longitude: 148.21530600000006
 altitude: "75 m"
-cavedb: "https://app.cavedb.net/share/5643fdcb-728a-43e8-b25a-807fd88a56d3.html"
+external_record: "https://app.cavedb.net/share/5643fdcb-728a-43e8-b25a-807fd88a56d3.html"
 tags:
   - caving
 status: seed

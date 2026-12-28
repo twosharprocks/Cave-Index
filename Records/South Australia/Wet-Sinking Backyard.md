@@ -10,7 +10,7 @@ latitude: -37.82240100000001
 longitude: 140.77545899999996
 altitude: "48 m"
 source: "Vicki Taylor via coworker"
-cavedb: "https://app.cavedb.net/share/ba9a936e-8cec-4a8d-b2d5-1e9c83023644.html"
+external_record: "https://app.cavedb.net/share/ba9a936e-8cec-4a8d-b2d5-1e9c83023644.html"
 tags:
   - caving
 status: seed

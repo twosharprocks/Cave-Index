@@ -10,7 +10,7 @@ latitude: 45.30029000000002
 longitude: -66.05054999999999
 altitude: "48 m"
 source: "Trailpeak.com"
-cavedb: "https://app.cavedb.net/share/af9c6f2f-0372-44bf-8947-f26116a139b2.html"
+external_record: "https://app.cavedb.net/share/af9c6f2f-0372-44bf-8947-f26116a139b2.html"
 tags:
   - caving
 status: seed

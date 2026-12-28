@@ -9,7 +9,7 @@ address: "Wye, South Australia, AUS, 5291"
 latitude: -38.04881799999998
 longitude: 140.94365700000003
 altitude: "3 m"
-cavedb: "https://app.cavedb.net/share/58910d1a-630f-4b2c-87f9-977cb347064a.html"
+external_record: "https://app.cavedb.net/share/58910d1a-630f-4b2c-87f9-977cb347064a.html"
 tags:
   - caving
 status: seed

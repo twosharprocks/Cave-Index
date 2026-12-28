@@ -20,7 +20,7 @@ goes_to_water: "Yes"
 rating: CDAA Deep Cavern, TDI Cavern
 cave_rating: "Basic"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/dd808d5c-4558-4356-94b8-bc6c6ab5f28a.html"
+external_record: "https://app.cavedb.net/share/dd808d5c-4558-4356-94b8-bc6c6ab5f28a.html"
 tags:
   - caving
 status: seed

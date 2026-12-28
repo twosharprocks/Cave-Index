@@ -12,7 +12,7 @@ altitude: "23 m"
 vertical_access: "No"
 goes_to_water: "No"
 source: "Sites around Mt Gambier"
-cavedb: "https://app.cavedb.net/share/5c7dfda3-1802-46d3-bf9d-cb9ef4d36ca7.html"
+external_record: "https://app.cavedb.net/share/5c7dfda3-1802-46d3-bf9d-cb9ef4d36ca7.html"
 tags:
   - caving
 status: seed

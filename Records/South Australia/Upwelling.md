@@ -9,7 +9,7 @@ address: "Piccaninnie Ponds Rd, Wye, South Australia, AUS, 5291"
 latitude: -38.049346000000014
 longitude: 140.944837
 altitude: "4 m"
-cavedb: "https://app.cavedb.net/share/306e37c1-77a1-4184-b1e0-39bd940e094f.html"
+external_record: "https://app.cavedb.net/share/306e37c1-77a1-4184-b1e0-39bd940e094f.html"
 tags:
   - caving
 status: seed

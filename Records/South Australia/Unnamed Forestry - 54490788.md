@@ -13,7 +13,7 @@ vertical_access: "No"
 goes_to_water: "No"
 disabled_access_potential: "Low"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/54490788-76d4-4b92-b4b0-48ef291f35d1.html"
+external_record: "https://app.cavedb.net/share/54490788-76d4-4b92-b4b0-48ef291f35d1.html"
 tags:
   - caving
 status: seed

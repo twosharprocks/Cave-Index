@@ -15,7 +15,7 @@ cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/77c51b26-4814-4a9c-a813-c8e5d258cefc.html"
+external_record: "https://app.cavedb.net/share/77c51b26-4814-4a9c-a813-c8e5d258cefc.html"
 tags:
   - caving
 status: seed

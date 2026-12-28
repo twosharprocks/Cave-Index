@@ -9,7 +9,7 @@ address: "Megaw Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.792304
 longitude: 140.635085
 altitude: "59 m"
-cavedb: "https://app.cavedb.net/share/9662e4f2-cc49-4ea8-b65e-12f310a106f5.html"
+external_record: "https://app.cavedb.net/share/9662e4f2-cc49-4ea8-b65e-12f310a106f5.html"
 tags:
   - caving
 status: seed

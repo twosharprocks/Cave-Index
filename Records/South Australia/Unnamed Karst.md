@@ -8,7 +8,7 @@ address: "372, Atkin Rd, The District Council of Grant, South Australia, AUS, 52
 latitude: -37.894469000000015
 longitude: 140.601724
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/ff233577-e9c1-4966-9abc-53b0ea0b6361.html"
+external_record: "https://app.cavedb.net/share/ff233577-e9c1-4966-9abc-53b0ea0b6361.html"
 tags:
   - caving
 status: seed

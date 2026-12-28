@@ -10,7 +10,7 @@ address: "Jl. Poros Wamengkoli, Buton Regency, South East Sulawesi, IDN, 93763"
 latitude: -5.422808
 longitude: 122.589508
 altitude: "14 m"
-cavedb: "https://app.cavedb.net/share/bf61e173-116d-423b-b4a2-b9cb3cb5c681.html"
+external_record: "https://app.cavedb.net/share/bf61e173-116d-423b-b4a2-b9cb3cb5c681.html"
 tags:
   - caving
 status: seed

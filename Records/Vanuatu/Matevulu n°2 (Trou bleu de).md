@@ -11,7 +11,7 @@ address: "South East Santo, Sanma Province, VUT"
 latitude: -15.377499999999998
 longitude: 167.17416666666668
 altitude: "19 m"
-cavedb: "https://app.cavedb.net/share/cb85f055-2242-4cad-bec9-7dea99fbb6bb.html"
+external_record: "https://app.cavedb.net/share/cb85f055-2242-4cad-bec9-7dea99fbb6bb.html"
 tags:
   - caving
 status: seed

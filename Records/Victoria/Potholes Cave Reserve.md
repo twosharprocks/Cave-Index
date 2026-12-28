@@ -9,7 +9,7 @@ address: "800, Gelantipy Rd, East Gippsland Shire, Victoria, AUS, 3885"
 latitude: -37.440045999999995
 longitude: 148.19588899999997
 altitude: "285 m"
-cavedb: "https://app.cavedb.net/share/fcda00ee-cb52-4ca3-80c6-4f7187b1f8b8.html"
+external_record: "https://app.cavedb.net/share/fcda00ee-cb52-4ca3-80c6-4f7187b1f8b8.html"
 tags:
   - caving
 status: seed

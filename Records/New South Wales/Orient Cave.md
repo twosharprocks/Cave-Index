@@ -15,7 +15,7 @@ tourism_potential: ["Medium — National Parks NSW entry", "High — GoogleMaps 
 source:
   - "National Parks NSW"
   - "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/06edb68f-b929-433e-994d-82d4ed5674e3.html"
+external_record: "https://app.cavedb.net/share/06edb68f-b929-433e-994d-82d4ed5674e3.html"
 tags:
   - caving
 status: seed

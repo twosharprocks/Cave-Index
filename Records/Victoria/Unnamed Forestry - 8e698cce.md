@@ -9,7 +9,7 @@ address: "Border Rd, Poolaijelo, Victoria, AUS, 3312"
 latitude: -37.199915000000004
 longitude: 140.97011199999997
 altitude: "115 m"
-cavedb: "https://app.cavedb.net/share/8e698cce-7d95-4610-9d6e-3418e11fb55f.html"
+external_record: "https://app.cavedb.net/share/8e698cce-7d95-4610-9d6e-3418e11fb55f.html"
 tags:
   - caving
 status: seed

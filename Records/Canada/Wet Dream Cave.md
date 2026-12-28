@@ -30,7 +30,7 @@ has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/6b453630-a420-42bf-ab95-8c97c8d08c6d.html"
+external_record: "https://app.cavedb.net/share/6b453630-a420-42bf-ab95-8c97c8d08c6d.html"
 tags:
   - caving
 status: seed

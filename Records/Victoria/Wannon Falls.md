@@ -20,7 +20,7 @@ has_phone: "Yes"
 family: "Ok"
 tourism_potential: "Medium"
 source: "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/8bbf6004-2c51-4c28-9066-b7abe2d7198a.html"
+external_record: "https://app.cavedb.net/share/8bbf6004-2c51-4c28-9066-b7abe2d7198a.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ access_and_warnings: "Access through CEGSA, notify cave owner on arrival, depart
 vertical_access: "No"
 goes_to_water: "No"
 source: "CEGSA"
-cavedb: "https://app.cavedb.net/share/7b2133ec-b68f-4ab3-b462-b3b5ef630d9d.html"
+external_record: "https://app.cavedb.net/share/7b2133ec-b68f-4ab3-b462-b3b5ef630d9d.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Muilwaree Cave Trak, [[Wombeyan Caves]], New South Wales, AUS, 2580"
 latitude: -34.30970300000001
 longitude: 149.965959
 altitude: "635 m"
-cavedb: "https://app.cavedb.net/share/032accc5-505d-4f78-a716-38bc2fbed81d.html"
+external_record: "https://app.cavedb.net/share/032accc5-505d-4f78-a716-38bc2fbed81d.html"
 tags:
   - caving
 status: seed

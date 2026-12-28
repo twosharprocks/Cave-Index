@@ -9,7 +9,7 @@ address: "Madura, Western Australia, AUS, 6443"
 latitude: -31.94518099999999
 longitude: 126.879365
 altitude: "100 m"
-cavedb: "https://app.cavedb.net/share/3ee416d2-8f43-4ec5-9ca1-cc9e58ed2223.html"
+external_record: "https://app.cavedb.net/share/3ee416d2-8f43-4ec5-9ca1-cc9e58ed2223.html"
 tags:
   - caving
 status: seed

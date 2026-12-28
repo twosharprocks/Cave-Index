@@ -10,7 +10,7 @@ latitude: -37.21786399999999
 longitude: 140.94892000000004
 altitude: "106 m"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/b8120083-6708-4dbe-8a2b-9b1d7fd3e28a.html"
+external_record: "https://app.cavedb.net/share/b8120083-6708-4dbe-8a2b-9b1d7fd3e28a.html"
 tags:
   - caving
 status: seed

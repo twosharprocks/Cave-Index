@@ -14,7 +14,7 @@ goes_to_water: "Yes"
 rating: TDI Cavern
 cave_rating: "Basic"
 water_type: "Fresh"
-cavedb: https://app.cavedb.net/share/cf41afc6-41a9-426b-b4db-c2f17bdaf8f1.html
+external_record: https://app.cavedb.net/share/cf41afc6-41a9-426b-b4db-c2f17bdaf8f1.html
 tags:
   - caving
 status: seed

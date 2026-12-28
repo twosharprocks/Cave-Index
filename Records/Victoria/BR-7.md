@@ -9,7 +9,7 @@ address: "86, Telegraph Rd, Portland West, Victoria, AUS, 3305"
 latitude: -38.341252
 longitude: 141.49055999999996
 altitude: "71 m"
-cavedb: "https://app.cavedb.net/share/77a9f0a8-0b51-471a-869f-8cf1e3712ed2.html"
+external_record: "https://app.cavedb.net/share/77a9f0a8-0b51-471a-869f-8cf1e3712ed2.html"
 tags:
   - caving
 status: seed

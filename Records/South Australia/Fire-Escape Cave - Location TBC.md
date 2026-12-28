@@ -13,7 +13,7 @@ altitude: "5 m"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
 source: "LSECR"
-cavedb: "https://app.cavedb.net/share/9875aaaa-eaa6-4921-bf2b-b37ecb0626b4.html"
+external_record: "https://app.cavedb.net/share/9875aaaa-eaa6-4921-bf2b-b37ecb0626b4.html"
 tags:
   - caving
 status: seed

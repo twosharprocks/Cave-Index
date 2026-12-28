@@ -11,7 +11,7 @@ longitude: 167.05921999999998
 altitude: "13 m"
 goes_to_water: "Yes"
 water_type: "Salt"
-cavedb: "https://app.cavedb.net/share/e4e3475a-f9ee-4b4c-a482-ebca1dcf9780.html"
+external_record: "https://app.cavedb.net/share/e4e3475a-f9ee-4b4c-a482-ebca1dcf9780.html"
 tags:
   - caving
 status: seed

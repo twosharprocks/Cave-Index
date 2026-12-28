@@ -13,7 +13,7 @@ altitude: "19 m"
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "Google Earth"
-cavedb: "https://app.cavedb.net/share/e52f7f69-3507-46ef-8d8b-3a9b1617672d.html"
+external_record: "https://app.cavedb.net/share/e52f7f69-3507-46ef-8d8b-3a9b1617672d.html"
 tags:
   - caving
 status: seed

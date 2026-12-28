@@ -29,7 +29,7 @@ maximum_depth: "8 m"
 tourism_potential: "High"
 disabled_access_potential: "High"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/6d271bdf-043b-4b80-a53d-3616fe4e1db7.html"
+external_record: "https://app.cavedb.net/share/6d271bdf-043b-4b80-a53d-3616fe4e1db7.html"
 tags:
   - caving
 status: seed

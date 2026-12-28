@@ -9,7 +9,7 @@ address: "Monbulla, South Australia, AUS, 5277"
 latitude: -37.39348100000001
 longitude: 140.698035
 altitude: "64 m"
-cavedb: "https://app.cavedb.net/share/c7ecee12-643e-4202-9627-8fd409c97b57.html"
+external_record: "https://app.cavedb.net/share/c7ecee12-643e-4202-9627-8fd409c97b57.html"
 tags:
   - caving
 status: seed

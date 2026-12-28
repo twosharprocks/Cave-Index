@@ -16,7 +16,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 water_type: "Fresh"
 maximum_depth: "23 m"
-cavedb: https://app.cavedb.net/share/9fcfdcdb-e12e-4c39-a436-d51a18eddfdf.html
+external_record: https://app.cavedb.net/share/9fcfdcdb-e12e-4c39-a436-d51a18eddfdf.html
 tags:
   - caving
 status: seed

@@ -16,7 +16,7 @@ exploration_potential: "Medium"
 goes_to_water: "No"
 tourism_potential: "High"
 source: "ASF"
-cavedb: "https://app.cavedb.net/share/36f5b4ea-b313-467b-8baa-1ef6f92665ac.html"
+external_record: "https://app.cavedb.net/share/36f5b4ea-b313-467b-8baa-1ef6f92665ac.html"
 tags:
   - caving
 status: seed

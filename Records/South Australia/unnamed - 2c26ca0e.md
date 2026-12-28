@@ -12,7 +12,7 @@ longitude: 140.93765712999993
 altitude: "74 m"
 access_and_warnings: "Forestry"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/2c26ca0e-e75c-483c-bdd6-343332c7deb6.html"
+external_record: "https://app.cavedb.net/share/2c26ca0e-e75c-483c-bdd6-343332c7deb6.html"
 tags:
   - caving
 status: seed

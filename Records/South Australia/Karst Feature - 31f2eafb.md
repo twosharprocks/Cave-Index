@@ -8,7 +8,7 @@ address: "Kerrs Ln, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.97211300000001
 longitude: 140.653363
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/31f2eafb-7844-4380-b414-451f5db474de.html"
+external_record: "https://app.cavedb.net/share/31f2eafb-7844-4380-b414-451f5db474de.html"
 tags:
   - caving
 status: seed

@@ -17,7 +17,7 @@ rating: CDAA Deep Cavern, TDI Cavern
 cave_rating: "Basic"
 tourism_potential: "Medium"
 source: "Bob"
-cavedb: "https://app.cavedb.net/share/726e4be2-a966-4165-94ca-422fc8c3a3d3.html"
+external_record: "https://app.cavedb.net/share/726e4be2-a966-4165-94ca-422fc8c3a3d3.html"
 tags:
   - caving
 status: seed

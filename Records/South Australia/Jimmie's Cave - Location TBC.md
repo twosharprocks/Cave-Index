@@ -9,7 +9,7 @@ address: "Yalata, South Australia, AUS, 5690"
 latitude: -31.315606000000002
 longitude: 131.04293699999994
 altitude: "63 m"
-cavedb: "https://app.cavedb.net/share/da6fdb80-be98-460a-b6a8-15719a26ea96.html"
+external_record: "https://app.cavedb.net/share/da6fdb80-be98-460a-b6a8-15719a26ea96.html"
 tags:
   - caving
 status: seed

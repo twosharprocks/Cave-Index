@@ -12,7 +12,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/015cc578-b251-4d72-8f21-2accd234edbc.html"
+external_record: "https://app.cavedb.net/share/015cc578-b251-4d72-8f21-2accd234edbc.html"
 tags:
   - caving
 status: seed

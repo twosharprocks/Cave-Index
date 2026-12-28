@@ -17,7 +17,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Low"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/ae2da9ae-6d45-4c09-a7b8-d2c8fb831263.html"
+external_record: "https://app.cavedb.net/share/ae2da9ae-6d45-4c09-a7b8-d2c8fb831263.html"
 tags:
   - caving
 status: seed

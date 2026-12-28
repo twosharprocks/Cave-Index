@@ -9,7 +9,7 @@ address: "Great South Road Trl, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.811229999999995
 longitude: 150.01238999999998
 altitude: "551 m"
-cavedb: "https://app.cavedb.net/share/9450e16a-680a-4370-a6d9-3c80bb7636fc.html"
+external_record: "https://app.cavedb.net/share/9450e16a-680a-4370-a6d9-3c80bb7636fc.html"
 tags:
   - caving
 status: seed

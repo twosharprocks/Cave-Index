@@ -16,7 +16,7 @@ rating: TDI Cavern
 cave_rating: "Basic"
 tidal: "No"
 maximum_depth: "20 m"
-cavedb: https://app.cavedb.net/share/7a670b5e-9648-4f9e-ac0a-8a4936d4f16d.html
+external_record: https://app.cavedb.net/share/7a670b5e-9648-4f9e-ac0a-8a4936d4f16d.html
 tags:
   - caving
 status: seed

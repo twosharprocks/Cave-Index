@@ -9,7 +9,7 @@ address: "4464, Main South Rd, Sellicks Hill, South Australia, AUS, 5174"
 latitude: -35.37003099999998
 longitude: 138.455506
 altitude: "251 m"
-cavedb: "https://app.cavedb.net/share/32e12299-4d1c-44bb-bfaa-e10de8d41d28.html"
+external_record: "https://app.cavedb.net/share/32e12299-4d1c-44bb-bfaa-e10de8d41d28.html"
 tags:
   - caving
 status: seed

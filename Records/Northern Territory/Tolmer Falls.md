@@ -13,7 +13,7 @@ vertical_access: "No"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/587b5f2d-7885-4df8-8f43-cffb2801a679.html"
+external_record: "https://app.cavedb.net/share/587b5f2d-7885-4df8-8f43-cffb2801a679.html"
 tags:
   - caving
 status: seed

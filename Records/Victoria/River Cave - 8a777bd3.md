@@ -10,7 +10,7 @@ latitude: -38.33584999999999
 longitude: 141.49577399999998
 altitude: "72 m"
 source: "ResearchGate"
-cavedb: "https://app.cavedb.net/share/8a777bd3-5a92-4ec3-bb4b-c0f807b74eea.html"
+external_record: "https://app.cavedb.net/share/8a777bd3-5a92-4ec3-bb4b-c0f807b74eea.html"
 tags:
   - caving
 status: seed

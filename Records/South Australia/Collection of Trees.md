@@ -11,7 +11,7 @@ longitude: 140.507203
 altitude: "33 m"
 vertical_access: "No"
 goes_to_water: "No"
-cavedb: "https://app.cavedb.net/share/f332e4d3-52e8-4c50-8fa1-6d49e63b06ce.html"
+external_record: "https://app.cavedb.net/share/f332e4d3-52e8-4c50-8fa1-6d49e63b06ce.html"
 tags:
   - caving
 status: seed

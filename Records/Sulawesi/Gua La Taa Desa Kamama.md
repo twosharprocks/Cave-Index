@@ -12,7 +12,7 @@ longitude: 122.638184
 altitude: "28 m"
 vertical_access: "No"
 source: "Google Maps"
-cavedb: "https://app.cavedb.net/share/d71771c2-4cb5-4894-9628-766cb7cdb98d.html"
+external_record: "https://app.cavedb.net/share/d71771c2-4cb5-4894-9628-766cb7cdb98d.html"
 tags:
   - caving
 status: seed

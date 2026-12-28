@@ -9,7 +9,7 @@ address: "Bones Rd, Caveton, South Australia, AUS, 5291"
 latitude: -37.990425000000016
 longitude: 140.822491
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/9c0941bf-37fd-41cb-8120-ed53e6b1185e.html"
+external_record: "https://app.cavedb.net/share/9c0941bf-37fd-41cb-8120-ed53e6b1185e.html"
 tags:
   - caving
 status: seed

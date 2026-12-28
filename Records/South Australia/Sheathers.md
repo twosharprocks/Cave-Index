@@ -23,7 +23,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/c3acbbd0-e313-4bdc-90fb-d1b3646dcd57.html"
+external_record: "https://app.cavedb.net/share/c3acbbd0-e313-4bdc-90fb-d1b3646dcd57.html"
 tags:
   - caving
 status: seed

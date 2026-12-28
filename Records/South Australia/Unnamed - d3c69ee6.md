@@ -9,7 +9,7 @@ address: "Aci Rd, The District Council of Grant, South Australia, AUS, 5291"
 latitude: -38.037611
 longitude: 140.910305
 altitude: "11 m"
-cavedb: "https://app.cavedb.net/share/d3c69ee6-d37f-48c4-a9ec-d523f1814082.html"
+external_record: "https://app.cavedb.net/share/d3c69ee6-d37f-48c4-a9ec-d523f1814082.html"
 tags:
   - caving
 status: seed

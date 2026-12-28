@@ -9,7 +9,7 @@ address: "Shaws Gully Rd, East Gippsland Shire, Victoria, AUS, 3885"
 latitude: -37.44838200000001
 longitude: 148.21376299999997
 altitude: "249 m"
-cavedb: "https://app.cavedb.net/share/bb0aeeaf-4c6c-404f-8994-ad5957823724.html"
+external_record: "https://app.cavedb.net/share/bb0aeeaf-4c6c-404f-8994-ad5957823724.html"
 tags:
   - caving
 status: seed

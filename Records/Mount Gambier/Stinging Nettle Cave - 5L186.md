@@ -27,7 +27,7 @@ disabled_access_potential: "Medium"
 source: "Forestry SA"
 metadata_sources:
   - "maximum_depth: corroborated by the Avalanche Chamber report in Trimix Divers, https://www.trimixdivers.com/trimix5/?p=4939"
-cavedb: "https://app.cavedb.net/share/e7d5edba-07ad-4926-bc66-1b8c79d8eb80.html"
+external_record: "https://app.cavedb.net/share/e7d5edba-07ad-4926-bc66-1b8c79d8eb80.html"
 tags:
   - caving
 status: seed

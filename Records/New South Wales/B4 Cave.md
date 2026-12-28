@@ -9,7 +9,7 @@ address: "Bungonia Gorge Walk, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.801739999999995
 longitude: 150.01873999999998
 altitude: "543 m"
-cavedb: "https://app.cavedb.net/share/a353c7da-457d-42a8-9a3b-33c166216922.html"
+external_record: "https://app.cavedb.net/share/a353c7da-457d-42a8-9a3b-33c166216922.html"
 tags:
   - caving
 status: seed

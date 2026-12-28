@@ -12,7 +12,7 @@ longitude: 115.69140199999993
 altitude: "34 m"
 tourism_potential: "Medium"
 source: "Explore Parks"
-cavedb: "https://app.cavedb.net/share/cffd508a-a6a1-4eb1-8055-6f152f78e931.html"
+external_record: "https://app.cavedb.net/share/cffd508a-a6a1-4eb1-8055-6f152f78e931.html"
 tags:
   - caving
 status: seed

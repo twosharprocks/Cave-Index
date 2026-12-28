@@ -10,7 +10,7 @@ address: "234, Caves District Rd, Joanna, South Australia, AUS, 5271"
 latitude: -37.054547000000014
 longitude: 140.81230900000003
 altitude: "81 m"
-cavedb: "https://app.cavedb.net/share/a87aa91f-c649-433f-b471-e953620781fb.html"
+external_record: "https://app.cavedb.net/share/a87aa91f-c649-433f-b471-e953620781fb.html"
 tags:
   - caving
 status: seed

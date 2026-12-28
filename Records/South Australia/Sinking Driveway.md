@@ -9,7 +9,7 @@ address: "27, Chute St, Mount Gambier, South Australia, AUS, 5290"
 latitude: -37.820989999999995
 longitude: 140.77207499999997
 altitude: "43 m"
-cavedb: "https://app.cavedb.net/share/a93319ed-4032-4d4d-9244-73363b5b13ef.html"
+external_record: "https://app.cavedb.net/share/a93319ed-4032-4d4d-9244-73363b5b13ef.html"
 tags:
   - caving
 status: seed

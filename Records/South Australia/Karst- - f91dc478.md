@@ -8,7 +8,7 @@ address: "265, Peacocks Rd, Eight Mile Creek, South Australia, AUS, 5291"
 latitude: -38.02256299999999
 longitude: 140.79310699999996
 altitude: "8 m"
-cavedb: "https://app.cavedb.net/share/f91dc478-5e90-48cf-86a1-49c4956c54d4.html"
+external_record: "https://app.cavedb.net/share/f91dc478-5e90-48cf-86a1-49c4956c54d4.html"
 tags:
   - caving
 status: seed

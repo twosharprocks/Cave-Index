@@ -11,7 +11,7 @@ latitude: -35.724298000000005
 longitude: 148.48668499999997
 altitude: "960 m"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/ec0bad9b-55c3-4305-ba35-d472a839c797.html"
+external_record: "https://app.cavedb.net/share/ec0bad9b-55c3-4305-ba35-d472a839c797.html"
 tags:
   - caving
 status: seed

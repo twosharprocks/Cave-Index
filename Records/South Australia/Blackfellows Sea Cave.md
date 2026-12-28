@@ -18,7 +18,7 @@ water_type: "Salt"
 tidal: "Yes"
 tourism_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/dc6de8d2-5f71-456d-a1a0-c430fb977341.html"
+external_record: "https://app.cavedb.net/share/dc6de8d2-5f71-456d-a1a0-c430fb977341.html"
 tags:
   - caving
 status: seed

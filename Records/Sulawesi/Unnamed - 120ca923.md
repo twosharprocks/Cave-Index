@@ -10,7 +10,7 @@ address: "North Buton Regency, South East Sulawesi, IDN, 93673"
 latitude: -4.947732
 longitude: 122.94534
 altitude: "41 m"
-cavedb: "https://app.cavedb.net/share/120ca923-8c9e-4984-9a08-76d16f82ffef.html"
+external_record: "https://app.cavedb.net/share/120ca923-8c9e-4984-9a08-76d16f82ffef.html"
 tags:
   - caving
 status: seed

@@ -15,7 +15,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Medium"
 source: "https://exploreparks.dbca.wa.gov.au/site/lake-navarino"
-cavedb: "https://app.cavedb.net/share/c2683375-1302-49e8-b321-24b4e832f987.html"
+external_record: "https://app.cavedb.net/share/c2683375-1302-49e8-b321-24b4e832f987.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ longitude: 126.03812551714987
 altitude: "90 m"
 rating: CDAA Cave, TDI Intro to Cave
 bibliography: "CEGSA (2023), Nullarbor Caves Field Trip Guide, 32nd ASF Conference."
-cavedb: "https://app.cavedb.net/share/41c22713-fcc8-479f-b4f8-fe9a9d9d1234.html"
+external_record: "https://app.cavedb.net/share/41c22713-fcc8-479f-b4f8-fe9a9d9d1234.html"
 tags:
   - caving
 status: seed

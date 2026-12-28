@@ -11,7 +11,7 @@ longitude: 140.47610899999995
 altitude: "94 m"
 exploration_potential: "Medium"
 source: "Discovered - Drone"
-cavedb: "https://app.cavedb.net/share/ba4b3388-af15-4811-8deb-46abd8b34235.html"
+external_record: "https://app.cavedb.net/share/ba4b3388-af15-4811-8deb-46abd8b34235.html"
 tags:
   - caving
 status: seed

@@ -10,7 +10,7 @@ latitude: -37.0411
 longitude: 140.81005099999993
 altitude: "82 m"
 source: "CEGSA"
-cavedb: "https://app.cavedb.net/share/c9cc069d-e074-4e98-8fbb-b95e11087bce.html"
+external_record: "https://app.cavedb.net/share/c9cc069d-e074-4e98-8fbb-b95e11087bce.html"
 tags:
   - caving
 status: seed

@@ -17,7 +17,7 @@ tidal: "No"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "GTFP"
-cavedb: "https://app.cavedb.net/share/874fd416-2f91-4a95-a6ac-b7053dfc4add.html"
+external_record: "https://app.cavedb.net/share/874fd416-2f91-4a95-a6ac-b7053dfc4add.html"
 tags:
   - caving
 status: seed

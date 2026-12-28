@@ -9,7 +9,7 @@ address: "272, Sandhills Rd, Mount Fairy, New South Wales, AUS, 2580"
 latitude: -35.19311063585235
 longitude: 149.60937559604645
 altitude: "725 m"
-cavedb: "https://app.cavedb.net/share/fc722365-f8c6-49b9-95f4-fd23102cf4e7.html"
+external_record: "https://app.cavedb.net/share/fc722365-f8c6-49b9-95f4-fd23102cf4e7.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Soba, Cantabria, ESP, 39808"
 latitude: 43.22896000000003
 longitude: -3.5628699999999753
 altitude: "1067 m"
-cavedb: "https://app.cavedb.net/share/16f344c1-fd56-4ed3-8c50-661d77921271.html"
+external_record: "https://app.cavedb.net/share/16f344c1-fd56-4ed3-8c50-661d77921271.html"
 tags:
   - caving
 status: seed

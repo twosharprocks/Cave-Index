@@ -16,7 +16,7 @@ access_and_warnings: "Public"
 exploration_potential: "Low"
 tourism_potential: "Medium"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/9d390378-f17c-4f7e-896e-d0ae3a0e22ec.html"
+external_record: "https://app.cavedb.net/share/9d390378-f17c-4f7e-896e-d0ae3a0e22ec.html"
 tags:
   - caving
 status: seed

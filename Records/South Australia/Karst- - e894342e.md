@@ -8,7 +8,7 @@ address: "Stock Route Rd S, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.93609599999999
 longitude: 140.68450000000007
 altitude: "18 m"
-cavedb: "https://app.cavedb.net/share/e894342e-38c3-4392-bfb3-02fb6992b733.html"
+external_record: "https://app.cavedb.net/share/e894342e-38c3-4392-bfb3-02fb6992b733.html"
 tags:
   - caving
 status: seed

@@ -17,7 +17,7 @@ cave_rating: "Advanced"
 maximum_depth: "10 m"
 temperature: "32–32 °C"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/4810f45e-bdcd-4f77-a7ea-355619fcf27f.html"
+external_record: "https://app.cavedb.net/share/4810f45e-bdcd-4f77-a7ea-355619fcf27f.html"
 tags:
   - caving
 status: seed

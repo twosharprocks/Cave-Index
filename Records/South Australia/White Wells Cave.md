@@ -12,7 +12,7 @@ altitude: "51 m"
 vertical_access: "Yes"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/232fe0ac-b4d0-4910-93e2-e588c2a253fa.html"
+external_record: "https://app.cavedb.net/share/232fe0ac-b4d0-4910-93e2-e588c2a253fa.html"
 tags:
   - caving
 status: seed

@@ -14,7 +14,7 @@ longitude: -64.67849000000001
 altitude: "73 m"
 tourism_potential: "Medium"
 source: "Trailpeak.com"
-cavedb: "https://app.cavedb.net/share/1d8b3296-79f3-4d95-b9d1-0337dd809e97.html"
+external_record: "https://app.cavedb.net/share/1d8b3296-79f3-4d95-b9d1-0337dd809e97.html"
 tags:
   - caving
 status: seed

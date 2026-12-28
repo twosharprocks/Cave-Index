@@ -18,7 +18,7 @@ water_type: "Salt"
 tidal: "No"
 temperature: "16–19 °C"
 tourism_potential: "Low"
-cavedb: https://app.cavedb.net/share/864d1f22-80b9-46ab-8ba8-366612e72586.html
+external_record: https://app.cavedb.net/share/864d1f22-80b9-46ab-8ba8-366612e72586.html
 tags:
   - caving
 status: seed

@@ -15,7 +15,7 @@ goes_to_water: "Yes"
 tourism_potential: "High"
 disabled_access_potential: "Medium"
 source: "ExploreParks"
-cavedb: "https://app.cavedb.net/share/51c50961-43a1-4e1e-b4c2-268be1f09459.html"
+external_record: "https://app.cavedb.net/share/51c50961-43a1-4e1e-b4c2-268be1f09459.html"
 tags:
   - caving
 status: seed

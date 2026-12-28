@@ -13,7 +13,7 @@ cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "Yes"
-cavedb: "https://app.cavedb.net/share/38da9759-daac-4df0-be95-5993ee05f540.html"
+external_record: "https://app.cavedb.net/share/38da9759-daac-4df0-be95-5993ee05f540.html"
 tags:
   - caving
 status: seed

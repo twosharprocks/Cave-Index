@@ -9,7 +9,7 @@ address: "Wet Caves Rd, Meander Valley Council, Tasmania, AUS, 7304"
 latitude: -41.599864999999994
 longitude: 146.40692
 altitude: "316 m"
-cavedb: "https://app.cavedb.net/share/b4389f15-486c-4c6d-8a52-38456ea1fdf6.html"
+external_record: "https://app.cavedb.net/share/b4389f15-486c-4c6d-8a52-38456ea1fdf6.html"
 tags:
   - caving
 status: seed

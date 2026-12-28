@@ -24,7 +24,7 @@ maximum_depth: "215 m"
 temperature: "10–16 °C"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
-cavedb: "https://app.cavedb.net/share/3eef770d-a38e-49c0-8796-85ef962fd52e.html"
+external_record: "https://app.cavedb.net/share/3eef770d-a38e-49c0-8796-85ef962fd52e.html"
 tags:
   - caving
 status: seed

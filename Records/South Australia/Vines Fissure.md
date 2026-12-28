@@ -19,7 +19,7 @@ cave_rating: "Advanced"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/e6bf627a-a86f-4b90-9a08-8717bb0d3177.html"
+external_record: "https://app.cavedb.net/share/e6bf627a-a86f-4b90-9a08-8717bb0d3177.html"
 tags:
   - caving
 status: seed

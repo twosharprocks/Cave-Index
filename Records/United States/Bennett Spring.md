@@ -13,7 +13,7 @@ access_and_warnings: "Access by Scientific Permit Only"
 vertical_access: "No"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
-cavedb: "https://app.cavedb.net/share/a560c3e3-1728-4ada-8aad-76bc0940d732.html"
+external_record: "https://app.cavedb.net/share/a560c3e3-1728-4ada-8aad-76bc0940d732.html"
 tags:
   - caving
 status: seed

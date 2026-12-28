@@ -37,7 +37,7 @@ disabled_access_potential: "Low"
 source: "Forestry SA"
 metadata_sources:
   - "land_use, visibility: Cave Diving Down Under, https://www.cavediving.net.au/index.php/siteinfo/?site=33"
-cavedb: https://app.cavedb.net/share/4e882f22-006f-4b0b-b618-cf899cd8a5c3.html
+external_record: https://app.cavedb.net/share/4e882f22-006f-4b0b-b618-cf899cd8a5c3.html
 tags:
   - caving
 status: seed

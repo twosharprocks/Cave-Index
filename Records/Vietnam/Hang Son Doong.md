@@ -10,7 +10,7 @@ longitude: 106.144
 altitude: "590 m"
 vertical_access: "Yes"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/6698dbcb-0d9f-4c23-8914-4b47f7419d47.html"
+external_record: "https://app.cavedb.net/share/6698dbcb-0d9f-4c23-8914-4b47f7419d47.html"
 tags:
   - caving
 status: seed

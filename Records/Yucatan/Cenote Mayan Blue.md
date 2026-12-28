@@ -11,7 +11,7 @@ latitude: 20.196741999999972
 longitude: -87.50105200000002
 altitude: "9 m"
 goes_to_water: "Yes"
-cavedb: https://app.cavedb.net/share/3b0dbca8-6ef0-4ca4-8ede-9f4c24bdc5a4.html
+external_record: https://app.cavedb.net/share/3b0dbca8-6ef0-4ca4-8ede-9f4c24bdc5a4.html
 tags:
   - caving
 status: seed

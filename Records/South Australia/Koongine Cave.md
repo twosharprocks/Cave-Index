@@ -17,7 +17,7 @@ altitude: "18 m"
 vertical_access: "No"
 goes_to_water: "No"
 source: "Wikipedia"
-cavedb: "https://app.cavedb.net/share/a58e27cd-16d5-4cfc-b4a1-67f53ea83209.html"
+external_record: "https://app.cavedb.net/share/a58e27cd-16d5-4cfc-b4a1-67f53ea83209.html"
 tags:
   - caving
 status: seed

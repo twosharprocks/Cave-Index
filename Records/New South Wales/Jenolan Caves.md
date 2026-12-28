@@ -16,7 +16,7 @@ exploration_potential: "Medium"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/c3d229e3-729f-4c43-b8a1-53de9ed9ff30.html"
+external_record: "https://app.cavedb.net/share/c3d229e3-729f-4c43-b8a1-53de9ed9ff30.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ altitude: "617 m"
 exploration_potential: "Low"
 goes_to_water: "No"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/85817fd8-824a-4130-9c95-ea9967db6b8c.html"
+external_record: "https://app.cavedb.net/share/85817fd8-824a-4130-9c95-ea9967db6b8c.html"
 tags:
   - caving
 status: seed

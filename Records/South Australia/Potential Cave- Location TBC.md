@@ -16,7 +16,7 @@ has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
 source: "CA"
-cavedb: "https://app.cavedb.net/share/5c42edd6-d813-4a62-82ba-27b013a61e2b.html"
+external_record: "https://app.cavedb.net/share/5c42edd6-d813-4a62-82ba-27b013a61e2b.html"
 tags:
   - caving
 status: seed

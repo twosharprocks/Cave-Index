@@ -17,7 +17,7 @@ rating: TDI Intro to Cave
 cave_rating: "Cave"
 highest_cave_rating: "Advanced"
 maximum_depth: "13 m"
-cavedb: https://app.cavedb.net/share/98588973-3e25-458a-8263-acb9e04b4ce3.html
+external_record: https://app.cavedb.net/share/98588973-3e25-458a-8263-acb9e04b4ce3.html
 tags:
   - caving
 status: seed

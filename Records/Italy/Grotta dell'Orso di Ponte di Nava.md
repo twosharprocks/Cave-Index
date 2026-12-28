@@ -27,7 +27,7 @@ maximum_depth: "18 m"
 parking: "Good"
 has_toilets: "No"
 source: "https://catastogrotte-piemonte.net/caves-view-46.html"
-cavedb: "https://app.cavedb.net/share/8c2264a0-8eab-4798-b65e-b497302f8259.html"
+external_record: "https://app.cavedb.net/share/8c2264a0-8eab-4798-b65e-b497302f8259.html"
 tags:
   - caving
 status: seed

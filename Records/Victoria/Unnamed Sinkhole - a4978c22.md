@@ -9,7 +9,7 @@ address: "Inkpot Rd, Glenelg Shire, Victoria, AUS, 3305"
 latitude: -38.05856
 longitude: 141.296829
 altitude: "91 m"
-cavedb: "https://app.cavedb.net/share/a4978c22-7ee4-4d45-82d8-c06a3d973ef4.html"
+external_record: "https://app.cavedb.net/share/a4978c22-7ee4-4d45-82d8-c06a3d973ef4.html"
 tags:
   - caving
 status: seed

@@ -25,7 +25,7 @@ parking: "Excellent"
 has_phone: "Yes"
 food: "Good"
 family: "Outstanding"
-cavedb: "https://app.cavedb.net/share/606f2520-6832-4456-9d33-4cf424471ff7.html"
+external_record: "https://app.cavedb.net/share/606f2520-6832-4456-9d33-4cf424471ff7.html"
 tags:
   - caving
 status: seed

@@ -27,7 +27,7 @@ tourism_potential: "High"
 disabled_access_potential: "Medium"
 source: "Forestry SA"
 bibliography: "The Pines Research Report, November 2005."
-cavedb: "https://app.cavedb.net/share/5529d2bd-cea1-4b16-853b-6acd272774db.html"
+external_record: "https://app.cavedb.net/share/5529d2bd-cea1-4b16-853b-6acd272774db.html"
 tags:
   - caving
 status: seed

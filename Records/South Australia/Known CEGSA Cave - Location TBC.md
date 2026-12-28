@@ -10,7 +10,7 @@ address: "[[Limestone Cliffs]] Hike, Joanna, South Australia, AUS, 5271"
 latitude: -37.05377200000001
 longitude: 140.80891399999996
 altitude: "78 m"
-cavedb: "https://app.cavedb.net/share/61be8ade-1f21-4d5c-bcbf-d16b90721c32.html"
+external_record: "https://app.cavedb.net/share/61be8ade-1f21-4d5c-bcbf-d16b90721c32.html"
 tags:
   - caving
 status: seed

@@ -31,7 +31,7 @@ has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
 tourism_potential: "Low"
-cavedb: https://app.cavedb.net/share/f27757da-e3b1-4fda-b7b9-c9ad4670bdf9.html
+external_record: https://app.cavedb.net/share/f27757da-e3b1-4fda-b7b9-c9ad4670bdf9.html
 tags:
   - caving
 status: seed

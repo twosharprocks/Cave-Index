@@ -8,7 +8,7 @@ components:
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
 rating: CDAA Cave, TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/6d271bdf-043b-4b80-a53d-3616fe4e1db7.html"
+external_record: "https://app.cavedb.net/share/6d271bdf-043b-4b80-a53d-3616fe4e1db7.html"
 tags:
   - caving
 status: seed

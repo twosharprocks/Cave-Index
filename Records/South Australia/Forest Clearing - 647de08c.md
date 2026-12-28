@@ -15,7 +15,7 @@ has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
 source: "Identified by satellite"
-cavedb: "https://app.cavedb.net/share/647de08c-13dd-4de1-b78a-cc0e9c340663.html"
+external_record: "https://app.cavedb.net/share/647de08c-13dd-4de1-b78a-cc0e9c340663.html"
 tags:
   - caving
 status: seed

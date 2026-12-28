@@ -16,7 +16,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 rating: TDI Full Cave
 cave_rating: "Advanced"
-cavedb: "https://app.cavedb.net/share/5d1d55cc-9320-4de5-9e3d-f6a6e7c5a759.html"
+external_record: "https://app.cavedb.net/share/5d1d55cc-9320-4de5-9e3d-f6a6e7c5a759.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Sisters Rd, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.905028000000016
 longitude: 140.64966100000004
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/ed74f93e-a2fd-4ef2-9db2-9fec44252cc1.html"
+external_record: "https://app.cavedb.net/share/ed74f93e-a2fd-4ef2-9db2-9fec44252cc1.html"
 tags:
   - caving
 status: seed

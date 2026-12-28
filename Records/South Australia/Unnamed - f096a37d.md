@@ -11,7 +11,7 @@ longitude: 140.525528
 altitude: "29 m"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/f096a37d-fdab-44b6-ac4c-2fc37a4e5077.html"
+external_record: "https://app.cavedb.net/share/f096a37d-fdab-44b6-ac4c-2fc37a4e5077.html"
 tags:
   - caving
 status: seed

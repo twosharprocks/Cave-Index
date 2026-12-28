@@ -20,7 +20,7 @@ exploration_potential: "Medium"
 goes_to_water: "No"
 tourism_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/f59b17b5-a516-4423-ab4c-bdab5eab5832.html"
+external_record: "https://app.cavedb.net/share/f59b17b5-a516-4423-ab4c-bdab5eab5832.html"
 tags:
   - caving
 status: seed

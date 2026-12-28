@@ -13,7 +13,7 @@ altitude: "2 m"
 access_and_warnings: "DEW"
 exploration_potential: "High"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/b7cb2544-3de2-4781-938d-e445b1ba882b.html"
+external_record: "https://app.cavedb.net/share/b7cb2544-3de2-4781-938d-e445b1ba882b.html"
 tags:
   - caving
 status: seed

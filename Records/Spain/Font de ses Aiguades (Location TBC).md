@@ -14,7 +14,7 @@ goes_to_water: "Yes"
 rating: TDI Full Cave
 cave_rating: "Advanced"
 source: "diba.cat"
-cavedb: "https://app.cavedb.net/share/8ac71f5e-ff18-4740-b78b-be5829621eb9.html"
+external_record: "https://app.cavedb.net/share/8ac71f5e-ff18-4740-b78b-be5829621eb9.html"
 tags:
   - caving
 status: seed

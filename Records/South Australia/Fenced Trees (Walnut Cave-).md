@@ -8,7 +8,7 @@ address: "Riddoch Hwy, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.93194
 longitude: 140.71781
 altitude: "13 m"
-cavedb: "https://app.cavedb.net/share/6c68a098-9387-4c2d-8fdb-a283ef42f9b3.html"
+external_record: "https://app.cavedb.net/share/6c68a098-9387-4c2d-8fdb-a283ef42f9b3.html"
 tags:
   - caving
 status: seed

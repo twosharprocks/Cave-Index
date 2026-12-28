@@ -9,7 +9,7 @@ address: "26, McKay Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.82019
 longitude: 140.72225400000002
 altitude: "36 m"
-cavedb: "https://app.cavedb.net/share/987a5db2-c9c6-4b60-9c83-2b2a371aff81.html"
+external_record: "https://app.cavedb.net/share/987a5db2-c9c6-4b60-9c83-2b2a371aff81.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "21770, Riddoch Hwy, Moorak, South Australia, AUS, 5291"
 latitude: -37.88600199999999
 longitude: 140.754822
 altitude: "40 m"
-cavedb: "https://app.cavedb.net/share/1c0dfeb6-31ff-4f84-9e21-4ec01d82fc3e.html"
+external_record: "https://app.cavedb.net/share/1c0dfeb6-31ff-4f84-9e21-4ec01d82fc3e.html"
 tags:
   - caving
 status: seed

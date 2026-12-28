@@ -15,7 +15,7 @@ altitude: "33 m"
 exploration_potential: "Low"
 goes_to_water: "Yes"
 source: "Journal"
-cavedb: "https://app.cavedb.net/share/322be30d-e55c-437d-8437-ef5178f4d296.html"
+external_record: "https://app.cavedb.net/share/322be30d-e55c-437d-8437-ef5178f4d296.html"
 tags:
   - caving
 status: seed

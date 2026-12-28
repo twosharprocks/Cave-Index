@@ -16,7 +16,7 @@ has_toilets: "No"
 has_phone: "Yes"
 tourism_potential: "High"
 disabled_access_potential: "High"
-cavedb: "https://app.cavedb.net/share/ce1d3274-ffea-42f4-a434-ad032d32ca41.html"
+external_record: "https://app.cavedb.net/share/ce1d3274-ffea-42f4-a434-ad032d32ca41.html"
 tags:
   - caving
 status: seed

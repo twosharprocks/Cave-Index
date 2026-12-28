@@ -8,7 +8,7 @@ address: "Abaco, BHS"
 latitude: 25.986654999999985
 longitude: -77.191325
 altitude: "6 m"
-cavedb: "https://app.cavedb.net/share/8af93162-e18b-4b86-a96e-d44016394e01.html"
+external_record: "https://app.cavedb.net/share/8af93162-e18b-4b86-a96e-d44016394e01.html"
 tags:
   - caving
 status: seed

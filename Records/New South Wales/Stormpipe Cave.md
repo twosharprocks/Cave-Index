@@ -9,7 +9,7 @@ address: "Willi Willi Rd, Willi Willi, New South Wales, AUS, 2440"
 latitude: -30.942800000000005
 longitude: 152.48328000000004
 altitude: "173 m"
-cavedb: "https://app.cavedb.net/share/f1bf4720-791e-4921-bfe9-eca99bf7637d.html"
+external_record: "https://app.cavedb.net/share/f1bf4720-791e-4921-bfe9-eca99bf7637d.html"
 tags:
   - caving
 status: seed

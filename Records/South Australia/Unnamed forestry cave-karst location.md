@@ -8,7 +8,7 @@ address: "393, Caves Rd, Mount Light, South Australia, AUS, 5271"
 latitude: -37.030068
 longitude: 140.79441799999995
 altitude: "106 m"
-cavedb: "https://app.cavedb.net/share/23f609e5-5861-4cc4-be25-7bc76a057c21.html"
+external_record: "https://app.cavedb.net/share/23f609e5-5861-4cc4-be25-7bc76a057c21.html"
 tags:
   - caving
 status: seed

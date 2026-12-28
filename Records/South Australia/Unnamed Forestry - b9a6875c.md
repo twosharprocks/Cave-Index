@@ -15,7 +15,7 @@ goes_to_water: "No"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/b9a6875c-1f4a-4378-af4d-804c414732a5.html"
+external_record: "https://app.cavedb.net/share/b9a6875c-1f4a-4378-af4d-804c414732a5.html"
 tags:
   - caving
 status: seed

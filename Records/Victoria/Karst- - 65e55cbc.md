@@ -8,7 +8,7 @@ address: "6751-6733, C192, Glenelg Shire, Victoria, AUS, 3292"
 latitude: -38.04435
 longitude: 140.983547
 altitude: "5 m"
-cavedb: "https://app.cavedb.net/share/65e55cbc-bb7e-49c2-80fe-a6a43b08eb6b.html"
+external_record: "https://app.cavedb.net/share/65e55cbc-bb7e-49c2-80fe-a6a43b08eb6b.html"
 tags:
   - caving
 status: seed

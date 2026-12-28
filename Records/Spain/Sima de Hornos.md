@@ -10,7 +10,7 @@ address: "Cartagena, Región de Murcia, ESP, 30868"
 latitude: 37.58295799999996
 longitude: -1.2065729999999348
 altitude: "111 m"
-cavedb: "https://app.cavedb.net/share/70b8afd4-69bc-4bf0-a1ce-a6d26be23d65.html"
+external_record: "https://app.cavedb.net/share/70b8afd4-69bc-4bf0-a1ce-a6d26be23d65.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Loongana-Madura Rd, Madura, Western Australia, AUS, 6443"
 latitude: -31.76823300000001
 longitude: 127.01893300000006
 altitude: "108 m"
-cavedb: "https://app.cavedb.net/share/157874de-2e90-4e6a-9e05-bc70a3d31a71.html"
+external_record: "https://app.cavedb.net/share/157874de-2e90-4e6a-9e05-bc70a3d31a71.html"
 tags:
   - caving
 status: seed

@@ -16,7 +16,7 @@ vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "Yes"
 source: "LSECR"
-cavedb: "https://app.cavedb.net/share/f617eaa5-b17e-4925-8829-efbecde47d87.html"
+external_record: "https://app.cavedb.net/share/f617eaa5-b17e-4925-8829-efbecde47d87.html"
 tags:
   - caving
 status: seed

@@ -30,7 +30,7 @@ temperature: "13–15 °C"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/ea4dacca-78ed-4583-b9cc-c3555c715a16.html"
+external_record: "https://app.cavedb.net/share/ea4dacca-78ed-4583-b9cc-c3555c715a16.html"
 tags:
   - caving
 status: seed

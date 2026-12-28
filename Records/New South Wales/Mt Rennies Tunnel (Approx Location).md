@@ -12,7 +12,7 @@ address: "2, Violet St, Blue Mountains City Council, New South Wales, AUS, 2780"
 latitude: -33.73034999999999
 longitude: 150.30174999999997
 altitude: "850 m"
-cavedb: "https://app.cavedb.net/share/c311b42d-87da-4056-acf3-ca9221c6cb88.html"
+external_record: "https://app.cavedb.net/share/c311b42d-87da-4056-acf3-ca9221c6cb88.html"
 tags:
   - caving
 status: seed

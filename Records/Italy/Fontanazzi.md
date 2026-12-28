@@ -12,7 +12,7 @@ altitude: "148 m"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "Cave Atlas"
-cavedb: "https://app.cavedb.net/share/ccae2f95-f203-43ea-b39e-c383710fec55.html"
+external_record: "https://app.cavedb.net/share/ccae2f95-f203-43ea-b39e-c383710fec55.html"
 tags:
   - caving
 status: seed

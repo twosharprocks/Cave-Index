@@ -11,7 +11,7 @@ latitude: -4.691955
 longitude: 122.686579
 altitude: "17 m"
 source: "Google Earth"
-cavedb: "https://app.cavedb.net/share/ab6a1ed8-08a0-4838-812a-296b991d4405.html"
+external_record: "https://app.cavedb.net/share/ab6a1ed8-08a0-4838-812a-296b991d4405.html"
 tags:
   - caving
 status: seed

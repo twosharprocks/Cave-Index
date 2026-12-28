@@ -20,7 +20,7 @@ tidal: "No"
 maximum_depth: "339 m"
 tourism_potential: "Low"
 source: "Wikipedia"
-cavedb: "https://app.cavedb.net/share/cdbd9052-1b3d-44c6-bfff-7a295717273a.html"
+external_record: "https://app.cavedb.net/share/cdbd9052-1b3d-44c6-bfff-7a295717273a.html"
 tags:
   - caving
 status: seed

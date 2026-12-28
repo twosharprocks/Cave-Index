@@ -18,7 +18,7 @@ cave_rating: "Cave"
 maximum_depth: "15 m"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
-cavedb: https://app.cavedb.net/share/14ed314c-670b-4055-b1ff-fa28089e334a.html
+external_record: https://app.cavedb.net/share/14ed314c-670b-4055-b1ff-fa28089e334a.html
 tags:
   - caving
 status: seed

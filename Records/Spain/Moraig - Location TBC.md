@@ -16,7 +16,7 @@ vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "Cave Atlas"
-cavedb: "https://app.cavedb.net/share/3503a297-b26a-467b-a70c-757773d3a46c.html"
+external_record: "https://app.cavedb.net/share/3503a297-b26a-467b-a70c-757773d3a46c.html"
 tags:
   - caving
 status: seed

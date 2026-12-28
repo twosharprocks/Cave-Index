@@ -9,7 +9,7 @@ address: "Inglis Selection Trak, Blue Mountains National Park, New South Wales, 
 latitude: -34.07965999999999
 longitude: 150.14434000000006
 altitude: "323 m"
-cavedb: "https://app.cavedb.net/share/9131171f-5214-4a17-a332-6e6f8fa19a94.html"
+external_record: "https://app.cavedb.net/share/9131171f-5214-4a17-a332-6e6f8fa19a94.html"
 tags:
   - caving
 status: seed

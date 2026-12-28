@@ -15,7 +15,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
 source: "Google Earth"
-cavedb: "https://app.cavedb.net/share/08fa010c-8a81-4390-b976-191d50c89dd7.html"
+external_record: "https://app.cavedb.net/share/08fa010c-8a81-4390-b976-191d50c89dd7.html"
 tags:
   - caving
 status: seed

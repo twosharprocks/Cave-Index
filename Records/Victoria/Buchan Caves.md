@@ -20,7 +20,7 @@ cave_rating: "Advanced"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 source: "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/2439e007-4202-4b70-b355-ae194dbce882.html"
+external_record: "https://app.cavedb.net/share/2439e007-4202-4b70-b355-ae194dbce882.html"
 tags:
   - caving
 status: seed

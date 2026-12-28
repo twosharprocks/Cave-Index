@@ -9,7 +9,7 @@ address: "39, Vorwerk Rd, Glenburnie, South Australia, AUS, 5291"
 latitude: -37.86454499999999
 longitude: 140.88645599999995
 altitude: "39 m"
-cavedb: "https://app.cavedb.net/share/60e3d7c9-418c-414c-adae-cb724912325c.html"
+external_record: "https://app.cavedb.net/share/60e3d7c9-418c-414c-adae-cb724912325c.html"
 tags:
   - caving
 status: seed

@@ -17,7 +17,7 @@ has_toilets: "No"
 has_phone: "Yes"
 disabled_access_potential: "High"
 source: "Ian Lewis"
-cavedb: "https://app.cavedb.net/share/6ad5457b-6ca5-4b05-a8df-3a1c373ea297.html"
+external_record: "https://app.cavedb.net/share/6ad5457b-6ca5-4b05-a8df-3a1c373ea297.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Lange Rd, Glenburnie, South Australia, AUS, 5291"
 latitude: -37.87939399999999
 longitude: 140.92074200000002
 altitude: "66 m"
-cavedb: "https://app.cavedb.net/share/18b66cca-198e-4a03-baca-241288ff8a3b.html"
+external_record: "https://app.cavedb.net/share/18b66cca-198e-4a03-baca-241288ff8a3b.html"
 tags:
   - caving
 status: seed

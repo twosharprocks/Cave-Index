@@ -13,7 +13,7 @@ address: "7142, South Coast Rd, Karatta, South Australia, AUS, 5223"
 latitude: -35.979004
 longitude: 136.88937899999996
 altitude: "35 m"
-cavedb: "https://app.cavedb.net/share/aa784527-ffec-4c81-b941-f8bf414f04d6.html"
+external_record: "https://app.cavedb.net/share/aa784527-ffec-4c81-b941-f8bf414f04d6.html"
 tags:
   - caving
 status: seed

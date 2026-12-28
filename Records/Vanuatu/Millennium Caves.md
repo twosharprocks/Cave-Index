@@ -9,7 +9,7 @@ address: "Canal - Fanafo, Sanma Province, VUT"
 latitude: -15.438416000000018
 longitude: 167.05647499999998
 altitude: "208 m"
-cavedb: "https://app.cavedb.net/share/499c6b28-8c25-4a95-afdf-a6b59d4d8e24.html"
+external_record: "https://app.cavedb.net/share/499c6b28-8c25-4a95-afdf-a6b59d4d8e24.html"
 tags:
   - caving
 status: seed

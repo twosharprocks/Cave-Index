@@ -12,7 +12,7 @@ altitude: "53 m"
 vertical_access: "No"
 goes_to_water: "No"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/5a129596-750f-4a3d-b3f9-d70a6176b439.html"
+external_record: "https://app.cavedb.net/share/5a129596-750f-4a3d-b3f9-d70a6176b439.html"
 tags:
   - caving
 status: seed

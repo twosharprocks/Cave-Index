@@ -10,7 +10,7 @@ latitude: -38.049381
 longitude: 141.17348
 altitude: "32 m"
 source: "G11042_parishplan_pt-Warrain"
-cavedb: "https://app.cavedb.net/share/127b5d4e-537a-46c8-846b-2d3c10555939.html"
+external_record: "https://app.cavedb.net/share/127b5d4e-537a-46c8-846b-2d3c10555939.html"
 tags:
   - caving
 status: seed

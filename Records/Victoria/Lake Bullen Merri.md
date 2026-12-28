@@ -23,7 +23,7 @@ has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
 family: "Bad"
-cavedb: "https://app.cavedb.net/share/e945e2b6-2177-42e6-bb36-5fbf13253d83.html"
+external_record: "https://app.cavedb.net/share/e945e2b6-2177-42e6-bb36-5fbf13253d83.html"
 tags:
   - caving
 status: seed

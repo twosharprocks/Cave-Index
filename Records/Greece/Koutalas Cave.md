@@ -11,7 +11,7 @@ longitude: 24.232669999999985
 altitude: "19 m"
 goes_to_water: "Yes"
 tourism_potential: "Low"
-cavedb: "https://app.cavedb.net/share/3595fdfe-f24d-4cb9-b4c5-0f08f65c0795.html"
+external_record: "https://app.cavedb.net/share/3595fdfe-f24d-4cb9-b4c5-0f08f65c0795.html"
 tags:
   - caving
 status: seed

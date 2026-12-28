@@ -33,7 +33,7 @@ food: "Outstanding"
 family: "Outstanding"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
-cavedb: "https://app.cavedb.net/share/bb631d82-d186-4aa4-ae7c-3a8804b916fc.html"
+external_record: "https://app.cavedb.net/share/bb631d82-d186-4aa4-ae7c-3a8804b916fc.html"
 tags:
   - caving
 status: seed

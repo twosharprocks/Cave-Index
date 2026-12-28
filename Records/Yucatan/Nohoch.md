@@ -22,7 +22,7 @@ tidal: "No"
 maximum_depth: "70 m"
 tourism_potential: "High"
 disabled_access_potential: "Low"
-cavedb: https://app.cavedb.net/share/5dd24265-af40-4b01-9a48-62b215a43734.html
+external_record: https://app.cavedb.net/share/5dd24265-af40-4b01-9a48-62b215a43734.html
 tags:
   - caving
 status: seed

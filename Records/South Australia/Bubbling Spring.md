@@ -8,7 +8,7 @@ address: "129, Millards Rd, Port MacDonnell, South Australia, AUS, 5291"
 latitude: -38.04083
 longitude: 140.71495900000002
 altitude: "6 m"
-cavedb: "https://app.cavedb.net/share/b08ed3c3-39fc-48a3-b0fb-988792716c60.html"
+external_record: "https://app.cavedb.net/share/b08ed3c3-39fc-48a3-b0fb-988792716c60.html"
 tags:
   - caving
 status: seed

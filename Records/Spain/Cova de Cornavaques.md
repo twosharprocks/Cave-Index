@@ -11,7 +11,7 @@ longitude: 3.022179999999935
 altitude: "317 m"
 tourism_potential: "Medium"
 source: "Mapcarta.com"
-cavedb: "https://app.cavedb.net/share/ae37be91-11f0-4d9d-9766-6a3154dc1824.html"
+external_record: "https://app.cavedb.net/share/ae37be91-11f0-4d9d-9766-6a3154dc1824.html"
 tags:
   - caving
 status: seed

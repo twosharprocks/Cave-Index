@@ -10,7 +10,7 @@ latitude: -37.86520200000001
 longitude: 140.88754500000005
 altitude: "32 m"
 source: "CFS"
-cavedb: "https://app.cavedb.net/share/939a7825-a76b-4535-a740-19ca7f4ffb28.html"
+external_record: "https://app.cavedb.net/share/939a7825-a76b-4535-a740-19ca7f4ffb28.html"
 tags:
   - caving
 status: seed

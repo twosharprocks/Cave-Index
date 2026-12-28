@@ -14,7 +14,7 @@ exploration_potential: "Low"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 source: "TrailsWA"
-cavedb: "https://app.cavedb.net/share/f99b4a2c-e821-4ed2-a84e-2c64496c03f4.html"
+external_record: "https://app.cavedb.net/share/f99b4a2c-e821-4ed2-a84e-2c64496c03f4.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "136-137, Paradise Rd, The District Council of Grant, South Australia, 
 latitude: -38.04502
 longitude: 140.8627
 altitude: "4 m"
-cavedb: "https://app.cavedb.net/share/926d1e74-51e6-4949-be9f-411ea9dcecec.html"
+external_record: "https://app.cavedb.net/share/926d1e74-51e6-4949-be9f-411ea9dcecec.html"
 tags:
   - caving
 status: seed

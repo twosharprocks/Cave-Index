@@ -17,7 +17,7 @@ has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
 source: "Alexey Vlasov"
-cavedb: "https://app.cavedb.net/share/4aa43c67-03ab-4c1a-a483-69d04a6ba9c4.html"
+external_record: "https://app.cavedb.net/share/4aa43c67-03ab-4c1a-a483-69d04a6ba9c4.html"
 tags:
   - caving
 status: seed

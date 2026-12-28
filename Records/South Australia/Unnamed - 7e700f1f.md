@@ -8,7 +8,7 @@ address: "Mile Hill Rd, Glencoe, South Australia, AUS, 5291"
 latitude: -37.687184
 longitude: 140.56215399999996
 altitude: "77 m"
-cavedb: "https://app.cavedb.net/share/7e700f1f-bbaa-487c-943c-029c82248ebd.html"
+external_record: "https://app.cavedb.net/share/7e700f1f-bbaa-487c-943c-029c82248ebd.html"
 tags:
   - caving
 status: seed

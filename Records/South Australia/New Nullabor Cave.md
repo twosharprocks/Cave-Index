@@ -9,7 +9,7 @@ address: "Nullarbor, South Australia, AUS, 5690"
 latitude: -31.340122000000008
 longitude: 130.89437199999998
 altitude: "67 m"
-cavedb: "https://app.cavedb.net/share/b6c6efe1-5d7b-459f-b36b-d66608827323.html"
+external_record: "https://app.cavedb.net/share/b6c6efe1-5d7b-459f-b36b-d66608827323.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ address: "Buton Regency, South East Sulawesi, IDN, 93762"
 latitude: -5.287834
 longitude: 122.317024
 altitude: "12 m"
-cavedb: "https://app.cavedb.net/share/d1dc2034-d30f-45ed-b4c0-874b3d17d56f.html"
+external_record: "https://app.cavedb.net/share/d1dc2034-d30f-45ed-b4c0-874b3d17d56f.html"
 tags:
   - caving
 status: seed

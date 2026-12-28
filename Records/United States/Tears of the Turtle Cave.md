@@ -11,7 +11,7 @@ altitude: "2275 m"
 vertical_access: "Yes"
 exploration_potential: "VeryHigh"
 source: "https://en.wikipedia.org/wiki/Tears_of_the_Turtle_Cave"
-cavedb: "https://app.cavedb.net/share/777c2b0b-9db6-4175-8f7e-268a41815aea.html"
+external_record: "https://app.cavedb.net/share/777c2b0b-9db6-4175-8f7e-268a41815aea.html"
 tags:
   - caving
 status: seed

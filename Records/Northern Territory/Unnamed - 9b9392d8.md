@@ -9,7 +9,7 @@ address: "Margaret River, Northern Territory, AUS, 0822"
 latitude: -13.240938000000028
 longitude: 131.34922900000004
 altitude: "55 m"
-cavedb: "https://app.cavedb.net/share/9b9392d8-ba4d-41ce-b69d-d86bd5a332e9.html"
+external_record: "https://app.cavedb.net/share/9b9392d8-ba4d-41ce-b69d-d86bd5a332e9.html"
 tags:
   - caving
 status: seed

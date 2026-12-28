@@ -18,7 +18,7 @@ tidal: "No"
 has_showers: "No"
 has_toilets: "No"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/8ebcb435-7187-40e3-b8df-e2e5d854923a.html"
+external_record: "https://app.cavedb.net/share/8ebcb435-7187-40e3-b8df-e2e5d854923a.html"
 tags:
   - caving
 status: seed

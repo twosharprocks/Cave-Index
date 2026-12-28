@@ -10,7 +10,7 @@ latitude: 30.94999999999999
 longitude: 51.233330000000024
 altitude: "1882 m"
 source: "https://subtbiol.pensoft.net/article/20985/"
-cavedb: "https://app.cavedb.net/share/380bb76f-67af-4b33-b58b-d7dff19f06f2.html"
+external_record: "https://app.cavedb.net/share/380bb76f-67af-4b33-b58b-d7dff19f06f2.html"
 tags:
   - caving
 status: seed

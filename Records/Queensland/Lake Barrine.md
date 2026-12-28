@@ -20,7 +20,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Medium"
 disabled_access_potential: "High"
-cavedb: "https://app.cavedb.net/share/7d1d0650-375c-4048-bff6-f2e8198b71b3.html"
+external_record: "https://app.cavedb.net/share/7d1d0650-375c-4048-bff6-f2e8198b71b3.html"
 tags:
   - caving
 status: seed

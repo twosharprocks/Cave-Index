@@ -11,7 +11,7 @@ goes_to_water: "Yes"
 water_type: "Salt"
 tidal: "Yes"
 source: "Wikipedia"
-cavedb: "https://app.cavedb.net/share/0416fee5-dba1-483d-b122-314f32138572.html"
+external_record: "https://app.cavedb.net/share/0416fee5-dba1-483d-b122-314f32138572.html"
 tags:
   - caving
 status: seed

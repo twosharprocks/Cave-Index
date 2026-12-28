@@ -8,7 +8,7 @@ address: "444, Yells Rd, The District Council of Grant, South Australia, AUS, 52
 latitude: -37.864547
 longitude: 140.703138
 altitude: "52 m"
-cavedb: "https://app.cavedb.net/share/8121ee20-7486-4397-b0c0-1fccdd356f2c.html"
+external_record: "https://app.cavedb.net/share/8121ee20-7486-4397-b0c0-1fccdd356f2c.html"
 tags:
   - caving
 status: seed

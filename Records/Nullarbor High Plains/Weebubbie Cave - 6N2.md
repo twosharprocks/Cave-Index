@@ -26,7 +26,7 @@ has_phone: "No"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 bibliography: "CEGSA (2023), Nullarbor Caves Field Trip Guide, 32nd ASF Conference."
-cavedb: "https://app.cavedb.net/share/47e1d564-63a0-4a2b-937d-7c8d1a778b3a.html"
+external_record: "https://app.cavedb.net/share/47e1d564-63a0-4a2b-937d-7c8d1a778b3a.html"
 tags:
   - caving
 status: seed

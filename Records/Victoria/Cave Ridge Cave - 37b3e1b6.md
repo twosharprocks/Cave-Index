@@ -11,7 +11,7 @@ longitude: 141.05488300000002
 altitude: "68 m"
 exploration_potential: "Medium"
 source: "VRO Agriculture"
-cavedb: "https://app.cavedb.net/share/37b3e1b6-b1e2-4059-a948-6cdcca4f49ca.html"
+external_record: "https://app.cavedb.net/share/37b3e1b6-b1e2-4059-a948-6cdcca4f49ca.html"
 tags:
   - caving
 status: seed

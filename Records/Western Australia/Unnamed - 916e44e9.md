@@ -9,7 +9,7 @@ address: "Shire of Dundas, Western Australia, AUS, 6443"
 latitude: -32.090269000000006
 longitude: 126.507699
 altitude: "9 m"
-cavedb: "https://app.cavedb.net/share/916e44e9-1531-4466-bc3e-ea3204d55b96.html"
+external_record: "https://app.cavedb.net/share/916e44e9-1531-4466-bc3e-ea3204d55b96.html"
 tags:
   - caving
 status: seed

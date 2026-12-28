@@ -9,7 +9,7 @@ address: "101, Caves Rd, Apsley, New South Wales, AUS, 2820"
 latitude: -32.620924401729894
 longitude: 148.93865704536438
 altitude: "318 m"
-cavedb: "https://app.cavedb.net/share/783c6963-cb4f-4bb3-aac1-f2837c9e164b.html"
+external_record: "https://app.cavedb.net/share/783c6963-cb4f-4bb3-aac1-f2837c9e164b.html"
 tags:
   - caving
 status: seed

@@ -19,7 +19,7 @@ goes_to_water: "No"
 tourism_potential: "High"
 disabled_access_potential: "High"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/1a395e34-5210-4d08-9dec-88f7f5b168de.html"
+external_record: "https://app.cavedb.net/share/1a395e34-5210-4d08-9dec-88f7f5b168de.html"
 tags:
   - caving
 status: seed

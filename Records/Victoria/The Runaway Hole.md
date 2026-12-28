@@ -17,7 +17,7 @@ has_phone: "No"
 family: "Ok"
 tourism_potential: "Medium"
 source: "Map - G11037_parishplan_wanwin"
-cavedb: "https://app.cavedb.net/share/d3b97c17-94db-4d07-9a6e-3c7ded9a3f38.html"
+external_record: "https://app.cavedb.net/share/d3b97c17-94db-4d07-9a6e-3c7ded9a3f38.html"
 tags:
   - caving
 status: seed

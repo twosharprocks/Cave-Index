@@ -9,7 +9,7 @@ address: "Glenelg River Rd, Wye, South Australia, AUS, 5291"
 latitude: -38.02629300000001
 longitude: 140.943944
 altitude: "20 m"
-cavedb: "https://app.cavedb.net/share/945e8050-9e42-4bf2-bbfa-8770d540ff50.html"
+external_record: "https://app.cavedb.net/share/945e8050-9e42-4bf2-bbfa-8770d540ff50.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "5A, Margaret St, Mount Gambier, South Australia, AUS, 5290"
 latitude: -37.831795
 longitude: 140.77586099999996
 altitude: "45 m"
-cavedb: "https://app.cavedb.net/share/15e44f14-6a18-4899-97ad-6bbd666a3bce.html"
+external_record: "https://app.cavedb.net/share/15e44f14-6a18-4899-97ad-6bbd666a3bce.html"
 tags:
   - caving
 status: seed

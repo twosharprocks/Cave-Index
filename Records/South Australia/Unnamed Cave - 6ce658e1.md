@@ -12,7 +12,7 @@ longitude: 129.42527500000006
 altitude: "94 m"
 tourism_potential: "Medium"
 source: "ExplorOz"
-cavedb: "https://app.cavedb.net/share/6ce658e1-db70-41a9-a9d7-82c6fd9b6ecb.html"
+external_record: "https://app.cavedb.net/share/6ce658e1-db70-41a9-a9d7-82c6fd9b6ecb.html"
 tags:
   - caving
 status: seed

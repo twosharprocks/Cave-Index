@@ -10,7 +10,7 @@ address: "Byaduk Caves Rd, Byaduk North, Victoria, AUS, 3300"
 latitude: -37.907773963570634
 longitude: 141.97739392518997
 altitude: "142 m"
-cavedb: "https://app.cavedb.net/share/aa03ffeb-2fa8-4805-b3e7-b3d878a9d4af.html"
+external_record: "https://app.cavedb.net/share/aa03ffeb-2fa8-4805-b3e7-b3d878a9d4af.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ vertical_access: "No"
 goes_to_water: "No"
 tourism_potential: "Medium"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/cca0514f-b912-49f8-aaec-7a71da910d5e.html"
+external_record: "https://app.cavedb.net/share/cca0514f-b912-49f8-aaec-7a71da910d5e.html"
 tags:
   - caving
 status: seed

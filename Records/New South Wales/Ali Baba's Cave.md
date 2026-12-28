@@ -9,7 +9,7 @@ address: "Unnamed Road, Lithgow City Council, New South Wales, AUS, 2790"
 latitude: -33.420829999999995
 longitude: 150.23364000000004
 altitude: "1002 m"
-cavedb: "https://app.cavedb.net/share/a8d456e5-9ce6-41b0-9079-41969f6822c0.html"
+external_record: "https://app.cavedb.net/share/a8d456e5-9ce6-41b0-9079-41969f6822c0.html"
 tags:
   - caving
 status: seed

@@ -11,7 +11,7 @@ longitude: 139.6119511127472
 altitude: "35 m"
 exploration_potential: "Medium"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/ec297d0d-f194-4787-b45b-93d7660def1c.html"
+external_record: "https://app.cavedb.net/share/ec297d0d-f194-4787-b45b-93d7660def1c.html"
 tags:
   - caving
 status: seed

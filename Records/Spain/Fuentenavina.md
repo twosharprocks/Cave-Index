@@ -16,7 +16,7 @@ goes_to_water: "Yes"
 rating: TDI Full Cave
 cave_rating: "Advanced"
 source: "GAEM"
-cavedb: "https://app.cavedb.net/share/dd2aa746-803e-48ea-ae32-8fc5e0cbb601.html"
+external_record: "https://app.cavedb.net/share/dd2aa746-803e-48ea-ae32-8fc5e0cbb601.html"
 tags:
   - caving
 status: seed

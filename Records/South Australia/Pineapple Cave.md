@@ -13,7 +13,7 @@ address: "Kangaroo Island Wilderness Trl, Karatta, South Australia, AUS, 5223"
 latitude: -35.987471
 longitude: 136.897201
 altitude: "41 m"
-cavedb: "https://app.cavedb.net/share/c9e6cd89-96f3-4973-9bc5-48481c68791e.html"
+external_record: "https://app.cavedb.net/share/c9e6cd89-96f3-4973-9bc5-48481c68791e.html"
 tags:
   - caving
 status: seed

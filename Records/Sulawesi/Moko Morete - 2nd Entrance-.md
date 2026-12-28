@@ -10,7 +10,7 @@ address: "Jalan Tanpa Nama, Muna Regency, South East Sulawesi, IDN, 93662"
 latitude: -5.172246
 longitude: 122.584569
 altitude: "14 m"
-cavedb: "https://app.cavedb.net/share/2b585789-a6d3-4e40-8129-98cabe35cf9c.html"
+external_record: "https://app.cavedb.net/share/2b585789-a6d3-4e40-8129-98cabe35cf9c.html"
 tags:
   - caving
 status: seed

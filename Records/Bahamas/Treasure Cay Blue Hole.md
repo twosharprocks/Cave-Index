@@ -16,7 +16,7 @@ rating: TDI Cavern
 cave_rating: "Basic"
 tourism_potential: "Medium"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/d7ad99b6-9438-41c5-bccd-560f56b4cd09.html"
+external_record: "https://app.cavedb.net/share/d7ad99b6-9438-41c5-bccd-560f56b4cd09.html"
 tags:
   - caving
 status: seed

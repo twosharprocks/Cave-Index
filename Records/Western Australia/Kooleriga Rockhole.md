@@ -8,7 +8,7 @@ address: "Eyre Hwy, Madura, Western Australia, AUS, 6443"
 latitude: -31.916679999999985
 longitude: 127.08332999999993
 altitude: "30 m"
-cavedb: "https://app.cavedb.net/share/3834a3ed-ddcc-4dfc-92a4-01abd590cc78.html"
+external_record: "https://app.cavedb.net/share/3834a3ed-ddcc-4dfc-92a4-01abd590cc78.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Green Trak, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.80602999999999
 longitude: 150.0158
 altitude: "552 m"
-cavedb: "https://app.cavedb.net/share/4cf26844-ab07-436f-bab5-8049685b205c.html"
+external_record: "https://app.cavedb.net/share/4cf26844-ab07-436f-bab5-8049685b205c.html"
 tags:
   - caving
 status: seed

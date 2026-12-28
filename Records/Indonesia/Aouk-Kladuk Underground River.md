@@ -12,7 +12,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 tourism_potential: "Low"
 source: "Wondermondo"
-cavedb: "https://app.cavedb.net/share/f6b4b3e9-fe50-4f4f-ae79-a6c2e7354bad.html"
+external_record: "https://app.cavedb.net/share/f6b4b3e9-fe50-4f4f-ae79-a6c2e7354bad.html"
 tags:
   - caving
 status: seed

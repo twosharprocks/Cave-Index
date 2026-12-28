@@ -8,7 +8,7 @@ address: "34306, Princes Hwy, Compton, South Australia, AUS, 5291"
 latitude: -37.792688999999996
 longitude: 140.71847000000002
 altitude: "43 m"
-cavedb: "https://app.cavedb.net/share/bb6b732f-604a-4ee9-b84b-78c046652de4.html"
+external_record: "https://app.cavedb.net/share/bb6b732f-604a-4ee9-b84b-78c046652de4.html"
 tags:
   - caving
 status: seed

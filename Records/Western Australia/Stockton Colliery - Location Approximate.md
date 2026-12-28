@@ -18,7 +18,7 @@ exploration_potential: "Medium"
 goes_to_water: "Yes"
 rating: CDAA Cave, TDI Intro to Cave
 cave_rating: "Cave"
-cavedb: "https://app.cavedb.net/share/31f8f258-c3c1-47d8-8d78-1a97dc1f2022.html"
+external_record: "https://app.cavedb.net/share/31f8f258-c3c1-47d8-8d78-1a97dc1f2022.html"
 tags:
   - caving
 status: seed

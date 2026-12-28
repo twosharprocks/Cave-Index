@@ -13,7 +13,7 @@ altitude: "13 m"
 access_and_warnings: "Scott's"
 goes_to_water: "Yes"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/38ba0c4e-6a07-46b0-bbb4-6f2f6df60334.html"
+external_record: "https://app.cavedb.net/share/38ba0c4e-6a07-46b0-bbb4-6f2f6df60334.html"
 tags:
   - caving
 status: seed

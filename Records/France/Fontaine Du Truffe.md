@@ -15,7 +15,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/21c811e2-08bc-4177-b81c-51799e3d4cc5.html"
+external_record: "https://app.cavedb.net/share/21c811e2-08bc-4177-b81c-51799e3d4cc5.html"
 tags:
   - caving
 status: seed

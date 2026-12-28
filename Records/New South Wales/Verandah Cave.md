@@ -11,7 +11,7 @@ longitude: 148.91914399999996
 altitude: "650 m"
 goes_to_water: "Yes"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/4b94ad51-521c-4d5b-aa08-d03d6c6b39d1.html"
+external_record: "https://app.cavedb.net/share/4b94ad51-521c-4d5b-aa08-d03d6c6b39d1.html"
 tags:
   - caving
 status: seed

@@ -10,7 +10,7 @@ latitude: -37.926338999999984
 longitude: 140.84137599999997
 altitude: "60 m"
 exploration_potential: "Medium"
-cavedb: "https://app.cavedb.net/share/0750c050-5a3c-4383-be0e-750024fa7f58.html"
+external_record: "https://app.cavedb.net/share/0750c050-5a3c-4383-be0e-750024fa7f58.html"
 tags:
   - caving
 status: seed

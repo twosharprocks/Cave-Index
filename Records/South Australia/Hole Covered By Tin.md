@@ -11,7 +11,7 @@ altitude: "15 m"
 vertical_access: "No"
 exploration_potential: "Medium"
 disabled_access_potential: "Low"
-cavedb: "https://app.cavedb.net/share/5256b4b1-50d4-4429-a0aa-56cfd4cf5cf6.html"
+external_record: "https://app.cavedb.net/share/5256b4b1-50d4-4429-a0aa-56cfd4cf5cf6.html"
 tags:
   - caving
 status: seed

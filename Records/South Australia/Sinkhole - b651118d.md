@@ -9,7 +9,7 @@ address: "Moorak, South Australia, AUS, 5291"
 latitude: -37.88564600000001
 longitude: 140.63598100000002
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/b651118d-083e-4722-9299-38db7656a3ec.html"
+external_record: "https://app.cavedb.net/share/b651118d-083e-4722-9299-38db7656a3ec.html"
 tags:
   - caving
 status: seed

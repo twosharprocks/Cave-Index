@@ -33,7 +33,7 @@ has_toilets: "No"
 has_phone: "Yes"
 family: "Ok"
 tourism_potential: "Low"
-cavedb: "https://app.cavedb.net/share/352534d7-399b-4eee-b0bf-ac438109a588.html"
+external_record: "https://app.cavedb.net/share/352534d7-399b-4eee-b0bf-ac438109a588.html"
 tags:
   - caving
 status: seed

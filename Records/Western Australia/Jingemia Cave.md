@@ -9,7 +9,7 @@ address: "French Rd, Watheroo, Western Australia, AUS, 6513"
 latitude: -30.262990000000002
 longitude: 116.00173999999993
 altitude: "284 m"
-cavedb: "https://app.cavedb.net/share/cf4a080e-18d0-44e5-b8f2-d76871c2cf91.html"
+external_record: "https://app.cavedb.net/share/cf4a080e-18d0-44e5-b8f2-d76871c2cf91.html"
 tags:
   - caving
 status: seed

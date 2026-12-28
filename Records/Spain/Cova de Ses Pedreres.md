@@ -13,7 +13,7 @@ longitude: 3.2744109999999864
 altitude: "15 m"
 goes_to_water: "Yes"
 source: "Wikiloc"
-cavedb: "https://app.cavedb.net/share/ae22aa91-65b1-434e-882c-e71063d84052.html"
+external_record: "https://app.cavedb.net/share/ae22aa91-65b1-434e-882c-e71063d84052.html"
 tags:
   - caving
 status: seed

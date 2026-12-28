@@ -12,7 +12,7 @@ altitude: "80 m"
 vertical_access: "No"
 exploration_potential: "High"
 tourism_potential: "Medium"
-cavedb: "https://app.cavedb.net/share/4fceb843-d75d-4c6e-bc93-194b43820864.html"
+external_record: "https://app.cavedb.net/share/4fceb843-d75d-4c6e-bc93-194b43820864.html"
 tags:
   - caving
 status: seed

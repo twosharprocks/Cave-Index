@@ -21,7 +21,7 @@ tidal: "No"
 maximum_depth: "32 m"
 temperature: "13–15 °C"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/b57547cc-9ce9-4e3c-8bb2-fe8f327076e0.html"
+external_record: "https://app.cavedb.net/share/b57547cc-9ce9-4e3c-8bb2-fe8f327076e0.html"
 tags:
   - caving
 status: seed

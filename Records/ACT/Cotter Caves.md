@@ -11,7 +11,7 @@ longitude: 148.94139799999994
 altitude: "499 m"
 access_and_warnings: "Site closed for Bat Conservation"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/ef9ae0c8-bdc1-44eb-b731-5ade337efaa6.html"
+external_record: "https://app.cavedb.net/share/ef9ae0c8-bdc1-44eb-b731-5ade337efaa6.html"
 tags:
   - caving
 status: seed

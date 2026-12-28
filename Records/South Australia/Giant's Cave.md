@@ -14,7 +14,7 @@ exploration_potential: "Low"
 goes_to_water: "No"
 tourism_potential: "Medium"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/597e5e55-3b14-40f6-8ac9-d7fbd1a7587f.html"
+external_record: "https://app.cavedb.net/share/597e5e55-3b14-40f6-8ac9-d7fbd1a7587f.html"
 tags:
   - caving
 status: seed

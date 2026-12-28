@@ -22,7 +22,7 @@ tidal: "No"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
-cavedb: "https://app.cavedb.net/share/70f0f379-2ec1-4c6f-a204-73e2836ddca7.html"
+external_record: "https://app.cavedb.net/share/70f0f379-2ec1-4c6f-a204-73e2836ddca7.html"
 tags:
   - caving
 status: seed

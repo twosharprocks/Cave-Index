@@ -12,7 +12,7 @@ altitude: "1465 m"
 vertical_access: "Yes"
 surveyed_length: "74300 m"
 goes_to_water: "No"
-cavedb: "https://app.cavedb.net/share/3d95900f-5d3f-409b-a94c-9bd1fc1e1431.html"
+external_record: "https://app.cavedb.net/share/3d95900f-5d3f-409b-a94c-9bd1fc1e1431.html"
 tags:
   - caving
 status: seed

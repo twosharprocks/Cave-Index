@@ -15,7 +15,7 @@ exploration_potential: "Low"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/6cbea169-5cfa-415a-a154-b0f840cd46b8.html"
+external_record: "https://app.cavedb.net/share/6cbea169-5cfa-415a-a154-b0f840cd46b8.html"
 tags:
   - caving
 status: seed

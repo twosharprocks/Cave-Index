@@ -15,7 +15,7 @@ access_and_warnings: "Access to One Tree sinkhole by Norm's approval. Park on th
 goes_to_water: "No"
 tourism_potential: "Low"
 source: "CDAA"
-cavedb: "https://app.cavedb.net/share/23071414-2c01-49ba-bbb0-806b0a18c6a3.html"
+external_record: "https://app.cavedb.net/share/23071414-2c01-49ba-bbb0-806b0a18c6a3.html"
 tags:
   - caving
 status: seed

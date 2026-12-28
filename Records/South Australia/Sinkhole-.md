@@ -9,7 +9,7 @@ address: "Bay Rd, Port MacDonnell, South Australia, AUS, 5291"
 latitude: -38.04420300000001
 longitude: 140.69965100000002
 altitude: "5 m"
-cavedb: "https://app.cavedb.net/share/1176c794-1292-4305-91f8-0558af28c42f.html"
+external_record: "https://app.cavedb.net/share/1176c794-1292-4305-91f8-0558af28c42f.html"
 tags:
   - caving
 status: seed

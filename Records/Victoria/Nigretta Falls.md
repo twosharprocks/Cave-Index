@@ -19,7 +19,7 @@ has_phone: "Yes"
 family: "Good"
 tourism_potential: "Medium"
 source: "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/4e86918d-218c-4d48-ac80-a1d0d1ee1cc8.html"
+external_record: "https://app.cavedb.net/share/4e86918d-218c-4d48-ac80-a1d0d1ee1cc8.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Piccaninnie Ponds Rd, The District Council of Grant, South Australia, 
 latitude: -38.043398
 longitude: 140.896568
 altitude: "2 m"
-cavedb: "https://app.cavedb.net/share/bce353e8-2d1c-484c-a77c-0b81b542f10a.html"
+external_record: "https://app.cavedb.net/share/bce353e8-2d1c-484c-a77c-0b81b542f10a.html"
 tags:
   - caving
 status: seed

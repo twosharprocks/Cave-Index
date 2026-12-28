@@ -16,7 +16,7 @@ tidal: "No"
 has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
-cavedb: "https://app.cavedb.net/share/c42cdb02-2e84-4502-b91b-d8b6a2a5d1f0.html"
+external_record: "https://app.cavedb.net/share/c42cdb02-2e84-4502-b91b-d8b6a2a5d1f0.html"
 tags:
   - caving
 status: seed

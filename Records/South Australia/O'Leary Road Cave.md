@@ -12,7 +12,7 @@ longitude: 140.75350600000002
 altitude: "51 m"
 exploration_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/fa807853-bab5-4791-8d76-b03d4d62a516.html"
+external_record: "https://app.cavedb.net/share/fa807853-bab5-4791-8d76-b03d4d62a516.html"
 tags:
   - caving
 status: seed

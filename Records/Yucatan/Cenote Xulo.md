@@ -23,7 +23,7 @@ highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
 maximum_depth: "27 m"
-cavedb: https://app.cavedb.net/share/e3f1823e-2e68-45fa-af12-95b6878d84eb.html
+external_record: https://app.cavedb.net/share/e3f1823e-2e68-45fa-af12-95b6878d84eb.html
 tags:
   - caving
 status: seed

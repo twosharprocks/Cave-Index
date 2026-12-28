@@ -8,7 +8,7 @@ address: "239, Cave Range Rd, Monbulla, South Australia, AUS, 5277"
 latitude: -37.387264000000016
 longitude: 140.68711699999994
 altitude: "67 m"
-cavedb: "https://app.cavedb.net/share/02ca303f-2372-4238-937e-a41cf13bcb30.html"
+external_record: "https://app.cavedb.net/share/02ca303f-2372-4238-937e-a41cf13bcb30.html"
 tags:
   - caving
 status: seed

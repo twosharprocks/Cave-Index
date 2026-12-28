@@ -16,7 +16,7 @@ rating: TDI Full Cave
 cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/63289b14-651c-4690-ac89-0ffe8ff2a6fc.html"
+external_record: "https://app.cavedb.net/share/63289b14-651c-4690-ac89-0ffe8ff2a6fc.html"
 tags:
   - caving
 status: seed

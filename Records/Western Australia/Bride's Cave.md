@@ -12,7 +12,7 @@ altitude: "120 m"
 vertical_access: "Yes"
 tourism_potential: "Low"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/44681f1a-cf77-4c71-a37d-7cfd8906f298.html"
+external_record: "https://app.cavedb.net/share/44681f1a-cf77-4c71-a37d-7cfd8906f298.html"
 tags:
   - caving
 status: seed

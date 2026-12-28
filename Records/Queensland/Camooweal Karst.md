@@ -8,7 +8,7 @@ address: "Rocklands Rd, Camooweal, Queensland, AUS, 4828"
 latitude: -19.841441721286458
 longitude: 138.09303760528564
 altitude: "232 m"
-cavedb: "https://app.cavedb.net/share/34ed8f35-6244-4cca-bd73-9bccec119ebc.html"
+external_record: "https://app.cavedb.net/share/34ed8f35-6244-4cca-bd73-9bccec119ebc.html"
 tags:
   - caving
 status: seed

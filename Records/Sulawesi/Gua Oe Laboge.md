@@ -12,7 +12,7 @@ address: "Jalan Tanpa Nama, Buton Regency, South East Sulawesi, IDN, 93763"
 latitude: -5.410285
 longitude: 122.57252
 altitude: "4 m"
-cavedb: "https://app.cavedb.net/share/57901ed8-58fe-4111-bba1-b36265902e48.html"
+external_record: "https://app.cavedb.net/share/57901ed8-58fe-4111-bba1-b36265902e48.html"
 tags:
   - caving
 status: seed

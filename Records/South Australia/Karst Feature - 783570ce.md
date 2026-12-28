@@ -8,7 +8,7 @@ address: "Burnda Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.841170000000005
 longitude: 140.67482500000006
 altitude: "46 m"
-cavedb: "https://app.cavedb.net/share/783570ce-7680-45a5-b71b-50bc04ea6893.html"
+external_record: "https://app.cavedb.net/share/783570ce-7680-45a5-b71b-50bc04ea6893.html"
 tags:
   - caving
 status: seed

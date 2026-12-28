@@ -9,7 +9,7 @@ address: "650, Mount Salt Rd, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.926034000000016
 longitude: 140.64824899999996
 altitude: "20 m"
-cavedb: "https://app.cavedb.net/share/1ccff64f-34db-4f08-9b1b-b23228eb4f0e.html"
+external_record: "https://app.cavedb.net/share/1ccff64f-34db-4f08-9b1b-b23228eb4f0e.html"
 tags:
   - caving
 status: seed

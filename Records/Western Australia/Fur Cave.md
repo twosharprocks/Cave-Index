@@ -13,7 +13,7 @@ vertical_access: "No"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
 source: "RK"
-cavedb: "https://app.cavedb.net/share/645c8d8b-b0ad-467c-858e-276bcaf8f178.html"
+external_record: "https://app.cavedb.net/share/645c8d8b-b0ad-467c-858e-276bcaf8f178.html"
 tags:
   - caving
 status: seed

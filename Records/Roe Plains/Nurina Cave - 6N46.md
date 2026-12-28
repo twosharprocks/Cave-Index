@@ -17,7 +17,7 @@ water_type: "Salt"
 tidal: "No"
 temperature: "16–16 °C"
 source: "Google"
-cavedb: https://app.cavedb.net/share/69f453d4-3746-47c7-89c2-d18ccef28e10.html
+external_record: https://app.cavedb.net/share/69f453d4-3746-47c7-89c2-d18ccef28e10.html
 tags:
   - caving
 status: seed

@@ -20,7 +20,7 @@ difficulty: "VeryHard"
 water_type: "Fresh"
 tidal: "No"
 temperature: "7–7 °C"
-cavedb: "https://app.cavedb.net/share/9e04d4ed-882d-4ce6-a3cc-cc9b08cd28ec.html"
+external_record: "https://app.cavedb.net/share/9e04d4ed-882d-4ce6-a3cc-cc9b08cd28ec.html"
 tags:
   - caving
 status: seed

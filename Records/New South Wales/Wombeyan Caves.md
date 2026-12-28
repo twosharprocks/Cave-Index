@@ -11,7 +11,7 @@ latitude: -34.30621500000001
 longitude: 149.96923700000002
 altitude: "599 m"
 source: "SUSS"
-cavedb: "https://app.cavedb.net/share/d7f6c4ce-226c-4326-83c2-f200b7d6fa91.html"
+external_record: "https://app.cavedb.net/share/d7f6c4ce-226c-4326-83c2-f200b7d6fa91.html"
 tags:
   - caving
 status: seed

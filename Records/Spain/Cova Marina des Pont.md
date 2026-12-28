@@ -12,7 +12,7 @@ altitude: "4 m"
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "ResearchGate"
-cavedb: "https://app.cavedb.net/share/6774425b-f251-4cea-bed3-db91f736e0ca.html"
+external_record: "https://app.cavedb.net/share/6774425b-f251-4cea-bed3-db91f736e0ca.html"
 tags:
   - caving
 status: seed

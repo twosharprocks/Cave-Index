@@ -12,7 +12,7 @@ address: "Epirus, Decentralized Administration of Epirus and Western Macedonia, 
 latitude: 39.27823
 longitude: 20.4456
 altitude: "14 m"
-cavedb: "https://app.cavedb.net/share/b9d0dd83-7172-405a-a073-5c39dae876a5.html"
+external_record: "https://app.cavedb.net/share/b9d0dd83-7172-405a-a073-5c39dae876a5.html"
 tags:
   - caving
 status: seed

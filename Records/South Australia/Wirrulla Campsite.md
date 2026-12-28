@@ -15,7 +15,7 @@ has_toilets: "Yes"
 has_phone: "Yes"
 food: "Ok"
 family: "Ok"
-cavedb: "https://app.cavedb.net/share/35d87ede-effb-4cc6-9650-5e3ca6fbac2f.html"
+external_record: "https://app.cavedb.net/share/35d87ede-effb-4cc6-9650-5e3ca6fbac2f.html"
 tags:
   - caving
 status: seed

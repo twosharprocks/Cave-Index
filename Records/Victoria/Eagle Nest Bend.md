@@ -10,7 +10,7 @@ longitude: 141.157762
 altitude: "19 m"
 goes_to_water: "Yes"
 source: "G11037_Parishplan_warwin"
-cavedb: "https://app.cavedb.net/share/ed7f90a2-ae32-482a-9a69-73e8d89563d8.html"
+external_record: "https://app.cavedb.net/share/ed7f90a2-ae32-482a-9a69-73e8d89563d8.html"
 tags:
   - caving
 status: seed

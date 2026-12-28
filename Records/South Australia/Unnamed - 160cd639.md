@@ -9,7 +9,7 @@ address: "Rock Shelter Trak, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.611424
 longitude: 140.479692
 altitude: "89 m"
-cavedb: "https://app.cavedb.net/share/160cd639-4fe7-46d6-a740-efe1e62a1291.html"
+external_record: "https://app.cavedb.net/share/160cd639-4fe7-46d6-a740-efe1e62a1291.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Great Ocean Rd, Lorne, Victoria, AUS, 3232"
 latitude: -38.56583599999999
 longitude: 143.96102799999994
 altitude: "80 m"
-cavedb: "https://app.cavedb.net/share/1368dd85-f2fe-4a66-b213-a1f89a489879.html"
+external_record: "https://app.cavedb.net/share/1368dd85-f2fe-4a66-b213-a1f89a489879.html"
 tags:
   - caving
 status: seed

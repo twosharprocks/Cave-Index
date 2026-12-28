@@ -19,7 +19,7 @@ rating: TDI Intro to Cave
 cave_rating: "Cave"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
-cavedb: https://app.cavedb.net/share/3cb07a44-bc97-4bf1-8f26-e23704caf30e.html
+external_record: https://app.cavedb.net/share/3cb07a44-bc97-4bf1-8f26-e23704caf30e.html
 tags:
   - caving
 status: seed

@@ -23,7 +23,7 @@ maximum_depth: "18 m"
 temperature: "13–15 °C"
 tourism_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/5a860a82-daa2-4db6-b478-16586cd4ddf2.html"
+external_record: "https://app.cavedb.net/share/5a860a82-daa2-4db6-b478-16586cd4ddf2.html"
 tags:
   - caving
 status: seed

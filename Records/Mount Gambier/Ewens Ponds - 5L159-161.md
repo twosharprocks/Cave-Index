@@ -34,7 +34,7 @@ metadata_sources:
   - "maximum_depth_alternatives: Cave Diving Down Under, https://www.cavediving.net.au/index.php/siteinfo/?site=26"
   - "maximum_depth_alternatives, visibility, temperature_description, return_walk_distance, historical_access_reports: Trimix Divers, https://www.trimixdivers.com/trimix5/?p=4921"
   - "access_requirements: National Parks and Wildlife Service South Australia, https://www.parks.sa.gov.au/parks/ewens-ponds-conservation-park; checked 2026-10-30"
-cavedb: "https://app.cavedb.net/share/10ed1c09-4b7a-4117-ade9-2654f2b0b6f0.html"
+external_record: "https://app.cavedb.net/share/10ed1c09-4b7a-4117-ade9-2654f2b0b6f0.html"
 tags:
   - caving
 status: seed

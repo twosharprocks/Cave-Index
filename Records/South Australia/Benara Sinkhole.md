@@ -37,7 +37,7 @@ metadata_sources:
   - "vertical_extent: ASF; https://kid.caves.org.au/kid/"
   - "exploration_status: ASF; https://kid.caves.org.au/kid/"
   - "goes_to_water corroborated by ASF"
-cavedb: "https://app.cavedb.net/share/3a624f65-94c0-422a-9da6-78c9e08956fe.html"
+external_record: "https://app.cavedb.net/share/3a624f65-94c0-422a-9da6-78c9e08956fe.html"
 tags:
   - caving
 status: seed

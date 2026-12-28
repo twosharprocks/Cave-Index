@@ -10,7 +10,7 @@ address: "Joanna, South Australia, AUS, 5271"
 latitude: -37.034278
 longitude: 140.796562
 altitude: "93 m"
-cavedb: "https://app.cavedb.net/share/8d88142b-d3df-44fc-b7ea-cc632928f366.html"
+external_record: "https://app.cavedb.net/share/8d88142b-d3df-44fc-b7ea-cc632928f366.html"
 tags:
   - caving
 status: seed

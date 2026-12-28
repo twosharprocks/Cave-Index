@@ -11,7 +11,7 @@ longitude: 167.17055555555555
 altitude: "60 m"
 surveyed_length: "136 m"
 source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
-cavedb: "https://app.cavedb.net/share/63d00ecb-f9b3-4c2a-86bc-e772b553a62f.html"
+external_record: "https://app.cavedb.net/share/63d00ecb-f9b3-4c2a-86bc-e772b553a62f.html"
 tags:
   - caving
 status: seed

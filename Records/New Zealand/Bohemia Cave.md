@@ -9,7 +9,7 @@ address: "Sunrise Peak Rte, Kahurangi National Park, Tasman, NZL, 7073"
 latitude: -41.579170000000005
 longitude: 172.55167000000006
 altitude: "628 m"
-cavedb: "https://app.cavedb.net/share/68379710-40bf-4523-bcde-f63024961b79.html"
+external_record: "https://app.cavedb.net/share/68379710-40bf-4523-bcde-f63024961b79.html"
 tags:
   - caving
 status: seed

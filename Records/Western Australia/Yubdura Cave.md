@@ -16,7 +16,7 @@ rating: CDAA Advanced Cave, TDI Full Cave
 cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/aa49fd5c-5ea0-4404-897a-8016d4ca0d9f.html"
+external_record: "https://app.cavedb.net/share/aa49fd5c-5ea0-4404-897a-8016d4ca0d9f.html"
 tags:
   - caving
 status: seed

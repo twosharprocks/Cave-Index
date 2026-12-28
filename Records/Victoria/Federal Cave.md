@@ -10,7 +10,7 @@ address: "Caves Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.496122458668395
 longitude: 148.16481292247772
 altitude: "108 m"
-cavedb: "https://app.cavedb.net/share/0e7d7972-5d6f-4941-9bc2-e0b15ce2f5df.html"
+external_record: "https://app.cavedb.net/share/0e7d7972-5d6f-4941-9bc2-e0b15ce2f5df.html"
 tags:
   - caving
 status: seed

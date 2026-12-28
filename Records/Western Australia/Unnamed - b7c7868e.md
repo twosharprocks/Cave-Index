@@ -9,7 +9,7 @@ address: "Cambridge Gulf, Western Australia, AUS, 6743"
 latitude: -15.038749999999993
 longitude: 128.598933
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/b7c7868e-34b2-401d-9ac9-9e0fb7e4478c.html"
+external_record: "https://app.cavedb.net/share/b7c7868e-34b2-401d-9ac9-9e0fb7e4478c.html"
 tags:
   - caving
 status: seed

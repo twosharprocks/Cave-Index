@@ -17,7 +17,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 tourism_potential: "High"
 source: "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/a875a420-e9cb-4310-92ca-546e31e6f309.html"
+external_record: "https://app.cavedb.net/share/a875a420-e9cb-4310-92ca-546e31e6f309.html"
 tags:
   - caving
 status: seed

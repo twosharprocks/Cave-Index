@@ -37,7 +37,7 @@ has_phone: "Yes"
 food: "Excellent"
 family: "Excellent"
 tourism_potential: "Medium"
-cavedb: https://app.cavedb.net/share/204d672d-53da-4bd4-a0f6-229206b7461d.html
+external_record: https://app.cavedb.net/share/204d672d-53da-4bd4-a0f6-229206b7461d.html
 tags:
   - caving
 status: seed

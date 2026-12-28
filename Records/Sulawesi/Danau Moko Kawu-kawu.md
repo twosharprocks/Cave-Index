@@ -10,7 +10,7 @@ address: "Muna Regency, South East Sulawesi, IDN, 93658"
 latitude: -4.933444
 longitude: 122.759712
 altitude: "9 m"
-cavedb: "https://app.cavedb.net/share/2c6ba4dc-eedf-4641-9430-353cb5c8ea87.html"
+external_record: "https://app.cavedb.net/share/2c6ba4dc-eedf-4641-9430-353cb5c8ea87.html"
 tags:
   - caving
 status: seed

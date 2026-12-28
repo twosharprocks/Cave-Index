@@ -22,7 +22,7 @@ has_phone: "Yes"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/8a52fefd-d54d-4a40-aea9-c522e8cd9892.html"
+external_record: "https://app.cavedb.net/share/8a52fefd-d54d-4a40-aea9-c522e8cd9892.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ altitude: "1091 m"
 exploration_potential: "Medium"
 tourism_potential: "Low"
 source: "NUCC"
-cavedb: "https://app.cavedb.net/share/ee4fb9b6-8b04-4971-ace7-c5631b107b90.html"
+external_record: "https://app.cavedb.net/share/ee4fb9b6-8b04-4971-ace7-c5631b107b90.html"
 tags:
   - caving
 status: seed

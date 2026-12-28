@@ -9,7 +9,7 @@ address: "Old Eyre Hwy, Nullarbor, South Australia, AUS, 5690"
 latitude: -31.464799
 longitude: 130.523058
 altitude: "62 m"
-cavedb: "https://app.cavedb.net/share/de651e94-c432-4f45-b68b-84eab213dc53.html"
+external_record: "https://app.cavedb.net/share/de651e94-c432-4f45-b68b-84eab213dc53.html"
 tags:
   - caving
 status: seed

@@ -17,7 +17,7 @@ tidal: "No"
 tourism_potential: "High"
 disabled_access_potential: "Low"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/sri-lanka
-cavedb: "https://www.cavedb.net/places/d7a7ffb3-c381-466f-8bbc-8f142b137504/"
+external_record: "https://www.cavedb.net/places/d7a7ffb3-c381-466f-8bbc-8f142b137504/"
 tags:
   - caving
 status: seed

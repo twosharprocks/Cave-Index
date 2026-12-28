@@ -9,7 +9,7 @@ address: "Pastoral Rd, Mount Bundey, Northern Territory, AUS, 0822"
 latitude: -12.91547700000001
 longitude: 131.49853699999994
 altitude: "51 m"
-cavedb: "https://app.cavedb.net/share/821806f3-9be8-42ae-aacc-e2e5a1521aa7.html"
+external_record: "https://app.cavedb.net/share/821806f3-9be8-42ae-aacc-e2e5a1521aa7.html"
 tags:
   - caving
 status: seed

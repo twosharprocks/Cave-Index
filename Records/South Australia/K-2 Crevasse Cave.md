@@ -9,7 +9,7 @@ address: "May Walk, Karatta, South Australia, AUS, 5223"
 latitude: -35.981210000000004
 longitude: 136.90618700000005
 altitude: "51 m"
-cavedb: "https://app.cavedb.net/share/5f06b86e-f937-4796-8d3a-e0c4efea60ef.html"
+external_record: "https://app.cavedb.net/share/5f06b86e-f937-4796-8d3a-e0c4efea60ef.html"
 tags:
   - caving
 status: seed

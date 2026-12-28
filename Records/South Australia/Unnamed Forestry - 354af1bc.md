@@ -14,7 +14,7 @@ goes_to_water: "No"
 has_showers: "No"
 has_toilets: "No"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/354af1bc-7138-4a45-bcc1-efc1dd9fee0f.html"
+external_record: "https://app.cavedb.net/share/354af1bc-7138-4a45-bcc1-efc1dd9fee0f.html"
 tags:
   - caving
 status: seed

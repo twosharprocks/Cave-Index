@@ -13,7 +13,7 @@ vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "No"
 disabled_access_potential: "Low"
-cavedb: "https://app.cavedb.net/share/945bec03-df9c-4c8e-b5ec-128a11564946.html"
+external_record: "https://app.cavedb.net/share/945bec03-df9c-4c8e-b5ec-128a11564946.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ altitude: "185 m"
 vertical_access: "Yes"
 goes_to_water: "Yes"
 source: "CavesofIreland.com"
-cavedb: "https://app.cavedb.net/share/715eaa28-001d-4fbe-aa88-41a317feea96.html"
+external_record: "https://app.cavedb.net/share/715eaa28-001d-4fbe-aa88-41a317feea96.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ altitude: "47 m"
 vertical_access: "No"
 goes_to_water: "No"
 source: "G11037_Parishplan_warwin"
-cavedb: "https://app.cavedb.net/share/c0bf9f68-ac99-4c53-8efb-83d34c8a3d06.html"
+external_record: "https://app.cavedb.net/share/c0bf9f68-ac99-4c53-8efb-83d34c8a3d06.html"
 tags:
   - caving
 status: seed

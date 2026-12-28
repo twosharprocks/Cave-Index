@@ -9,7 +9,7 @@ address: "79, Stringy Bark Rd, Burrungule, South Australia, AUS, 5291"
 latitude: -37.73885000000001
 longitude: 140.60834899999998
 altitude: "61 m"
-cavedb: "https://app.cavedb.net/share/a701374c-1b5f-4382-b020-15cb98d4c8ee.html"
+external_record: "https://app.cavedb.net/share/a701374c-1b5f-4382-b020-15cb98d4c8ee.html"
 tags:
   - caving
 status: seed

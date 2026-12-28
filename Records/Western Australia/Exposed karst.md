@@ -9,7 +9,7 @@ address: "Unnamed Road, Shire of Dundas, Western Australia, AUS, 6443"
 latitude: -32.045142999999996
 longitude: 126.17693699999995
 altitude: "88 m"
-cavedb: "https://app.cavedb.net/share/3ef0d80a-3686-49cd-b4c8-589542271a50.html"
+external_record: "https://app.cavedb.net/share/3ef0d80a-3686-49cd-b4c8-589542271a50.html"
 tags:
   - caving
 status: seed

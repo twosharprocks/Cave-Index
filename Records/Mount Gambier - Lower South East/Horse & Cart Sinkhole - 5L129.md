@@ -23,7 +23,7 @@ tourism_potential: "Low"
 source: "Forestry SA"
 metadata_sources:
   - "maximum_depth_alternatives: Cave Diving Down Under; https://www.cavediving.net.au/index.php/siteinfo/?site=31"
-cavedb: "https://app.cavedb.net/share/cc74a70d-bb11-4ee6-9fa8-aca74cfbd2d4.html"
+external_record: "https://app.cavedb.net/share/cc74a70d-bb11-4ee6-9fa8-aca74cfbd2d4.html"
 tags:
   - caving
 status: seed

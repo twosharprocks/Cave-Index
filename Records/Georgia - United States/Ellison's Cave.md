@@ -13,7 +13,7 @@ altitude: 302 m
 vertical_access: "Yes"
 surveyed_length: "19827 m"
 source: "https://maps.app.goo.gl/RUwGXwJKpvRtmFUw7"
-cavedb: https://app.cavedb.net/share/5fa04746-3dc8-457b-b22f-e187d496de26.html
+external_record: https://app.cavedb.net/share/5fa04746-3dc8-457b-b22f-e187d496de26.html
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Narrina Rd, Narrina, South Australia, AUS, 5730"
 latitude: -30.972250000000003
 longitude: 138.84317
 altitude: "548 m"
-cavedb: "https://app.cavedb.net/share/61d10330-f3c3-4e41-8b2e-1e896844f607.html"
+external_record: "https://app.cavedb.net/share/61d10330-f3c3-4e41-8b2e-1e896844f607.html"
 tags:
   - caving
 status: seed

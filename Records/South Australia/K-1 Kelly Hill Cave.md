@@ -13,7 +13,7 @@ address: "Hanson Bay Hike, Karatta, South Australia, AUS, 5223"
 latitude: -35.98098847079052
 longitude: 136.90738320350647
 altitude: "51 m"
-cavedb: "https://app.cavedb.net/share/a819a068-5d99-4266-92fa-89f667277d7f.html"
+external_record: "https://app.cavedb.net/share/a819a068-5d99-4266-92fa-89f667277d7f.html"
 tags:
   - caving
 status: seed

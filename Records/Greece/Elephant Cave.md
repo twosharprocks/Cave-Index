@@ -15,7 +15,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "Omega Divers"
-cavedb: "https://app.cavedb.net/share/da650fec-78e9-43e6-a2cc-ebc3cdca7b0e.html"
+external_record: "https://app.cavedb.net/share/da650fec-78e9-43e6-a2cc-ebc3cdca7b0e.html"
 tags:
   - caving
 status: seed

@@ -11,7 +11,7 @@ latitude: -30.95156
 longitude: 138.84502999999995
 altitude: "521 m"
 source: "ExplorOz"
-cavedb: "https://app.cavedb.net/share/d211ce0b-09dd-4fcd-8ca3-33ec0dc75dad.html"
+external_record: "https://app.cavedb.net/share/d211ce0b-09dd-4fcd-8ca3-33ec0dc75dad.html"
 tags:
   - caving
 status: seed

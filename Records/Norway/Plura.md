@@ -18,7 +18,7 @@ water_type: "Fresh"
 tidal: "No"
 maximum_depth: "135 m"
 tourism_potential: "Medium"
-cavedb: "https://app.cavedb.net/share/454886a8-370d-4b17-bdcb-5e567547f4d8.html"
+external_record: "https://app.cavedb.net/share/454886a8-370d-4b17-bdcb-5e567547f4d8.html"
 tags:
   - caving
 status: seed

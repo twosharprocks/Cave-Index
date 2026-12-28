@@ -8,7 +8,7 @@ address: "C192, Caveton, South Australia, AUS, 5291"
 latitude: -37.974447
 longitude: 140.84629100000006
 altitude: "36 m"
-cavedb: "https://app.cavedb.net/share/d357ecc1-dbb4-480b-9a87-c226f5f8ee6a.html"
+external_record: "https://app.cavedb.net/share/d357ecc1-dbb4-480b-9a87-c226f5f8ee6a.html"
 tags:
   - caving
 status: seed

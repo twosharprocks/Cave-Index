@@ -9,7 +9,7 @@ address: "McArthur, Northern Territory, AUS, 0852"
 latitude: -15.964011
 longitude: 136.085962
 altitude: "75 m"
-cavedb: "https://app.cavedb.net/share/75551aad-5484-425d-8861-e2470689aea5.html"
+external_record: "https://app.cavedb.net/share/75551aad-5484-425d-8861-e2470689aea5.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "17, Ferguson Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.85597899999999
 longitude: 140.70114
 altitude: "43 m"
-cavedb: "https://app.cavedb.net/share/2b4c4ae4-fb98-4ba3-9ba8-d7544a08e416.html"
+external_record: "https://app.cavedb.net/share/2b4c4ae4-fb98-4ba3-9ba8-d7544a08e416.html"
 tags:
   - caving
 status: seed

@@ -19,7 +19,7 @@ highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tourism_potential: "Medium"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/2f38dcb5-7d4d-48c3-bdb5-0f8cde3a5b59.html"
+external_record: "https://app.cavedb.net/share/2f38dcb5-7d4d-48c3-bdb5-0f8cde3a5b59.html"
 tags:
   - caving
 status: seed

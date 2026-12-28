@@ -12,7 +12,7 @@ altitude: "13 m"
 exploration_potential: "Medium"
 tourism_potential: "Low"
 source: "CFS3"
-cavedb: "https://app.cavedb.net/share/6895e57f-a58e-4c53-85f8-1aeee36795c5.html"
+external_record: "https://app.cavedb.net/share/6895e57f-a58e-4c53-85f8-1aeee36795c5.html"
 tags:
   - caving
 status: seed

@@ -15,7 +15,7 @@ altitude: "1098 m"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "GAEM"
-cavedb: "https://app.cavedb.net/share/d5d359f9-30cc-46de-8f55-a824f5efaa20.html"
+external_record: "https://app.cavedb.net/share/d5d359f9-30cc-46de-8f55-a824f5efaa20.html"
 tags:
   - caving
 status: seed

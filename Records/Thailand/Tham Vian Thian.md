@@ -10,7 +10,7 @@ address: "Tanon Tee Maimi Shue, Mueang Krabi District, Krabi, THA, 81000"
 latitude: 8.10574
 longitude: 98.87783
 altitude: "38 m"
-cavedb: "https://app.cavedb.net/share/3a77ad75-bca3-4a3b-92bb-54eb385b386e.html"
+external_record: "https://app.cavedb.net/share/3a77ad75-bca3-4a3b-92bb-54eb385b386e.html"
 tags:
   - caving
 status: seed

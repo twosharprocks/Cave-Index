@@ -8,7 +8,7 @@ address: "Mount Salt Rd, Kongorong, South Australia, AUS, 5291"
 latitude: -37.92192399999999
 longitude: 140.57883000000004
 altitude: "15 m"
-cavedb: "https://app.cavedb.net/share/99f758e1-3b9d-48ca-b8e1-70d3a89bf7eb.html"
+external_record: "https://app.cavedb.net/share/99f758e1-3b9d-48ca-b8e1-70d3a89bf7eb.html"
 tags:
   - caving
 status: seed

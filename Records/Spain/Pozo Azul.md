@@ -20,7 +20,7 @@ maximum_depth: "70 m"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "GoogleMaps"
-cavedb: "https://app.cavedb.net/share/5ec71750-c891-4983-967c-19362a608502.html"
+external_record: "https://app.cavedb.net/share/5ec71750-c891-4983-967c-19362a608502.html"
 tags:
   - caving
 status: seed

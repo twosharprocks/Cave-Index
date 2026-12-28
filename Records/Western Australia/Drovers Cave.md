@@ -16,7 +16,7 @@ address: "Warradarge, Western Australia, AUS, 6518"
 latitude: -29.939999999999998
 longitude: 115.09799999999996
 altitude: "46 m"
-cavedb: "https://app.cavedb.net/share/2887f934-738d-4f8a-939e-ccdcde7a9d6e.html"
+external_record: "https://app.cavedb.net/share/2887f934-738d-4f8a-939e-ccdcde7a9d6e.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Caroline Headquarters Rd, Yahl, South Australia, AUS, 5291"
 latitude: -37.921482
 longitude: 140.849924
 altitude: "43 m"
-cavedb: "https://app.cavedb.net/share/4a8e1c0b-ab2b-425f-8463-9833b49a19ce.html"
+external_record: "https://app.cavedb.net/share/4a8e1c0b-ab2b-425f-8463-9833b49a19ce.html"
 tags:
   - caving
 status: seed

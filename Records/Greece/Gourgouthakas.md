@@ -20,7 +20,7 @@ water_type: "Fresh"
 tidal: "No"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/01ceadc6-1f34-4d1c-8239-bff1c936875d.html"
+external_record: "https://app.cavedb.net/share/01ceadc6-1f34-4d1c-8239-bff1c936875d.html"
 tags:
   - caving
 status: seed

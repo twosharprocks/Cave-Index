@@ -14,7 +14,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "Robin Cuesta"
-cavedb: "https://app.cavedb.net/share/ab4158bd-d5ca-440e-b18a-bcbf1d7fde44.html"
+external_record: "https://app.cavedb.net/share/ab4158bd-d5ca-440e-b18a-bcbf1d7fde44.html"
 tags:
   - caving
 status: seed

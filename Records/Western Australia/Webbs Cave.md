@@ -9,7 +9,7 @@ address: "Mundrabilla, Western Australia, AUS, 6443"
 latitude: -31.770342999999997
 longitude: 127.81863199999998
 altitude: "87 m"
-cavedb: "https://app.cavedb.net/share/fc0b8b07-de05-43c7-b041-4bd697ce24b4.html"
+external_record: "https://app.cavedb.net/share/fc0b8b07-de05-43c7-b041-4bd697ce24b4.html"
 tags:
   - caving
 status: seed

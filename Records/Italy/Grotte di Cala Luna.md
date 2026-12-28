@@ -14,7 +14,7 @@ access_and_warnings: "Cave with confirmed coordinates. Big enough for backmounte
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "WikiCave.org"
-cavedb: "https://app.cavedb.net/share/d3c020e4-a1d9-4147-8d45-14568787200c.html"
+external_record: "https://app.cavedb.net/share/d3c020e4-a1d9-4147-8d45-14568787200c.html"
 tags:
   - caving
 status: seed

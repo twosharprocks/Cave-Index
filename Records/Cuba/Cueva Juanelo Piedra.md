@@ -17,7 +17,7 @@ has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
 source: "https://mapcarta.com/N7180016385"
-cavedb: "https://app.cavedb.net/share/b934d404-e2c2-4e38-b510-dc227f7033bc.html"
+external_record: "https://app.cavedb.net/share/b934d404-e2c2-4e38-b510-dc227f7033bc.html"
 tags:
   - caving
 status: seed

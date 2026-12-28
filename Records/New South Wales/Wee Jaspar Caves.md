@@ -13,7 +13,7 @@ altitude: "470 m"
 exploration_potential: "High"
 tourism_potential: "Low"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/54159c84-14d6-491a-8150-ad861c688259.html"
+external_record: "https://app.cavedb.net/share/54159c84-14d6-491a-8150-ad861c688259.html"
 tags:
   - caving
 status: seed

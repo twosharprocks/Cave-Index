@@ -9,7 +9,7 @@ address: "Unnamed Road, Glenelg Shire, Victoria, AUS, 3304"
 latitude: -37.979788
 longitude: 141.255037
 altitude: "26 m"
-cavedb: "https://app.cavedb.net/share/6d489f7f-8655-4426-a579-b91ea3cc29b2.html"
+external_record: "https://app.cavedb.net/share/6d489f7f-8655-4426-a579-b91ea3cc29b2.html"
 tags:
   - caving
 status: seed

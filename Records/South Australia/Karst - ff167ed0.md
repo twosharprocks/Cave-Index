@@ -8,7 +8,7 @@ address: "Tillers Rd, Wye, South Australia, AUS, 5291"
 latitude: -38.00946299999998
 longitude: 140.865362
 altitude: "14 m"
-cavedb: "https://app.cavedb.net/share/ff167ed0-bd7f-4caa-8400-eadfec803eba.html"
+external_record: "https://app.cavedb.net/share/ff167ed0-bd7f-4caa-8400-eadfec803eba.html"
 tags:
   - caving
 status: seed

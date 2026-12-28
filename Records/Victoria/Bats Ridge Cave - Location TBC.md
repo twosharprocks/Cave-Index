@@ -16,7 +16,7 @@ altitude: "78 m"
 exploration_potential: "High"
 tourism_potential: "Low"
 source: "Mindat.org"
-cavedb: "https://app.cavedb.net/share/7d39ab32-aaf9-4d5d-9d32-85cb39ded3f7.html"
+external_record: "https://app.cavedb.net/share/7d39ab32-aaf9-4d5d-9d32-85cb39ded3f7.html"
 tags:
   - caving
 status: seed

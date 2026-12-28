@@ -26,7 +26,7 @@ tidal: "No"
 maximum_depth: "12 m"
 tourism_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/79dbb77a-618b-4c60-baa7-d8eb7559aed2.html"
+external_record: "https://app.cavedb.net/share/79dbb77a-618b-4c60-baa7-d8eb7559aed2.html"
 tags:
   - caving
 status: seed

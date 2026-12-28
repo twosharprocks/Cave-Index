@@ -10,7 +10,7 @@ address: "Jl. [[Danau Napabale]], Muna Regency, South East Sulawesi, IDN, 93658"
 latitude: -4.926872
 longitude: 122.75073
 altitude: "9 m"
-cavedb: "https://app.cavedb.net/share/c49c8d40-d3e6-46be-8d7b-2c62705d9316.html"
+external_record: "https://app.cavedb.net/share/c49c8d40-d3e6-46be-8d7b-2c62705d9316.html"
 tags:
   - caving
 status: seed

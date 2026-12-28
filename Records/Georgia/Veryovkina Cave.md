@@ -16,7 +16,7 @@ longitude: 40.35639000000003
 altitude: 2626 m
 goes_to_water: "Yes"
 data_quality_notes: "The opening comparison describes Krubera Cave. The stored altitude and the quoted Veryovkina entrance elevation disagree and remain unverified."
-cavedb: https://app.cavedb.net/share/ba70c4fb-b776-44ed-ba87-d36cabe17b18.html
+external_record: https://app.cavedb.net/share/ba70c4fb-b776-44ed-ba87-d36cabe17b18.html
 tags:
   - caving
 status: seed

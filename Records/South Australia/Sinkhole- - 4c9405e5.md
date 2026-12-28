@@ -8,7 +8,7 @@ address: "113, Glencoe Rd, Glencoe, South Australia, AUS, 5291"
 latitude: -37.69325900000001
 longitude: 140.61600499999997
 altitude: "68 m"
-cavedb: "https://app.cavedb.net/share/4c9405e5-0df4-4079-b39c-da05fb5fb9ff.html"
+external_record: "https://app.cavedb.net/share/4c9405e5-0df4-4079-b39c-da05fb5fb9ff.html"
 tags:
   - caving
 status: seed

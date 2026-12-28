@@ -14,7 +14,7 @@ altitude: "73 m"
 access_and_warnings: "Forestry"
 exploration_potential: "High"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/7dbeb2f4-651e-4367-9d7c-f90038099b69.html"
+external_record: "https://app.cavedb.net/share/7dbeb2f4-651e-4367-9d7c-f90038099b69.html"
 tags:
   - caving
 status: seed

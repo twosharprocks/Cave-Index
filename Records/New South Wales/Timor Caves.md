@@ -9,7 +9,7 @@ address: "Sargeants Gap Rd, Upper Hunter Shire Council, New South Wales, AUS, 23
 latitude: -31.693073999999996
 longitude: 151.12496899999996
 altitude: "541 m"
-cavedb: "https://app.cavedb.net/share/862ef963-89b0-41a8-9eaf-ddc1328a0eff.html"
+external_record: "https://app.cavedb.net/share/862ef963-89b0-41a8-9eaf-ddc1328a0eff.html"
 tags:
   - caving
 status: seed

@@ -20,7 +20,7 @@ water_type: "Fresh"
 tidal: "No"
 maximum_depth: "15 m"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/690ebf2b-5344-4afd-b6c8-9b6cf96699a9.html"
+external_record: "https://app.cavedb.net/share/690ebf2b-5344-4afd-b6c8-9b6cf96699a9.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "447, McLeans Rd, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.94105200000001
 longitude: 140.67378499999995
 altitude: "17 m"
-cavedb: "https://app.cavedb.net/share/8e9c0e70-3562-4295-9dbe-6d9c56a9d750.html"
+external_record: "https://app.cavedb.net/share/8e9c0e70-3562-4295-9dbe-6d9c56a9d750.html"
 tags:
   - caving
 status: seed

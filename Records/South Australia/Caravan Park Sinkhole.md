@@ -9,7 +9,7 @@ address: "12, Krummel St, Mount Gambier, South Australia, AUS, 5290"
 latitude: -37.83149905439484
 longitude: 140.78458338975906
 altitude: "42 m"
-cavedb: "https://app.cavedb.net/share/2594193f-a563-40a5-9cd8-b38643825ead.html"
+external_record: "https://app.cavedb.net/share/2594193f-a563-40a5-9cd8-b38643825ead.html"
 tags:
   - caving
 status: seed

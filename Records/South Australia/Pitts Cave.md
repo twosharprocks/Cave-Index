@@ -18,7 +18,7 @@ exploration_potential: "High"
 has_showers: "No"
 has_toilets: "No"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/16d33a6a-7598-4946-bbdf-fe2a95877d19.html"
+external_record: "https://app.cavedb.net/share/16d33a6a-7598-4946-bbdf-fe2a95877d19.html"
 tags:
   - caving
 status: seed

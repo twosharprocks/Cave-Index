@@ -18,7 +18,7 @@ has_toilets: "No"
 has_phone: "Yes"
 tourism_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/6d1ba8f8-be4c-4db8-b7dd-ca1155a2c7f2.html"
+external_record: "https://app.cavedb.net/share/6d1ba8f8-be4c-4db8-b7dd-ca1155a2c7f2.html"
 tags:
   - caving
 status: seed

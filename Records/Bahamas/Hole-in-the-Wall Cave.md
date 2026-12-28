@@ -13,7 +13,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 tourism_potential: "Low"
 source: "Research Paper"
-cavedb: "https://app.cavedb.net/share/04119a40-903e-4ab6-be99-84f6c49759ae.html"
+external_record: "https://app.cavedb.net/share/04119a40-903e-4ab6-be99-84f6c49759ae.html"
 tags:
   - caving
 status: seed

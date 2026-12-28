@@ -47,7 +47,7 @@ metadata_sources:
   - "exploration_status: ASF; https://kid.caves.org.au/kid/"
   - "goes_to_water corroborated by ASF"
   - "maximum_depth_alternatives: Cave Diving Down Under; https://www.cavediving.net.au/index.php/siteinfo/?site=28"
-cavedb: "https://app.cavedb.net/share/da15a321-1c96-4ce2-a836-5facbea53027.html"
+external_record: "https://app.cavedb.net/share/da15a321-1c96-4ce2-a836-5facbea53027.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Cocklebiddy, Western Australia, AUS, 6443"
 latitude: -32.07362899999998
 longitude: 126.41558699999996
 altitude: "77 m"
-cavedb: "https://app.cavedb.net/share/4fbd1f8e-b338-41a2-9966-111d929d5b9d.html"
+external_record: "https://app.cavedb.net/share/4fbd1f8e-b338-41a2-9966-111d929d5b9d.html"
 tags:
   - caving
 status: seed

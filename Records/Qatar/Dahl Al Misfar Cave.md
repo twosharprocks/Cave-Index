@@ -7,7 +7,7 @@ address: "الشيحانية, QAT"
 latitude: 25.174960999999996
 longitude: 51.21178699999996
 altitude: "44 m"
-cavedb: "https://app.cavedb.net/share/6a0e378f-832c-444d-b63d-4b0d2fe12827.html"
+external_record: "https://app.cavedb.net/share/6a0e378f-832c-444d-b63d-4b0d2fe12827.html"
 tags:
   - caving
 status: seed

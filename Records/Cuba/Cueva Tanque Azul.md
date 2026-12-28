@@ -24,7 +24,7 @@ temperature: "24–27 °C"
 has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
-cavedb: "https://app.cavedb.net/share/a5937898-434c-47d4-a78e-62fdb4243e72.html"
+external_record: "https://app.cavedb.net/share/a5937898-434c-47d4-a78e-62fdb4243e72.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ altitude: "8 m"
 goes_to_water: "Yes"
 rating: TDI Cavern
 cave_rating: "Basic"
-cavedb: https://app.cavedb.net/share/035ec8a7-eae4-47fe-a004-9484c9e671df.html
+external_record: https://app.cavedb.net/share/035ec8a7-eae4-47fe-a004-9484c9e671df.html
 tags:
   - caving
 status: seed

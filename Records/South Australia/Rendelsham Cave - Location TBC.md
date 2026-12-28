@@ -15,7 +15,7 @@ altitude: "25 m"
 exploration_potential: "High"
 tourism_potential: "High"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/229ba385-8219-4000-b292-e91a0d716bee.html"
+external_record: "https://app.cavedb.net/share/229ba385-8219-4000-b292-e91a0d716bee.html"
 tags:
   - caving
 status: seed

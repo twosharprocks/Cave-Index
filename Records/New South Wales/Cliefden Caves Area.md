@@ -11,7 +11,7 @@ longitude: 148.898907
 altitude: "426 m"
 exploration_potential: "High"
 source: "SUSS"
-cavedb: "https://app.cavedb.net/share/460292d4-3d14-4f66-8036-86939d78ed6f.html"
+external_record: "https://app.cavedb.net/share/460292d4-3d14-4f66-8036-86939d78ed6f.html"
 tags:
   - caving
 status: seed

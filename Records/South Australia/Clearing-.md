@@ -8,7 +8,7 @@ address: "Donovans Rd, Wye, South Australia, AUS, 5291"
 latitude: -38.013146000000006
 longitude: 140.93445700000007
 altitude: "36 m"
-cavedb: "https://app.cavedb.net/share/856f8f6a-2ec5-46b6-ad8d-dab18111d3e5.html"
+external_record: "https://app.cavedb.net/share/856f8f6a-2ec5-46b6-ad8d-dab18111d3e5.html"
 tags:
   - caving
 status: seed

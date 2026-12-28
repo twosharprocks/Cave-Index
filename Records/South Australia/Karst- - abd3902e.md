@@ -11,7 +11,7 @@ longitude: 140.70356700000002
 altitude: "45 m"
 exploration_potential: "VeryHigh"
 source: "Identified by satellite"
-cavedb: "https://app.cavedb.net/share/abd3902e-9428-4d37-99ed-28667b7fcc53.html"
+external_record: "https://app.cavedb.net/share/abd3902e-9428-4d37-99ed-28667b7fcc53.html"
 tags:
   - caving
 status: seed

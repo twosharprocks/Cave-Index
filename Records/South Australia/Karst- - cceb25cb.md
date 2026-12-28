@@ -8,7 +8,7 @@ address: "Mitchell Rd, The District Council of Grant, South Australia, AUS, 5291
 latitude: -37.833935
 longitude: 140.70549
 altitude: "35 m"
-cavedb: "https://app.cavedb.net/share/cceb25cb-4425-4399-8577-71449b03ab95.html"
+external_record: "https://app.cavedb.net/share/cceb25cb-4425-4399-8577-71449b03ab95.html"
 tags:
   - caving
 status: seed

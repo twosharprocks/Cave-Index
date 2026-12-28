@@ -8,7 +8,7 @@ address: "Blacks Waterhole Trak, Mount Richmond, Victoria, AUS, 3305"
 latitude: -38.24872141579536
 longitude: 141.39180064201355
 altitude: "107 m"
-cavedb: "https://app.cavedb.net/share/1321abe1-19d1-47c6-9a59-1524c01130cd.html"
+external_record: "https://app.cavedb.net/share/1321abe1-19d1-47c6-9a59-1524c01130cd.html"
 tags:
   - caving
 status: seed

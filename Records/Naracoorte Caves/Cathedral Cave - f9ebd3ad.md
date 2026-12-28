@@ -10,7 +10,7 @@ address: "World Heritage Hike, Joanna, South Australia, AUS, 5271"
 latitude: -37.037147000000004
 longitude: 140.79772300000002
 altitude: "89 m"
-cavedb: "https://app.cavedb.net/share/f9ebd3ad-8ac1-4d62-b4c3-cd431cb2995e.html"
+external_record: "https://app.cavedb.net/share/f9ebd3ad-8ac1-4d62-b4c3-cd431cb2995e.html"
 tags:
   - caving
 status: seed

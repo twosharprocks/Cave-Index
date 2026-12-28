@@ -14,7 +14,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Low"
 source: "https://en.wikipedia.org/wiki/Oyun_Musa"
-cavedb: "https://app.cavedb.net/share/fb2ecec9-ceab-4ba3-8315-e64a3bc759f0.html"
+external_record: "https://app.cavedb.net/share/fb2ecec9-ceab-4ba3-8315-e64a3bc759f0.html"
 tags:
   - caving
 status: seed

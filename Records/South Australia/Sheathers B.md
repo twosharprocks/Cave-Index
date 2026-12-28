@@ -16,7 +16,7 @@ access_and_warnings: "Forestry"
 rating: CDAA Cave, TDI Intro to Cave
 cave_rating: "Cave"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/c9d72c9a-fad4-425d-9b1b-270919681590.html"
+external_record: "https://app.cavedb.net/share/c9d72c9a-fad4-425d-9b1b-270919681590.html"
 tags:
   - caving
 status: seed

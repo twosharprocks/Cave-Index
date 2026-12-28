@@ -8,7 +8,7 @@ address: "Eight Mile Creek Rd, Wye, South Australia, AUS, 5291"
 latitude: -37.970999785970804
 longitude: 140.83483926951885
 altitude: "33 m"
-cavedb: "https://app.cavedb.net/share/e7b8505e-d54f-44fd-b8c1-d2830eaeb8fe.html"
+external_record: "https://app.cavedb.net/share/e7b8505e-d54f-44fd-b8c1-d2830eaeb8fe.html"
 tags:
   - caving
 status: seed

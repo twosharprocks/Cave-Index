@@ -11,7 +11,7 @@ longitude: 140.7249927520752
 altitude: "29 m"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
-cavedb: "https://app.cavedb.net/share/f66d9c26-1158-4e5a-802f-7f485dc5ab94.html"
+external_record: "https://app.cavedb.net/share/f66d9c26-1158-4e5a-802f-7f485dc5ab94.html"
 tags:
   - caving
 status: seed

@@ -10,7 +10,7 @@ longitude: 32.40189499999997
 altitude: 258 m
 tourism_potential: "High"
 source: "Antalya.com.tr"
-cavedb: https://app.cavedb.net/share/4366c06c-fbd0-4a8b-9f49-2212fea47651.html
+external_record: https://app.cavedb.net/share/4366c06c-fbd0-4a8b-9f49-2212fea47651.html
 tags:
   - caving
 status: seed

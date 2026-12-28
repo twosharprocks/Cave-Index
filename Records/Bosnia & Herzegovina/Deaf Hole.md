@@ -12,7 +12,7 @@ altitude: "749 m"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
-cavedb: "https://app.cavedb.net/share/c78b4fa3-c2d2-4c4b-b406-53b55918844c.html"
+external_record: "https://app.cavedb.net/share/c78b4fa3-c2d2-4c4b-b406-53b55918844c.html"
 tags:
   - caving
 status: seed

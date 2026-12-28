@@ -8,7 +8,7 @@ region:
 state: Christmas Island
 latitude: -10.49219800000003
 longitude: 105.64298600000006
-cavedb: https://app.cavedb.net/#/place/0bc8566f-7f20-4874-8b45-baad5f0758fe
+external_record: https://app.cavedb.net/#/place/0bc8566f-7f20-4874-8b45-baad5f0758fe
 tags:
   - caving
 status: seed

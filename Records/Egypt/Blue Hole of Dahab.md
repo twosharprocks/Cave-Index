@@ -13,7 +13,7 @@ goes_to_water: "Yes"
 water_type: "Salt"
 tidal: "No"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/6a53f785-9594-4aa7-98d3-4fef4f93a27d.html"
+external_record: "https://app.cavedb.net/share/6a53f785-9594-4aa7-98d3-4fef4f93a27d.html"
 tags:
   - caving
 status: seed

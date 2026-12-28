@@ -14,7 +14,7 @@ exploration_potential: "Medium"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
-cavedb: "https://app.cavedb.net/share/e2a2d277-a575-4f54-a899-1c2402ecbbe7.html"
+external_record: "https://app.cavedb.net/share/e2a2d277-a575-4f54-a899-1c2402ecbbe7.html"
 tags:
   - caving
 status: seed

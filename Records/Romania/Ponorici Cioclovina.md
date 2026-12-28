@@ -14,7 +14,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/3e2522fa-3b2b-4954-9633-1f271199c7b9.html"
+external_record: "https://app.cavedb.net/share/3e2522fa-3b2b-4954-9633-1f271199c7b9.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ access_and_warnings: "Snorkelling"
 vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "Yes"
-cavedb: "https://app.cavedb.net/share/3c382544-a910-4581-bef7-80c5ca083db1.html"
+external_record: "https://app.cavedb.net/share/3c382544-a910-4581-bef7-80c5ca083db1.html"
 tags:
   - caving
 status: seed

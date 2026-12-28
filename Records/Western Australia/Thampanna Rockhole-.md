@@ -8,7 +8,7 @@ address: "Old Coach Rd, Mundrabilla, Western Australia, AUS, 6443"
 latitude: -31.699090000000012
 longitude: 127.67372
 altitude: "101 m"
-cavedb: "https://app.cavedb.net/share/d129877c-1946-40be-ac33-19983f0e8318.html"
+external_record: "https://app.cavedb.net/share/d129877c-1946-40be-ac33-19983f0e8318.html"
 tags:
   - caving
 status: seed

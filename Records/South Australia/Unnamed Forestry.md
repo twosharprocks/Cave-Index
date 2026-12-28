@@ -11,7 +11,7 @@ longitude: 140.65739600000006
 altitude: "73 m"
 exploration_potential: "Medium"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/05a8e7f6-b807-4bf9-a97a-eb870d817f4c.html"
+external_record: "https://app.cavedb.net/share/05a8e7f6-b807-4bf9-a97a-eb870d817f4c.html"
 tags:
   - caving
 status: seed

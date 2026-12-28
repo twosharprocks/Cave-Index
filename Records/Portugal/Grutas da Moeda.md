@@ -13,7 +13,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
 source: "https://www.visitportugal.com/en/NR/exeres/EAC70115-FA0D-4A09-AC8A-7A35E20FCAC3"
-cavedb: "https://app.cavedb.net/share/dd11a56a-bb8f-4e16-a2fd-33bb9fefa9bf.html"
+external_record: "https://app.cavedb.net/share/dd11a56a-bb8f-4e16-a2fd-33bb9fefa9bf.html"
 tags:
   - caving
 status: seed

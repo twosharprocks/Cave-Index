@@ -14,7 +14,7 @@ goes_to_water: "No"
 has_showers: "No"
 has_toilets: "No"
 source: "MapCarta"
-cavedb: "https://app.cavedb.net/share/cfe7a061-f2bb-42d9-90c5-102683446b22.html"
+external_record: "https://app.cavedb.net/share/cfe7a061-f2bb-42d9-90c5-102683446b22.html"
 tags:
   - caving
 status: seed

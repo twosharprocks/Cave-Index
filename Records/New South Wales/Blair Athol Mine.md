@@ -27,7 +27,7 @@ has_toilets: "No"
 has_phone: "No"
 tourism_potential: "Low"
 source: "https://dingogap.net.au/places/blair-athol-no-4-coal-mine"
-cavedb: "https://app.cavedb.net/share/23a60cbb-8c98-43fd-b400-6b595ef7a098.html"
+external_record: "https://app.cavedb.net/share/23a60cbb-8c98-43fd-b400-6b595ef7a098.html"
 tags:
   - caving
 status: seed

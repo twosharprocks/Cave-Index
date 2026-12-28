@@ -17,7 +17,7 @@ water_type: "Fresh"
 tidal: "No"
 tourism_potential: "Low"
 source: "https://en.m.wikipedia.org/wiki/Friouato_caves"
-cavedb: "https://app.cavedb.net/share/b3b5a367-fd79-4c81-8ef5-6ec484c694c0.html"
+external_record: "https://app.cavedb.net/share/b3b5a367-fd79-4c81-8ef5-6ec484c694c0.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Βάρη, Αττική, GRC, 166 73"
 latitude: 37.85813999999999
 longitude: 23.801860000000033
 altitude: "264 m"
-cavedb: "https://app.cavedb.net/share/a2a353f2-b746-46b2-a962-6dee5f979d29.html"
+external_record: "https://app.cavedb.net/share/a2a353f2-b746-46b2-a962-6dee5f979d29.html"
 tags:
   - caving
 status: seed

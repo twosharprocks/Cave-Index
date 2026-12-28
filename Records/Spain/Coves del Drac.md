@@ -13,7 +13,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 tourism_potential: "High"
 source: "Wikicave.org"
-cavedb: "https://app.cavedb.net/share/658d84b0-1cf6-4e39-a1aa-67d6279b8777.html"
+external_record: "https://app.cavedb.net/share/658d84b0-1cf6-4e39-a1aa-67d6279b8777.html"
 tags:
   - caving
 status: seed

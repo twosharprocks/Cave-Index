@@ -10,7 +10,7 @@ address: "Jl. Trans, Muna Regency, South East Sulawesi, IDN, 93662"
 latitude: -5.187485
 longitude: 122.580146
 altitude: "16 m"
-cavedb: "https://app.cavedb.net/share/8ab0b644-ef41-4250-877b-f993fcc63955.html"
+external_record: "https://app.cavedb.net/share/8ab0b644-ef41-4250-877b-f993fcc63955.html"
 tags:
   - caving
 status: seed

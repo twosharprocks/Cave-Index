@@ -9,7 +9,7 @@ address: "Princes Hwy, Burrungule, South Australia, AUS, 5291"
 latitude: -37.74503899999999
 longitude: 140.601407
 altitude: "41 m"
-cavedb: "https://app.cavedb.net/share/1814bcce-a745-4388-b70c-a1020f038a74.html"
+external_record: "https://app.cavedb.net/share/1814bcce-a745-4388-b70c-a1020f038a74.html"
 tags:
   - caving
 status: seed

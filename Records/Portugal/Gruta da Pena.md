@@ -18,7 +18,7 @@ highest_cave_rating: "Advanced"
 maximum_depth: "18 m"
 tourism_potential: "Medium"
 source: "https://www.portugaldive.com/best-dives/spot/gruta-da-pena-13.html"
-cavedb: "https://app.cavedb.net/share/aab2e73c-e1c1-42b3-9749-ef36e057049c.html"
+external_record: "https://app.cavedb.net/share/aab2e73c-e1c1-42b3-9749-ef36e057049c.html"
 tags:
   - caving
 status: seed

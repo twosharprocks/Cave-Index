@@ -10,7 +10,7 @@ latitude: -34.80337
 longitude: 150.01999
 altitude: "548 m"
 source: "NUCC"
-cavedb: "https://app.cavedb.net/share/cee604f3-7f51-4d76-9a12-346b3053b604.html"
+external_record: "https://app.cavedb.net/share/cee604f3-7f51-4d76-9a12-346b3053b604.html"
 tags:
   - caving
 status: seed

@@ -10,7 +10,7 @@ latitude: -15.030833333333334
 longitude: 167.0583333333334
 altitude: "7 m"
 source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
-cavedb: "https://app.cavedb.net/share/a3a7dc52-55f3-489e-bed2-98468bad3493.html"
+external_record: "https://app.cavedb.net/share/a3a7dc52-55f3-489e-bed2-98468bad3493.html"
 tags:
   - caving
 status: seed

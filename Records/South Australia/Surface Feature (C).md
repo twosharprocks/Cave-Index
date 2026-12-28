@@ -9,7 +9,7 @@ address: "Vickerys Rd, Burrungule, South Australia, AUS, 5291"
 latitude: -37.782926
 longitude: 140.55665699999997
 altitude: "45 m"
-cavedb: "https://app.cavedb.net/share/a29aeae2-cd85-4599-910a-b14b1efc2197.html"
+external_record: "https://app.cavedb.net/share/a29aeae2-cd85-4599-910a-b14b1efc2197.html"
 tags:
   - caving
 status: seed

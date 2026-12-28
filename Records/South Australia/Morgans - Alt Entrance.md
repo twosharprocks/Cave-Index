@@ -15,7 +15,7 @@ vertical_access: "Yes"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/f865ea78-38f1-49d7-b5f9-fab140490839.html"
+external_record: "https://app.cavedb.net/share/f865ea78-38f1-49d7-b5f9-fab140490839.html"
 tags:
   - caving
 status: seed

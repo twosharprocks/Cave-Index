@@ -8,7 +8,7 @@ address: "Great South West Walk, Mount Richmond, Victoria, AUS, 3305"
 latitude: -38.053304
 longitude: 141.245046
 altitude: "15 m"
-cavedb: "https://app.cavedb.net/share/c7d49aee-95c2-4aca-bf46-632286726501.html"
+external_record: "https://app.cavedb.net/share/c7d49aee-95c2-4aca-bf46-632286726501.html"
 tags:
   - caving
 status: seed

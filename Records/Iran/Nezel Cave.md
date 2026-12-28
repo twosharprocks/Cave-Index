@@ -11,7 +11,7 @@ vertical_access: "Yes"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
 source: "https://www.facebook.com/groups/caversgroup/permalink/10160151896258639/"
-cavedb: "https://app.cavedb.net/share/4dcd5214-5a79-4081-ac0f-3e745a68f469.html"
+external_record: "https://app.cavedb.net/share/4dcd5214-5a79-4081-ac0f-3e745a68f469.html"
 tags:
   - caving
 status: seed

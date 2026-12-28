@@ -22,7 +22,7 @@ has_showers: "Yes"
 has_toilets: "Yes"
 tourism_potential: "High"
 source: "Steemit"
-cavedb: "https://app.cavedb.net/share/a898c17e-56a1-4a40-9d2a-3f4326cef722.html"
+external_record: "https://app.cavedb.net/share/a898c17e-56a1-4a40-9d2a-3f4326cef722.html"
 tags:
   - caving
 status: seed

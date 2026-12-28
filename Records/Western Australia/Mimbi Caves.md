@@ -10,7 +10,7 @@ latitude: -18.722739999999988
 longitude: 126.06863999999996
 altitude: "237 m"
 access_and_warnings: "- [Source](https://www.mimbicaves.com.au/)"
-cavedb: "https://app.cavedb.net/share/4600405d-cdac-430f-94f9-5a77f679ba1d.html"
+external_record: "https://app.cavedb.net/share/4600405d-cdac-430f-94f9-5a77f679ba1d.html"
 tags:
   - caving
 status: seed

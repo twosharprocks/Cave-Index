@@ -9,7 +9,7 @@ address: "Nambung, Western Australia, AUS, 6521"
 latitude: -30.57584
 longitude: 115.12585999999999
 altitude: "20 m"
-cavedb: "https://app.cavedb.net/share/c7dfdcd1-5799-4936-b8d8-8b7e2bea45c2.html"
+external_record: "https://app.cavedb.net/share/c7dfdcd1-5799-4936-b8d8-8b7e2bea45c2.html"
 tags:
   - caving
 status: seed

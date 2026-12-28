@@ -13,7 +13,7 @@ access_and_warnings: "- [Source](https://www.ocda.org/exploration/sump-diving/ca
 vertical_access: "No"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
-cavedb: "https://app.cavedb.net/share/52a5c638-454d-4362-8417-85e0b85c99ec.html"
+external_record: "https://app.cavedb.net/share/52a5c638-454d-4362-8417-85e0b85c99ec.html"
 tags:
   - caving
 status: seed

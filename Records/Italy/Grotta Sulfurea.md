@@ -15,7 +15,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "Cave Atlas"
-cavedb: "https://app.cavedb.net/share/ac0dcb27-6790-4c9e-907a-e593cba394e8.html"
+external_record: "https://app.cavedb.net/share/ac0dcb27-6790-4c9e-907a-e593cba394e8.html"
 tags:
   - caving
 status: seed

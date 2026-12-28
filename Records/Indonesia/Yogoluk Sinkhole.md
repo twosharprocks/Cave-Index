@@ -11,7 +11,7 @@ altitude: "2036 m"
 vertical_access: "Yes"
 exploration_potential: "High"
 source: "Wondermondo.com"
-cavedb: "https://app.cavedb.net/share/0f719404-c002-4eb4-9839-7e35b3bf3884.html"
+external_record: "https://app.cavedb.net/share/0f719404-c002-4eb4-9839-7e35b3bf3884.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "69, Mount Graham Rd, Mount Burr, South Australia, AUS, 5279"
 latitude: -37.527469999999994
 longitude: 140.446777
 altitude: "146 m"
-cavedb: "https://app.cavedb.net/share/717b6e08-3077-4d7c-8d21-1826011799f0.html"
+external_record: "https://app.cavedb.net/share/717b6e08-3077-4d7c-8d21-1826011799f0.html"
 tags:
   - caving
 status: seed

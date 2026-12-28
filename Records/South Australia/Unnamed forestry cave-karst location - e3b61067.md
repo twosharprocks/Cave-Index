@@ -8,7 +8,7 @@ address: "Pitts Ln, Mount Light, South Australia, AUS, 5271"
 latitude: -37.01176699999999
 longitude: 140.78814
 altitude: "96 m"
-cavedb: "https://app.cavedb.net/share/e3b61067-e2cf-490d-94f6-86dc7794dfed.html"
+external_record: "https://app.cavedb.net/share/e3b61067-e2cf-490d-94f6-86dc7794dfed.html"
 tags:
   - caving
 status: seed

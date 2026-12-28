@@ -14,7 +14,7 @@ altitude: "66 m"
 access_and_warnings: "Private"
 goes_to_water: "Yes"
 source: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_1-11"
-cavedb: "https://app.cavedb.net/share/10e96795-d290-489c-aeb7-4510065a5ccc.html"
+external_record: "https://app.cavedb.net/share/10e96795-d290-489c-aeb7-4510065a5ccc.html"
 tags:
   - caving
 status: seed

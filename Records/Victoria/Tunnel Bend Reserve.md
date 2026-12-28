@@ -16,7 +16,7 @@ family: "Outstanding"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/c3b710dc-0081-4251-a1a1-46c56bd01c75.html"
+external_record: "https://app.cavedb.net/share/c3b710dc-0081-4251-a1a1-46c56bd01c75.html"
 tags:
   - caving
 status: seed

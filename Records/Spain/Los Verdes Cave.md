@@ -20,7 +20,7 @@ has_toilets: "Yes"
 family: "Outstanding"
 tourism_potential: "Medium"
 source: "Google maps"
-cavedb: "https://app.cavedb.net/share/10e8ca57-0aa8-49f9-883e-a8d1ea6e7b63.html"
+external_record: "https://app.cavedb.net/share/10e8ca57-0aa8-49f9-883e-a8d1ea6e7b63.html"
 tags:
   - caving
 status: seed

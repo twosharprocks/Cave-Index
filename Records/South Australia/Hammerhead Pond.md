@@ -17,7 +17,7 @@ vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "Yes"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/0e80bafd-5ef7-4d1e-a22c-a902091252e0.html"
+external_record: "https://app.cavedb.net/share/0e80bafd-5ef7-4d1e-a22c-a902091252e0.html"
 tags:
   - caving
 status: seed

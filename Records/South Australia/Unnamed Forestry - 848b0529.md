@@ -16,7 +16,7 @@ has_toilets: "No"
 has_phone: "No"
 tourism_potential: "Low"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/848b0529-19a2-44ff-a5b1-a48f4bfd8a2b.html"
+external_record: "https://app.cavedb.net/share/848b0529-19a2-44ff-a5b1-a48f4bfd8a2b.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "783, Burrungule Rd, The District Council of Grant, South Australia, AU
 latitude: -37.796672
 longitude: 140.58544099999995
 altitude: "51 m"
-cavedb: "https://app.cavedb.net/share/beb881e5-d11b-42af-99ff-e2702a14a06b.html"
+external_record: "https://app.cavedb.net/share/beb881e5-d11b-42af-99ff-e2702a14a06b.html"
 tags:
   - caving
 status: seed

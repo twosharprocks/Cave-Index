@@ -14,7 +14,7 @@ access_and_warnings: "[[Crystal Cave]] is currently closed until further notice 
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "Explore Parks"
-cavedb: "https://app.cavedb.net/share/4feb9bf8-555d-4c70-a5e6-d874e086d90b.html"
+external_record: "https://app.cavedb.net/share/4feb9bf8-555d-4c70-a5e6-d874e086d90b.html"
 tags:
   - caving
 status: seed

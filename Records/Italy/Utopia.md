@@ -22,7 +22,7 @@ has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
 source: "WikiCave.org"
-cavedb: "https://app.cavedb.net/share/3b0a2857-f589-4dc2-aeb7-d8ded05037c4.html"
+external_record: "https://app.cavedb.net/share/3b0a2857-f589-4dc2-aeb7-d8ded05037c4.html"
 tags:
   - caving
 status: seed

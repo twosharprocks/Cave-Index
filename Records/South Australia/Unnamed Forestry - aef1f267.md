@@ -12,7 +12,7 @@ altitude: "48 m"
 vertical_access: "Yes"
 exploration_potential: "Medium"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/aef1f267-0522-4b38-b84e-d71066d0c126.html"
+external_record: "https://app.cavedb.net/share/aef1f267-0522-4b38-b84e-d71066d0c126.html"
 tags:
   - caving
 status: seed

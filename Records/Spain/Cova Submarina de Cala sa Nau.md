@@ -11,7 +11,7 @@ longitude: 3.251577999999995
 altitude: "8 m"
 goes_to_water: "Yes"
 source: "ResearchGate"
-cavedb: "https://app.cavedb.net/share/e3dff5e9-7f2e-41ce-94dc-6fd5ed03c0e4.html"
+external_record: "https://app.cavedb.net/share/e3dff5e9-7f2e-41ce-94dc-6fd5ed03c0e4.html"
 tags:
   - caving
 status: seed

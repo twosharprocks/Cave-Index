@@ -18,7 +18,7 @@ parking: "Bad"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
-cavedb: "https://app.cavedb.net/share/eb39c6be-3b7c-438d-8ec8-6bf5845a35e7.html"
+external_record: "https://app.cavedb.net/share/eb39c6be-3b7c-438d-8ec8-6bf5845a35e7.html"
 tags:
   - caving
 status: seed

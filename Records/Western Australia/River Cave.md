@@ -9,7 +9,7 @@ address: "Arrowsmith, Western Australia, AUS, 6525"
 latitude: -29.49645800000002
 longitude: 115.03365200000007
 altitude: "25 m"
-cavedb: "https://app.cavedb.net/share/806ea536-5e5b-4bd2-933e-2bcd9e4cccd5.html"
+external_record: "https://app.cavedb.net/share/806ea536-5e5b-4bd2-933e-2bcd9e4cccd5.html"
 tags:
   - caving
 status: seed

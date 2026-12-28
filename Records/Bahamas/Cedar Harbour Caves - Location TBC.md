@@ -10,7 +10,7 @@ address: "SC Bootle Hwy, Abaco, Abaco, BHS"
 latitude: 26.906802999999968
 longitude: -77.713637
 altitude: "-1 m"
-cavedb: "https://app.cavedb.net/share/00fd9676-f0d2-425d-8424-6eeec2730e74.html"
+external_record: "https://app.cavedb.net/share/00fd9676-f0d2-425d-8424-6eeec2730e74.html"
 tags:
   - caving
 status: seed

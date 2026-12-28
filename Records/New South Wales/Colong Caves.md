@@ -9,7 +9,7 @@ address: "Uni Rover Trl, Blue Mountains National Park, New South Wales, AUS, 278
 latitude: -34.12844999999999
 longitude: 150.11444000000006
 altitude: "534 m"
-cavedb: "https://app.cavedb.net/share/42c46620-f0f1-4099-aecd-abdf8e278a0d.html"
+external_record: "https://app.cavedb.net/share/42c46620-f0f1-4099-aecd-abdf8e278a0d.html"
 tags:
   - caving
 status: seed

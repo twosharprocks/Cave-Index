@@ -14,7 +14,7 @@ access_and_warnings: "Scott's"
 vertical_access: "No"
 goes_to_water: "No"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/04c950ae-e324-4e8a-ba2f-79bf26ddeb92.html"
+external_record: "https://app.cavedb.net/share/04c950ae-e324-4e8a-ba2f-79bf26ddeb92.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ altitude: "866 m"
 exploration_potential: "Medium"
 tourism_potential: "Low"
 source: "Wondermondo.com"
-cavedb: "https://app.cavedb.net/share/504cfe23-d8b6-43f5-b5bc-4962a5785f04.html"
+external_record: "https://app.cavedb.net/share/504cfe23-d8b6-43f5-b5bc-4962a5785f04.html"
 tags:
   - caving
 status: seed

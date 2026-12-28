@@ -11,7 +11,7 @@ longitude: 140.91091200000005
 altitude: "15 m"
 exploration_potential: "Medium"
 source: "CFS2"
-cavedb: "https://app.cavedb.net/share/397dc9a8-cef3-40c7-b413-1b4ef60af211.html"
+external_record: "https://app.cavedb.net/share/397dc9a8-cef3-40c7-b413-1b4ef60af211.html"
 tags:
   - caving
 status: seed

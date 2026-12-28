@@ -13,7 +13,7 @@ exploration_potential: "Medium"
 goes_to_water: "Yes"
 tourism_potential: "High"
 source: "WikiCave.org"
-cavedb: "https://app.cavedb.net/share/80e89abb-7373-40fc-93eb-4920263f9e0f.html"
+external_record: "https://app.cavedb.net/share/80e89abb-7373-40fc-93eb-4920263f9e0f.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ vertical_access: "Yes"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "Trove - Newspaper Clippings"
-cavedb: "https://app.cavedb.net/share/c51d0c25-03a4-4280-a291-228c83b52ed6.html"
+external_record: "https://app.cavedb.net/share/c51d0c25-03a4-4280-a291-228c83b52ed6.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Bungonia Slot Trak, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.80071000000001
 longitude: 150.01279999999997
 altitude: "534 m"
-cavedb: "https://app.cavedb.net/share/abe1c452-202d-433f-812a-25d4c6ec4c43.html"
+external_record: "https://app.cavedb.net/share/abe1c452-202d-433f-812a-25d4c6ec4c43.html"
 tags:
   - caving
 status: seed

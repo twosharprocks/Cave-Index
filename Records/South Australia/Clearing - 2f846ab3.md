@@ -12,7 +12,7 @@ altitude: "27 m"
 vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "No"
-cavedb: "https://app.cavedb.net/share/2f846ab3-38ca-4abd-850d-e6ec49a5e86f.html"
+external_record: "https://app.cavedb.net/share/2f846ab3-38ca-4abd-850d-e6ec49a5e86f.html"
 tags:
   - caving
 status: seed

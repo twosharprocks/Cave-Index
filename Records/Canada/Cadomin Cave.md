@@ -11,7 +11,7 @@ longitude: -117.38333
 altitude: "2516 m"
 vertical_access: "Yes"
 source: "Wikipedia"
-cavedb: "https://app.cavedb.net/share/8d95f0a0-ccec-41be-ab70-db8effd2545c.html"
+external_record: "https://app.cavedb.net/share/8d95f0a0-ccec-41be-ab70-db8effd2545c.html"
 tags:
   - caving
 status: seed

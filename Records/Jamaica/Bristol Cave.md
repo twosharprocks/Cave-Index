@@ -8,7 +8,7 @@ address: "Unnamed Road, Trelawny Parish, JAM"
 latitude: 18.298020000000008
 longitude: -77.52064000000001
 altitude: "407 m"
-cavedb: "https://app.cavedb.net/share/7fff6b72-917d-44d1-9e51-554f639389c1.html"
+external_record: "https://app.cavedb.net/share/7fff6b72-917d-44d1-9e51-554f639389c1.html"
 tags:
   - caving
 status: seed

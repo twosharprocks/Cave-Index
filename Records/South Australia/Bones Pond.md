@@ -14,7 +14,7 @@ access_and_warnings: "DEW"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/3bb0d4cb-8e70-41b9-b359-8ac9bccb65cb.html"
+external_record: "https://app.cavedb.net/share/3bb0d4cb-8e70-41b9-b359-8ac9bccb65cb.html"
 tags:
   - caving
 status: seed

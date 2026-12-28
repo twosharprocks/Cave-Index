@@ -10,7 +10,7 @@ latitude: -31.965543320399092
 longitude: 125.91686546802521
 altitude: "98 m"
 rating: CDAA Cave, TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/c3fffd30-d70d-42ed-9d4f-09a4cde11f7a.html"
+external_record: "https://app.cavedb.net/share/c3fffd30-d70d-42ed-9d4f-09a4cde11f7a.html"
 tags:
   - caving
 status: tree

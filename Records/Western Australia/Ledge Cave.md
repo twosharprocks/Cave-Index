@@ -19,7 +19,7 @@ access_and_warnings: "Access to Barrow Island is restricted - Chevron Oil & Gas 
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "Journal"
-cavedb: "https://app.cavedb.net/share/31bc94e5-33a5-463e-bc74-591e1bd70539.html"
+external_record: "https://app.cavedb.net/share/31bc94e5-33a5-463e-bc74-591e1bd70539.html"
 tags:
   - caving
 status: seed

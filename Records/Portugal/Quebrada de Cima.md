@@ -12,7 +12,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
 source: "https://www.facebook.com/armando.ribeiro.14/videos/2203537839990299"
-cavedb: "https://app.cavedb.net/share/cddc4a32-41bc-45b5-9b7d-6d92f70572f5.html"
+external_record: "https://app.cavedb.net/share/cddc4a32-41bc-45b5-9b7d-6d92f70572f5.html"
 tags:
   - caving
 status: seed

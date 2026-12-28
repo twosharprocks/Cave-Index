@@ -16,7 +16,7 @@ has_showers: "No"
 has_toilets: "No"
 tourism_potential: "Low"
 source: "https://en.wikipedia.org/wiki/Lechuguilla_Cave"
-cavedb: "https://app.cavedb.net/share/e0d7e35b-a934-40d4-a2be-e34487206bcd.html"
+external_record: "https://app.cavedb.net/share/e0d7e35b-a934-40d4-a2be-e34487206bcd.html"
 tags:
   - caving
 status: seed

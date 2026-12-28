@@ -12,7 +12,7 @@ altitude: "3 m"
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "plongeesout"
-cavedb: "https://app.cavedb.net/share/9a497b73-643a-41a4-b8ed-f43bbcb580db.html"
+external_record: "https://app.cavedb.net/share/9a497b73-643a-41a4-b8ed-f43bbcb580db.html"
 tags:
   - caving
 status: seed

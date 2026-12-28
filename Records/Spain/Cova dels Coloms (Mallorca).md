@@ -13,7 +13,7 @@ vertical_access: "Yes"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "showcaves.com"
-cavedb: "https://app.cavedb.net/share/31a7cb1a-3b14-4b69-a674-5598add74a3b.html"
+external_record: "https://app.cavedb.net/share/31a7cb1a-3b14-4b69-a674-5598add74a3b.html"
 tags:
   - caving
 status: seed

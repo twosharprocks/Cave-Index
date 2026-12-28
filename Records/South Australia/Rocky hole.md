@@ -9,7 +9,7 @@ address: "Princes Hwy, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.731246999999996
 longitude: 140.53178100000002
 altitude: "41 m"
-cavedb: "https://app.cavedb.net/share/cdd1eb24-44af-4a8c-a77a-43ebbe3a8536.html"
+external_record: "https://app.cavedb.net/share/cdd1eb24-44af-4a8c-a77a-43ebbe3a8536.html"
 tags:
   - caving
 status: seed

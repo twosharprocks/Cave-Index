@@ -11,7 +11,7 @@ longitude: 140.76790700000004
 altitude: "4 m"
 goes_to_water: "Yes"
 source: "Reddit"
-cavedb: "https://app.cavedb.net/share/f4d116cc-a542-4888-a9f9-1ff3ddf66326.html"
+external_record: "https://app.cavedb.net/share/f4d116cc-a542-4888-a9f9-1ff3ddf66326.html"
 tags:
   - caving
 status: seed

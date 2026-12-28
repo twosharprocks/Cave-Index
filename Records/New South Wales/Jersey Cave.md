@@ -13,7 +13,7 @@ altitude: "1004 m"
 vertical_access: "No"
 tourism_potential: "High"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/2f475e7e-3d57-4edb-a149-1e6c59a41782.html"
+external_record: "https://app.cavedb.net/share/2f475e7e-3d57-4edb-a149-1e6c59a41782.html"
 tags:
   - caving
 status: seed

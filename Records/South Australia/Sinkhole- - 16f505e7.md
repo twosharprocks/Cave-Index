@@ -9,7 +9,7 @@ address: "224, Strickland Rd, The District Council of Grant, South Australia, AU
 latitude: -37.905196
 longitude: 140.879955
 altitude: "37 m"
-cavedb: "https://app.cavedb.net/share/16f505e7-fb9e-40a6-bcf1-0e5fa7d5b29b.html"
+external_record: "https://app.cavedb.net/share/16f505e7-fb9e-40a6-bcf1-0e5fa7d5b29b.html"
 tags:
   - caving
 status: seed

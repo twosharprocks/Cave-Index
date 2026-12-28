@@ -15,7 +15,7 @@ altitude: "12 m"
 vertical_access: "No"
 goes_to_water: "Yes"
 temperature: "Unknown–26 °C"
-cavedb: "https://app.cavedb.net/share/67360615-d2eb-46d8-952b-148f96058ff2.html"
+external_record: "https://app.cavedb.net/share/67360615-d2eb-46d8-952b-148f96058ff2.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Vía Sin Nombre, Gibara, Holguin, CUB"
 latitude: 21.207866
 longitude: -76.231607
 altitude: "8 m"
-cavedb: "https://app.cavedb.net/share/814c15ca-0cee-4833-ac34-2158c2f0a38c.html"
+external_record: "https://app.cavedb.net/share/814c15ca-0cee-4833-ac34-2158c2f0a38c.html"
 tags:
   - caving
 status: seed

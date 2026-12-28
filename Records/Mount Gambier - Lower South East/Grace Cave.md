@@ -29,7 +29,7 @@ has_phone: "Yes"
 family: "Good"
 tourism_potential: "Low"
 source: "G-14"
-cavedb: "https://app.cavedb.net/share/41ca9934-e35b-4a1f-8b59-1d0e4c8ca9c1.html"
+external_record: "https://app.cavedb.net/share/41ca9934-e35b-4a1f-8b59-1d0e4c8ca9c1.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ vertical_access: "No"
 goes_to_water: "No"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/dd7545c3-3137-4abb-bdf8-fd2803434a65.html"
+external_record: "https://app.cavedb.net/share/dd7545c3-3137-4abb-bdf8-fd2803434a65.html"
 tags:
   - caving
 status: seed

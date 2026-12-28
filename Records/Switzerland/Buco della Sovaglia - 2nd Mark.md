@@ -8,7 +8,7 @@ address: "Via Generoso, Val Mara, Ticino, CHE, 6821"
 latitude: 45.93389000000002
 longitude: 9.00472000000002
 altitude: "740 m"
-cavedb: "https://app.cavedb.net/share/0d21a2aa-bee1-4712-9b8d-12beaca91f9e.html"
+external_record: "https://app.cavedb.net/share/0d21a2aa-bee1-4712-9b8d-12beaca91f9e.html"
 tags:
   - caving
 status: seed

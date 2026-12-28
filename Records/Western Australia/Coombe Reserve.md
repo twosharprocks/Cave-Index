@@ -15,7 +15,7 @@ maximum_depth: "22 m"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
 source: "Facebook"
-cavedb: "https://app.cavedb.net/share/02e4b45f-3960-41c7-ab42-4226c993ff07.html"
+external_record: "https://app.cavedb.net/share/02e4b45f-3960-41c7-ab42-4226c993ff07.html"
 tags:
   - caving
 status: seed

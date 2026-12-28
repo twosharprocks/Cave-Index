@@ -10,7 +10,7 @@ address: "Brand Hwy, Arrowsmith, Western Australia, AUS, 6525"
 latitude: -29.487560000000002
 longitude: 115.04462999999998
 altitude: "25 m"
-cavedb: "https://app.cavedb.net/share/a4f29057-65f9-447e-82fc-5c933aa61dd4.html"
+external_record: "https://app.cavedb.net/share/a4f29057-65f9-447e-82fc-5c933aa61dd4.html"
 tags:
   - caving
 status: seed

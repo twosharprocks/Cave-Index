@@ -19,7 +19,7 @@ goes_to_water: "Yes"
 rating: CDAA Advanced Cave, TDI Full Cave
 cave_rating: "Advanced"
 source: "SUSS"
-cavedb: "https://app.cavedb.net/share/85570cfe-ba2b-4c05-b20c-e5d2b6b289ba.html"
+external_record: "https://app.cavedb.net/share/85570cfe-ba2b-4c05-b20c-e5d2b6b289ba.html"
 tags:
   - caving
 status: seed

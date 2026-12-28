@@ -8,7 +8,7 @@ address: "Unnamed Road, The District Council of Grant, South Australia, AUS, 529
 latitude: -37.902152
 longitude: 140.806355
 altitude: "33 m"
-cavedb: "https://app.cavedb.net/share/5d101e86-6c96-4f7c-b255-d235124f96b0.html"
+external_record: "https://app.cavedb.net/share/5d101e86-6c96-4f7c-b255-d235124f96b0.html"
 tags:
   - caving
 status: seed

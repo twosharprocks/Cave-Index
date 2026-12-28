@@ -8,7 +8,7 @@ address: "Grub Rd, Wye, South Australia, AUS, 5291"
 latitude: -38.012474
 longitude: 140.93593199999998
 altitude: "35 m"
-cavedb: "https://app.cavedb.net/share/d6355dbd-273d-41f7-941f-08c6cdea8707.html"
+external_record: "https://app.cavedb.net/share/d6355dbd-273d-41f7-941f-08c6cdea8707.html"
 tags:
   - caving
 status: seed

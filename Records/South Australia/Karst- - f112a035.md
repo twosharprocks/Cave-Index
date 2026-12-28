@@ -8,7 +8,7 @@ address: "24, Galpins Rd, The District Council of Grant, South Australia, AUS, 5
 latitude: -38.02934
 longitude: 140.839097
 altitude: "5 m"
-cavedb: "https://app.cavedb.net/share/f112a035-9c78-47aa-b4c2-2408648d9262.html"
+external_record: "https://app.cavedb.net/share/f112a035-9c78-47aa-b4c2-2408648d9262.html"
 tags:
   - caving
 status: seed

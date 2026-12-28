@@ -12,7 +12,7 @@ altitude: "72 m"
 exploration_potential: "High"
 tourism_potential: "Low"
 source: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_1-17"
-cavedb: "https://app.cavedb.net/share/0959cc3b-f22c-4053-9bcd-19d512231045.html"
+external_record: "https://app.cavedb.net/share/0959cc3b-f22c-4053-9bcd-19d512231045.html"
 tags:
   - caving
 status: seed

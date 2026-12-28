@@ -17,7 +17,7 @@ has_phone: "Yes"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/0de0051a-fe4c-495c-b74d-87f701c92e57.html"
+external_record: "https://app.cavedb.net/share/0de0051a-fe4c-495c-b74d-87f701c92e57.html"
 tags:
   - caving
 status: seed

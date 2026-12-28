@@ -21,7 +21,7 @@ water_type: "Fresh"
 tidal: "No"
 maximum_depth: "22 m"
 temperature: "7–7 °C"
-cavedb: "https://app.cavedb.net/share/f94a1b94-db1c-419e-8e08-c6f2d8e7c10d.html"
+external_record: "https://app.cavedb.net/share/f94a1b94-db1c-419e-8e08-c6f2d8e7c10d.html"
 tags:
   - caving
 status: seed

@@ -13,7 +13,7 @@ vertical_access: "No"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "A-Z Animals"
-cavedb: "https://app.cavedb.net/share/d8648728-3b3e-4d21-838f-958c6729ab92.html"
+external_record: "https://app.cavedb.net/share/d8648728-3b3e-4d21-838f-958c6729ab92.html"
 tags:
   - caving
 status: seed

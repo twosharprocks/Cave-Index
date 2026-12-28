@@ -1,6 +1,5 @@
 Tags: [[Diving]], [[Caving]]
 ## Databases
-* [CaveDB.net](https://cavedb.net/)
 * [GrottoCenter](https://grottocenter.org/)
 * [ASF “KID”](http://kid.caves.org.au/kid/users/search/standard) - Credentials `guest:guest`
 * [MapCarta](https://mapcarta.com/)

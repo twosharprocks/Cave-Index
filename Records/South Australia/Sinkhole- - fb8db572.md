@@ -8,7 +8,7 @@ address: "13-17, Harley St, Allendale East, South Australia, AUS, 5291"
 latitude: -38.00699399999999
 longitude: 140.702491
 altitude: "10 m"
-cavedb: "https://app.cavedb.net/share/fb8db572-0655-4f44-ab33-4b5afc252384.html"
+external_record: "https://app.cavedb.net/share/fb8db572-0655-4f44-ab33-4b5afc252384.html"
 tags:
   - caving
 status: seed

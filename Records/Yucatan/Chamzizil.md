@@ -13,7 +13,7 @@ altitude: "13 m"
 goes_to_water: "Yes"
 rating: TDI Intro to Cave
 cave_rating: "Cave"
-cavedb: https://app.cavedb.net/share/a72c2134-1716-49ae-81ac-7e16c000b7de.html
+external_record: https://app.cavedb.net/share/a72c2134-1716-49ae-81ac-7e16c000b7de.html
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Cafpirco Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.81992700000001
 longitude: 140.71167000000003
 altitude: "38 m"
-cavedb: "https://app.cavedb.net/share/3acc75bc-effe-4424-b8d8-96159a18fd54.html"
+external_record: "https://app.cavedb.net/share/3acc75bc-effe-4424-b8d8-96159a18fd54.html"
 tags:
   - caving
 status: seed

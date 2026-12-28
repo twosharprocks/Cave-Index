@@ -11,7 +11,7 @@ address: "147, Tweddle Rd, Gisborne South, Victoria, AUS, 3437"
 latitude: -37.55232000000001
 longitude: 144.58382000000006
 altitude: "414 m"
-cavedb: "https://app.cavedb.net/share/bc1368bc-1008-4011-8a32-370b26416dd6.html"
+external_record: "https://app.cavedb.net/share/bc1368bc-1008-4011-8a32-370b26416dd6.html"
 tags:
   - caving
 status: seed

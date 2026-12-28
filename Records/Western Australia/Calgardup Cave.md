@@ -12,7 +12,7 @@ altitude: "86 m"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
 source: "Exploreparks"
-cavedb: "https://app.cavedb.net/share/e047b7ff-db26-45d5-8730-261ef103ee81.html"
+external_record: "https://app.cavedb.net/share/e047b7ff-db26-45d5-8730-261ef103ee81.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Range Rd, Beachport, South Australia, AUS, 5280"
 latitude: -37.46122600000001
 longitude: 140.11033399999997
 altitude: "40 m"
-cavedb: "https://app.cavedb.net/share/f503fbf6-d16b-4704-b517-c8f2ef22d7c3.html"
+external_record: "https://app.cavedb.net/share/f503fbf6-d16b-4704-b517-c8f2ef22d7c3.html"
 tags:
   - caving
 status: seed

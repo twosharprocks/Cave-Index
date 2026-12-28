@@ -12,7 +12,7 @@ longitude: 140.79756599999996
 altitude: "86 m"
 vertical_access: "No"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/b388c3a0-1d30-442b-ad45-8d40ae31f4f8.html"
+external_record: "https://app.cavedb.net/share/b388c3a0-1d30-442b-ad45-8d40ae31f4f8.html"
 tags:
   - caving
 status: seed

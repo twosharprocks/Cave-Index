@@ -11,7 +11,7 @@ longitude: 140.74800600000003
 altitude: "73 m"
 goes_to_water: "No"
 source: "Forestry"
-cavedb: "https://app.cavedb.net/share/7a88a039-b919-43d5-9cc0-54300865d3b1.html"
+external_record: "https://app.cavedb.net/share/7a88a039-b919-43d5-9cc0-54300865d3b1.html"
 tags:
   - caving
 status: seed

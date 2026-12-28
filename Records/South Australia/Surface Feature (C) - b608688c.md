@@ -9,7 +9,7 @@ address: "Benara HD Line Rd, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.75443000000001
 longitude: 140.56451100000004
 altitude: "32 m"
-cavedb: "https://app.cavedb.net/share/b608688c-c2e5-4a50-a73f-6d2d2275fb1f.html"
+external_record: "https://app.cavedb.net/share/b608688c-c2e5-4a50-a73f-6d2d2275fb1f.html"
 tags:
   - caving
 status: seed

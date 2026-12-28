@@ -24,7 +24,7 @@ temperature: "22–22 °C"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "No"
-cavedb: "https://app.cavedb.net/share/f4e04029-4fe8-4ca4-bce4-fd0177082622.html"
+external_record: "https://app.cavedb.net/share/f4e04029-4fe8-4ca4-bce4-fd0177082622.html"
 tags:
   - caving
 status: seed

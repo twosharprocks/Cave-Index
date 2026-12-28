@@ -8,7 +8,7 @@ address: "60, McLeans Rd, The District Council of Grant, South Australia, AUS, 5
 latitude: -37.941218
 longitude: 140.713041
 altitude: "14 m"
-cavedb: "https://app.cavedb.net/share/27f6552d-bd08-46f4-897b-54125e812622.html"
+external_record: "https://app.cavedb.net/share/27f6552d-bd08-46f4-897b-54125e812622.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Glenelg Dr, Glenelg Shire, Victoria, AUS, 3292"
 latitude: -38.06056058301571
 longitude: 141.2053227424622
 altitude: "33 m"
-cavedb: "https://app.cavedb.net/share/2d0213f5-b90c-40ff-b012-6fd3ffe16044.html"
+external_record: "https://app.cavedb.net/share/2d0213f5-b90c-40ff-b012-6fd3ffe16044.html"
 tags:
   - caving
 status: seed

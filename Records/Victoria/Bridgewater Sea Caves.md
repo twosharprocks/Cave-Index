@@ -15,7 +15,7 @@ access_and_warnings: "Blowholes Road, then rope descent; boat access in calm sea
 vertical_access: "Yes"
 goes_to_water: "Yes"
 source: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_2-5"
-cavedb: "https://app.cavedb.net/share/a2e751e9-02e0-4b23-860e-9abe47cc64f5.html"
+external_record: "https://app.cavedb.net/share/a2e751e9-02e0-4b23-860e-9abe47cc64f5.html"
 tags:
   - caving
 status: seed

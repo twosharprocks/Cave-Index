@@ -21,7 +21,7 @@ parking: "Outstanding"
 has_showers: "No"
 has_toilets: "No"
 source: "LSECR"
-cavedb: "https://app.cavedb.net/share/b2418d68-d813-47b2-ae37-03cfb8011596.html"
+external_record: "https://app.cavedb.net/share/b2418d68-d813-47b2-ae37-03cfb8011596.html"
 tags:
   - caving
 status: seed

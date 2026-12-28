@@ -14,7 +14,7 @@ altitude: "7 m"
 vertical_access: "No"
 goes_to_water: "Yes"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/da7a4207-5468-45ba-bfce-4442bce6334d.html"
+external_record: "https://app.cavedb.net/share/da7a4207-5468-45ba-bfce-4442bce6334d.html"
 tags:
   - caving
 status: seed

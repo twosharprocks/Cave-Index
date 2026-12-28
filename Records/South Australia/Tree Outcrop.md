@@ -8,7 +8,7 @@ address: "Reedy Lagoon Rd, Furner, South Australia, AUS, 5280"
 latitude: -37.50566599999999
 longitude: 140.42172099999993
 altitude: "45 m"
-cavedb: "https://app.cavedb.net/share/6274ab9b-a8e2-458d-a4c8-d791332bf92b.html"
+external_record: "https://app.cavedb.net/share/6274ab9b-a8e2-458d-a4c8-d791332bf92b.html"
 tags:
   - caving
 status: seed

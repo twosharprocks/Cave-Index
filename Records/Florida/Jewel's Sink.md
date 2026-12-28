@@ -13,7 +13,7 @@ vertical_access: "No"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
 source: "Hipcamp"
-cavedb: "https://app.cavedb.net/share/403eef17-a226-4adc-b809-8970519210e8.html"
+external_record: "https://app.cavedb.net/share/403eef17-a226-4adc-b809-8970519210e8.html"
 tags:
   - caving
 status: seed

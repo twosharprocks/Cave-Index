@@ -8,7 +8,7 @@ address: "CK Smiths Rd, Mount Light, South Australia, AUS, 5271"
 latitude: -37.035427999999996
 longitude: 140.802911
 altitude: "78 m"
-cavedb: "https://app.cavedb.net/share/810d56c6-ed4e-49cf-8b97-24da0649ede0.html"
+external_record: "https://app.cavedb.net/share/810d56c6-ed4e-49cf-8b97-24da0649ede0.html"
 tags:
   - caving
 status: seed

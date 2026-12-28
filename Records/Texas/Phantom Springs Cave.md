@@ -10,7 +10,7 @@ latitude: 30.934978
 longitude: -103.84973200000002
 altitude: "1066 m"
 rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/0847edc0-4bf5-4726-acc2-92a4356edb26.html"
+external_record: "https://app.cavedb.net/share/0847edc0-4bf5-4726-acc2-92a4356edb26.html"
 tags:
   - caving
 status: seed

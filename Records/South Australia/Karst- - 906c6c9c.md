@@ -8,7 +8,7 @@ address: "Dingley Dell Rd, Port MacDonnell, South Australia, AUS, 5291"
 latitude: -38.045349999999985
 longitude: 140.697862
 altitude: "3 m"
-cavedb: "https://app.cavedb.net/share/906c6c9c-d928-401a-9389-3f87b6605625.html"
+external_record: "https://app.cavedb.net/share/906c6c9c-d928-401a-9389-3f87b6605625.html"
 tags:
   - caving
 status: seed

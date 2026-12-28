@@ -12,7 +12,7 @@ altitude: "11 m"
 exploration_potential: "Medium"
 disabled_access_potential: "Low"
 source: "CFS6"
-cavedb: "https://app.cavedb.net/share/ade5f6e9-813b-458c-a592-c40b4e1384ea.html"
+external_record: "https://app.cavedb.net/share/ade5f6e9-813b-458c-a592-c40b4e1384ea.html"
 tags:
   - caving
 status: seed

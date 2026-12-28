@@ -13,7 +13,7 @@ altitude: "777 m"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/730a5742-551b-41f6-93c0-4d7774f5b3df.html"
+external_record: "https://app.cavedb.net/share/730a5742-551b-41f6-93c0-4d7774f5b3df.html"
 tags:
   - caving
 status: seed

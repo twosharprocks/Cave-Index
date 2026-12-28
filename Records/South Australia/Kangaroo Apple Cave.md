@@ -14,7 +14,7 @@ access_and_warnings: "Forestry"
 vertical_access: "Yes"
 exploration_potential: "Medium"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/84639e95-1adf-43f4-baa9-fd33e4f9feeb.html"
+external_record: "https://app.cavedb.net/share/84639e95-1adf-43f4-baa9-fd33e4f9feeb.html"
 tags:
   - caving
 status: seed

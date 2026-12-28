@@ -10,7 +10,7 @@ address: "Watheroo Rd, Watheroo, Western Australia, AUS, 6513"
 latitude: -30.314246999999995
 longitude: 115.94229300000006
 altitude: "221 m"
-cavedb: "https://app.cavedb.net/share/255e7235-f554-4e61-9547-699d384cb41a.html"
+external_record: "https://app.cavedb.net/share/255e7235-f554-4e61-9547-699d384cb41a.html"
 tags:
   - caving
 status: seed

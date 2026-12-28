@@ -21,7 +21,7 @@ rating: CDAA Advanced Cave, TDI Full Cave
 cave_rating: "Advanced"
 tourism_potential: "Low"
 source: "SUSS"
-cavedb: "https://app.cavedb.net/share/9ca45287-d0bc-4732-bf99-3c724b03f1f5.html"
+external_record: "https://app.cavedb.net/share/9ca45287-d0bc-4732-bf99-3c724b03f1f5.html"
 tags:
   - caving
 status: seed

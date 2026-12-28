@@ -13,7 +13,7 @@ longitude: 138.44960500000002
 altitude: "182 m"
 exploration_potential: "High"
 source: "Reddit"
-cavedb: "https://app.cavedb.net/share/c023479c-e95e-4778-bab1-bc34fb3d6e6a.html"
+external_record: "https://app.cavedb.net/share/c023479c-e95e-4778-bab1-bc34fb3d6e6a.html"
 tags:
   - caving
 status: seed

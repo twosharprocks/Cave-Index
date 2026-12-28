@@ -7,7 +7,7 @@ Tags: [[Diving]] [[Caving]] [[Trips]]
             * Type of Vehicle Access (2WD/4WD and difficulty)
         * Links to Permits
         * Up to date Emergency Info (Combine with SROP)
-        * Can this be a phone app? Built into CaveDB?
+        * Can this be a phone app?
 ## LCKP
 * Develop new cave catalogue
     * Redraw/Update Peter’s maps?

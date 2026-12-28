@@ -16,7 +16,7 @@ goes_to_water: "Yes"
 rating: TDI Cavern
 cave_rating: "Basic"
 tourism_potential: "Medium"
-cavedb: "https://app.cavedb.net/share/b6e12f10-3bc2-4fec-8ffc-916339acedeb.html"
+external_record: "https://app.cavedb.net/share/b6e12f10-3bc2-4fec-8ffc-916339acedeb.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "9, Gwendoline St, Mount Gambier, South Australia, AUS, 5290"
 latitude: -37.833774000000005
 longitude: 140.78005200000007
 altitude: "45 m"
-cavedb: "https://app.cavedb.net/share/ea402fb6-814f-453e-9878-bcdbd7aa06fe.html"
+external_record: "https://app.cavedb.net/share/ea402fb6-814f-453e-9878-bcdbd7aa06fe.html"
 tags:
   - caving
 status: seed

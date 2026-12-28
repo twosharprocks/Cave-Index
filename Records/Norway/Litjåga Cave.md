@@ -15,7 +15,7 @@ altitude: "139 m"
 surveyed_length: "450 m"
 goes_to_water: "Yes"
 verification: "researched"
-cavedb: "https://app.cavedb.net/share/334c22a6-0ede-45e3-bbc6-55276d5b777b.html"
+external_record: "https://app.cavedb.net/share/334c22a6-0ede-45e3-bbc6-55276d5b777b.html"
 tags:
   - caving
 status: seed

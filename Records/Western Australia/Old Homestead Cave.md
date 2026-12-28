@@ -9,7 +9,7 @@ address: "Forrest Mundrabilla Rd, Forrest, Western Australia, AUS, 6434"
 latitude: -31.153356000000002
 longitude: 127.95933000000002
 altitude: "146 m"
-cavedb: "https://app.cavedb.net/share/10472afa-73be-407a-ac6d-b2509713e6d2.html"
+external_record: "https://app.cavedb.net/share/10472afa-73be-407a-ac6d-b2509713e6d2.html"
 tags:
   - caving
 status: seed

@@ -54,7 +54,7 @@ metadata_sources:
   - "goes_to_water corroborated by ASF"
   - "maximum_depth corroborated by Cave Diving Down Under (approximate in source)"
   - "visibility: Cave Diving Down Under; https://www.cavediving.net.au/"
-cavedb: "https://app.cavedb.net/share/d38a415b-35b7-41ac-a81f-b4af745b47aa.html"
+external_record: "https://app.cavedb.net/share/d38a415b-35b7-41ac-a81f-b4af745b47aa.html"
 tags:
   - caving
 status: seed

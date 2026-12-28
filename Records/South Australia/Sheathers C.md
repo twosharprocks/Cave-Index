@@ -17,7 +17,7 @@ vertical_access: "No"
 exploration_potential: "Low"
 tourism_potential: "Low"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/e5573e00-b57d-48d1-ac47-8ceefd721043.html"
+external_record: "https://app.cavedb.net/share/e5573e00-b57d-48d1-ac47-8ceefd721043.html"
 tags:
   - caving
 status: seed

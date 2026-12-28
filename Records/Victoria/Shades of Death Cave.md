@@ -12,7 +12,7 @@ latitude: -37.40583000000001
 longitude: 148.21114999999998
 altitude: "227 m"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/f82c12d9-3b8c-4c07-b296-a296d7579023.html"
+external_record: "https://app.cavedb.net/share/f82c12d9-3b8c-4c07-b296-a296d7579023.html"
 tags:
   - caving
 status: seed

@@ -20,7 +20,7 @@ cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/5adc0931-2dee-47bd-bd23-45b17235fe71.html"
+external_record: "https://app.cavedb.net/share/5adc0931-2dee-47bd-bd23-45b17235fe71.html"
 tags:
   - caving
 status: seed

@@ -10,7 +10,7 @@ latitude: -37.945924
 longitude: 141.325818
 altitude: "42 m"
 source: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_1-9"
-cavedb: "https://app.cavedb.net/share/03ebe9bd-b8be-4c5d-8dbc-5730f218ebb7.html"
+external_record: "https://app.cavedb.net/share/03ebe9bd-b8be-4c5d-8dbc-5730f218ebb7.html"
 tags:
   - caving
 status: seed

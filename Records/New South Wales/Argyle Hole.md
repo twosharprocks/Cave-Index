@@ -9,7 +9,7 @@ address: "Bungonia Lookdown Rd, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.803799999999995
 longitude: 150.01468
 altitude: "553 m"
-cavedb: "https://app.cavedb.net/share/085475dc-9d80-4aae-8237-57861976695c.html"
+external_record: "https://app.cavedb.net/share/085475dc-9d80-4aae-8237-57861976695c.html"
 tags:
   - caving
 status: seed

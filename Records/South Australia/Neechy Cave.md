@@ -12,7 +12,7 @@ address: "Wattle Range, South Australia, AUS, 5280"
 latitude: -37.395489999999995
 longitude: 140.56675999999993
 altitude: "52 m"
-cavedb: "https://app.cavedb.net/share/fbac70ba-45c4-4113-9955-c1607b41267b.html"
+external_record: "https://app.cavedb.net/share/fbac70ba-45c4-4113-9955-c1607b41267b.html"
 tags:
   - caving
 status: seed

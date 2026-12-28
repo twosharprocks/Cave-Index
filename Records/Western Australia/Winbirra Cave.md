@@ -9,7 +9,7 @@ address: "Eucla, Western Australia, AUS, 6443"
 latitude: -31.706569000000002
 longitude: 128.50115000000005
 altitude: "87 m"
-cavedb: "https://app.cavedb.net/share/2cde932c-6706-4d47-9ba7-fde3190cfe6b.html"
+external_record: "https://app.cavedb.net/share/2cde932c-6706-4d47-9ba7-fde3190cfe6b.html"
 tags:
   - caving
 status: seed

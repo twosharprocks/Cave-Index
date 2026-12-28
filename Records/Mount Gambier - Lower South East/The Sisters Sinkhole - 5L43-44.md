@@ -28,7 +28,7 @@ disabled_access_potential: "Medium"
 source: "Forestry SA"
 metadata_sources:
   - "maximum_depth_alternatives: Cave Diving Down Under; https://www.cavediving.net.au/index.php/siteinfo/?site=50"
-cavedb: "https://app.cavedb.net/share/df919fca-71cf-4a55-8a14-4d5c996eca17.html"
+external_record: "https://app.cavedb.net/share/df919fca-71cf-4a55-8a14-4d5c996eca17.html"
 tags:
   - caving
 status: seed

@@ -16,7 +16,7 @@ cave_rating: "Advanced"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
 source: "Mindat.org"
-cavedb: "https://app.cavedb.net/share/1b97cac6-ada0-4bcd-ba18-80cc0c9fd133.html"
+external_record: "https://app.cavedb.net/share/1b97cac6-ada0-4bcd-ba18-80cc0c9fd133.html"
 tags:
   - caving
 status: seed

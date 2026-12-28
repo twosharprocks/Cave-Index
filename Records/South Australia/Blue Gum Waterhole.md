@@ -13,7 +13,7 @@ exploration_potential: "Low"
 has_showers: "No"
 has_toilets: "No"
 source: "7022 - Mt Gambier"
-cavedb: "https://app.cavedb.net/share/5ad07c90-6823-469d-ae2b-8a3b756b3a36.html"
+external_record: "https://app.cavedb.net/share/5ad07c90-6823-469d-ae2b-8a3b756b3a36.html"
 tags:
   - caving
 status: seed

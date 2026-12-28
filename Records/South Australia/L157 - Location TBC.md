@@ -13,7 +13,7 @@ altitude: "16 m"
 vertical_access: "No"
 goes_to_water: "No"
 source: "LSECR"
-cavedb: "https://app.cavedb.net/share/edff9be8-79aa-40df-b4c0-9c5724fd006c.html"
+external_record: "https://app.cavedb.net/share/edff9be8-79aa-40df-b4c0-9c5724fd006c.html"
 tags:
   - caving
 status: seed

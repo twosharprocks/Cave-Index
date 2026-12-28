@@ -14,7 +14,7 @@ entry_type: "Boat"
 goes_to_water: "Yes"
 water_type: "Salt"
 tidal: "Yes"
-cavedb: "https://app.cavedb.net/share/579a5759-1a8b-4872-a690-cf60b1a48450.html"
+external_record: "https://app.cavedb.net/share/579a5759-1a8b-4872-a690-cf60b1a48450.html"
 tags:
   - caving
 status: seed

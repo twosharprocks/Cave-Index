@@ -9,7 +9,7 @@ address: "Rennick Rd, Glenburnie, South Australia, AUS, 5291"
 latitude: -37.808722999999986
 longitude: 140.95307300000002
 altitude: "67 m"
-cavedb: "https://app.cavedb.net/share/8c1a0103-1a5f-419b-ac46-399a4d2bbba0.html"
+external_record: "https://app.cavedb.net/share/8c1a0103-1a5f-419b-ac46-399a4d2bbba0.html"
 tags:
   - caving
 status: seed

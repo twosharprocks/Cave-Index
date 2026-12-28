@@ -14,7 +14,7 @@ goes_to_water: "Yes"
 rating: TDI Intro to Cave
 cave_rating: "Cave"
 maximum_depth: "25 m"
-cavedb: https://app.cavedb.net/share/30a20a1f-db79-4fd2-9389-790cbddbc7a6.html
+external_record: https://app.cavedb.net/share/30a20a1f-db79-4fd2-9389-790cbddbc7a6.html
 tags:
   - caving
 status: seed

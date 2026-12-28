@@ -9,7 +9,7 @@ address: "Coach Rd, Batchelor, Northern Territory, AUS, 0845"
 latitude: -13.08126500000003
 longitude: 131.03006200000004
 altitude: "109 m"
-cavedb: "https://app.cavedb.net/share/ff8804cb-2933-4f57-aa5e-3dd52ef557fe.html"
+external_record: "https://app.cavedb.net/share/ff8804cb-2933-4f57-aa5e-3dd52ef557fe.html"
 tags:
   - caving
 status: seed

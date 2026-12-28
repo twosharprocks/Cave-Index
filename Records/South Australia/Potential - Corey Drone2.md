@@ -8,7 +8,7 @@ address: "Mitchell Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.83870300000001
 longitude: 140.70885999999996
 altitude: "30 m"
-cavedb: "https://app.cavedb.net/share/6205751d-4c44-4dfe-aeca-259fa40b1356.html"
+external_record: "https://app.cavedb.net/share/6205751d-4c44-4dfe-aeca-259fa40b1356.html"
 tags:
   - caving
 status: seed

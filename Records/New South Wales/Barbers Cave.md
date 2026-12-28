@@ -11,7 +11,7 @@ latitude: -35.62505899999999
 longitude: 148.69444999999996
 altitude: "1196 m"
 source: "OpenStreetMap"
-cavedb: "https://app.cavedb.net/share/1a82c067-c0a8-47cc-8b07-d449975052f9.html"
+external_record: "https://app.cavedb.net/share/1a82c067-c0a8-47cc-8b07-d449975052f9.html"
 tags:
   - caving
 status: seed

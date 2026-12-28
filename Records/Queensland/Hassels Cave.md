@@ -8,7 +8,7 @@ address: "Camooweal, Queensland, AUS, 4828"
 latitude: -19.67350685687464
 longitude: 138.04695457220078
 altitude: "250 m"
-cavedb: "https://app.cavedb.net/share/fb63cb18-9b67-47c3-86bc-f6bd36963185.html"
+external_record: "https://app.cavedb.net/share/fb63cb18-9b67-47c3-86bc-f6bd36963185.html"
 tags:
   - caving
 status: seed

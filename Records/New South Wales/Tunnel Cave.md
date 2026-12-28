@@ -11,7 +11,7 @@ longitude: 148.921292
 altitude: "663 m"
 exploration_potential: "Medium"
 source: "National Parks NSW"
-cavedb: "https://app.cavedb.net/share/dd940d74-aa9c-4723-aac2-3fa504a13564.html"
+external_record: "https://app.cavedb.net/share/dd940d74-aa9c-4723-aac2-3fa504a13564.html"
 tags:
   - caving
 status: seed

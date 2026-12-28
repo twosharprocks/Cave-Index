@@ -20,7 +20,7 @@ rating: TDI Full Cave
 cave_rating: "Advanced"
 tourism_potential: "Medium"
 source: "MapCarta"
-cavedb: "https://app.cavedb.net/share/83162bde-5f3f-4f87-9f87-4832ea6cee5e.html"
+external_record: "https://app.cavedb.net/share/83162bde-5f3f-4f87-9f87-4832ea6cee5e.html"
 tags:
   - caving
 status: seed

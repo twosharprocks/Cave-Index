@@ -9,7 +9,7 @@ address: "Koonalda Rd, Nullarbor, South Australia, AUS, 5690"
 latitude: -31.531822000000005
 longitude: 129.886578
 altitude: "71 m"
-cavedb: "https://app.cavedb.net/share/8abb99d4-a69a-4f32-b8ae-83ce7df82911.html"
+external_record: "https://app.cavedb.net/share/8abb99d4-a69a-4f32-b8ae-83ce7df82911.html"
 tags:
   - caving
 status: seed

@@ -16,7 +16,7 @@ water_type: "Fresh"
 tidal: "No"
 minimum_depth: "5 m"
 maximum_depth: "242 m"
-cavedb: "https://app.cavedb.net/share/84b13d26-c158-4828-a487-c59203adeaca.html"
+external_record: "https://app.cavedb.net/share/84b13d26-c158-4828-a487-c59203adeaca.html"
 tags:
   - caving
 status: seed

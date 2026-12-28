@@ -13,7 +13,7 @@ access_and_warnings: "Currently closed (white nose syndrome in bats, safety reas
 vertical_access: "No"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
-cavedb: "https://app.cavedb.net/share/23a8866e-d490-4845-9461-8c579ea1b274.html"
+external_record: "https://app.cavedb.net/share/23a8866e-d490-4845-9461-8c579ea1b274.html"
 tags:
   - caving
 status: seed

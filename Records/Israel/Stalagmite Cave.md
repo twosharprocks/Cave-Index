@@ -12,7 +12,7 @@ longitude: 35.024226
 altitude: 436 m
 tourism_potential: "Medium"
 source: "parks.org.il"
-cavedb: https://app.cavedb.net/share/6280e419-6330-430f-ba21-dd9d7c89fd57.html
+external_record: https://app.cavedb.net/share/6280e419-6330-430f-ba21-dd9d7c89fd57.html
 tags:
   - caving
 status: seed

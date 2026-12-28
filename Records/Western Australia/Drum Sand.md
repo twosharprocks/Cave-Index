@@ -14,7 +14,7 @@ exploration_potential: "Low"
 goes_to_water: "No"
 has_showers: "No"
 has_toilets: "No"
-cavedb: "https://app.cavedb.net/share/aa2169e8-d172-41ec-b400-a1db2159e17a.html"
+external_record: "https://app.cavedb.net/share/aa2169e8-d172-41ec-b400-a1db2159e17a.html"
 tags:
   - caving
 status: seed

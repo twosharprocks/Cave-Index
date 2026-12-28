@@ -9,7 +9,7 @@ address: "Κρωπία, Αττική, GRC, 194 00"
 latitude: 37.86486000000002
 longitude: 23.80943000000002
 altitude: "290 m"
-cavedb: "https://app.cavedb.net/share/418a6f89-47c7-4999-a8c9-f8dcc313be05.html"
+external_record: "https://app.cavedb.net/share/418a6f89-47c7-4999-a8c9-f8dcc313be05.html"
 tags:
   - caving
 status: seed

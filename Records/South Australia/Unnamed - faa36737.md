@@ -8,7 +8,7 @@ address: "83, Considine Rd, Burrungule, South Australia, AUS, 5291"
 latitude: -37.755427999999995
 longitude: 140.61136299999998
 altitude: "47 m"
-cavedb: "https://app.cavedb.net/share/faa36737-80d1-4b25-9231-21de59fdf320.html"
+external_record: "https://app.cavedb.net/share/faa36737-80d1-4b25-9231-21de59fdf320.html"
 tags:
   - caving
 status: seed

@@ -9,7 +9,7 @@ address: "Goat House Track, Unincorporated - Lord Howe Island, New South Wales, 
 latitude: -31.563728
 longitude: 159.090971
 altitude: "358 m"
-cavedb: "https://app.cavedb.net/share/266f0ffa-b402-4fb8-b302-ce01e28c03e7.html"
+external_record: "https://app.cavedb.net/share/266f0ffa-b402-4fb8-b302-ce01e28c03e7.html"
 tags:
   - caving
 status: seed

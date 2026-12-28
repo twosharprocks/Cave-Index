@@ -22,7 +22,7 @@ cave_rating: "Cave"
 water_type: "Fresh"
 tidal: "No"
 source: "Forestry SA"
-cavedb: "https://app.cavedb.net/share/87fc6216-cebc-4c18-9510-6af4346f30d7.html"
+external_record: "https://app.cavedb.net/share/87fc6216-cebc-4c18-9510-6af4346f30d7.html"
 tags:
   - caving
 status: seed

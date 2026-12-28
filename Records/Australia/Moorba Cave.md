@@ -15,7 +15,7 @@ address: "AUS"
 latitude: -30.227113000000003
 longitude: 115.08724499999994
 altitude: "34 m"
-cavedb: "https://app.cavedb.net/share/a672556d-0246-4475-ad73-e5f9ad7dca7e.html"
+external_record: "https://app.cavedb.net/share/a672556d-0246-4475-ad73-e5f9ad7dca7e.html"
 tags:
   - caving
 status: seed

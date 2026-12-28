@@ -11,7 +11,7 @@ longitude: 138.19810499999994
 altitude: "248 m"
 exploration_potential: "High"
 source: "CEGSA"
-cavedb: "https://app.cavedb.net/share/7d222b07-f072-43a0-86b0-4c247411953d.html"
+external_record: "https://app.cavedb.net/share/7d222b07-f072-43a0-86b0-4c247411953d.html"
 tags:
   - caving
 status: seed

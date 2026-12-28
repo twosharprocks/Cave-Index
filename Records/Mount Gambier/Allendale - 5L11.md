@@ -55,7 +55,7 @@ metadata_sources:
   - "entrance_count, development, karst_type, surveyed_length, survey_status, vertical_extent, exploration_status: ASF imported record; feature_type and goes_to_water corroborated"
   - "cave_size, passage_length_reports, visibility, ownership_reports, historical_access_reports: Cave Diving Down Under imported record; maximum_depth is corroborated but described as approximate"
   - "passage_diameter, maximum_depth_alternatives: Trimix Divers, https://www.trimixdivers.com/trimix5/?p=4903"
-cavedb: "https://app.cavedb.net/share/d38a415b-35b7-41ac-a81f-b4af745b47aa.html"
+external_record: "https://app.cavedb.net/share/d38a415b-35b7-41ac-a81f-b4af745b47aa.html"
 tags:
   - caving
 status: seed

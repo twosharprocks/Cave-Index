@@ -9,7 +9,7 @@ address: "Tre Merli, Arogno, Ticino, CHE, 6822"
 latitude: 45.95654000000002
 longitude: 8.994109999999978
 altitude: "599 m"
-cavedb: "https://app.cavedb.net/share/32ceda84-17eb-4932-ac4d-d1f0919eff86.html"
+external_record: "https://app.cavedb.net/share/32ceda84-17eb-4932-ac4d-d1f0919eff86.html"
 tags:
   - caving
 status: seed

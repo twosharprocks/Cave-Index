@@ -15,7 +15,7 @@ goes_to_water: "Yes"
 rating: TDI Intro to Cave
 cave_rating: "Cave"
 tourism_potential: "Medium"
-cavedb: "https://app.cavedb.net/share/10684be0-86ad-471a-b1a4-73e0b5c887bc.html"
+external_record: "https://app.cavedb.net/share/10684be0-86ad-471a-b1a4-73e0b5c887bc.html"
 tags:
   - caving
 status: seed

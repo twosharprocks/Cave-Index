@@ -9,7 +9,7 @@ address: "Βούλα, Αττική, GRC, 166 73"
 latitude: 37.85735
 longitude: 23.788659999999936
 altitude: "266 m"
-cavedb: "https://app.cavedb.net/share/a2c32602-0d13-4ccb-99ba-b4a91c5a43bc.html"
+external_record: "https://app.cavedb.net/share/a2c32602-0d13-4ccb-99ba-b4a91c5a43bc.html"
 tags:
   - caving
 status: seed

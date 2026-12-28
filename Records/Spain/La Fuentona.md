@@ -20,7 +20,7 @@ water_type: "Fresh"
 tidal: "No"
 maximum_depth: "115 m"
 source: "Cave Atlas"
-cavedb: "https://app.cavedb.net/share/e78a35a7-c69a-4253-acf8-e05153c74faf.html"
+external_record: "https://app.cavedb.net/share/e78a35a7-c69a-4253-acf8-e05153c74faf.html"
 tags:
   - caving
 status: seed

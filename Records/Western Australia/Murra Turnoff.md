@@ -9,7 +9,7 @@ address: "National Highway 1, Shire of Dundas, Western Australia, AUS, 6443"
 latitude: -32.032442
 longitude: 126.036648
 altitude: "93 m"
-cavedb: "https://app.cavedb.net/share/9f764b75-58fa-4980-b931-dadc5e9d3ee7.html"
+external_record: "https://app.cavedb.net/share/9f764b75-58fa-4980-b931-dadc5e9d3ee7.html"
 tags:
   - caving
 status: seed

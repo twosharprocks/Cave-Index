@@ -9,7 +9,7 @@ address: "Bruthen-Buchan Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.516670000000005
 longitude: 148.16667000000007
 altitude: "170 m"
-cavedb: "https://app.cavedb.net/share/e1a45d41-779e-4746-b110-ce3448c14367.html"
+external_record: "https://app.cavedb.net/share/e1a45d41-779e-4746-b110-ce3448c14367.html"
 tags:
   - caving
 status: seed

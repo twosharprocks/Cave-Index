@@ -13,7 +13,7 @@ longitude: 122.642859
 altitude: "17 m"
 goes_to_water: "Yes"
 source: "Google Earth"
-cavedb: "https://app.cavedb.net/share/9fb52ee7-6bed-492f-a935-dd1177de9a03.html"
+external_record: "https://app.cavedb.net/share/9fb52ee7-6bed-492f-a935-dd1177de9a03.html"
 tags:
   - caving
 status: seed

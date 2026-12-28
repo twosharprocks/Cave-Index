@@ -8,7 +8,7 @@ address: "SP358, Gagliano del Capo, Puglia, ITA, 73034"
 latitude: 39.80622800000003
 longitude: 18.37993400000005
 altitude: "5 m"
-cavedb: "https://app.cavedb.net/share/a70ddbc3-6323-43ac-ba57-901d645d825f.html"
+external_record: "https://app.cavedb.net/share/a70ddbc3-6323-43ac-ba57-901d645d825f.html"
 tags:
   - caving
 status: seed

@@ -12,7 +12,7 @@ address: "Jl. Poros Lombe, Buton Regency, South East Sulawesi, IDN, 93763"
 latitude: -5.409383
 longitude: 122.589435
 altitude: "63 m"
-cavedb: "https://app.cavedb.net/share/ad97638a-0322-4bfb-b421-50c539824c6e.html"
+external_record: "https://app.cavedb.net/share/ad97638a-0322-4bfb-b421-50c539824c6e.html"
 tags:
   - caving
 status: seed

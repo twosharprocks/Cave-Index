@@ -15,7 +15,7 @@ altitude: "514 m"
 surveyed_length: "3932 m"
 goes_to_water: "Yes"
 source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
-cavedb: "https://app.cavedb.net/share/41c85669-f009-46b8-a9aa-58b31b97f882.html"
+external_record: "https://app.cavedb.net/share/41c85669-f009-46b8-a9aa-58b31b97f882.html"
 tags:
   - caving
 status: seed

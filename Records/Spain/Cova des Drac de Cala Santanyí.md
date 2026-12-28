@@ -11,7 +11,7 @@ longitude: 3.1477219999999306
 altitude: "20 m"
 goes_to_water: "Yes"
 source: "MapCarta"
-cavedb: "https://app.cavedb.net/share/f61dbede-8304-48f5-9edb-948e70e019c2.html"
+external_record: "https://app.cavedb.net/share/f61dbede-8304-48f5-9edb-948e70e019c2.html"
 tags:
   - caving
 status: seed

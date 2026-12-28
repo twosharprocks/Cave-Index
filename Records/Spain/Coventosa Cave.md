@@ -14,7 +14,7 @@ altitude: "996 m"
 exploration_potential: "High"
 goes_to_water: "Yes"
 source: "https://www.facebook.com/MartynCaver/posts/pfbid02ow2GUocBZFBmDPQ9vFQa6MkzTu6sy5j6o9VrkTVZ8o4HW1M2Q6xuDft4XyWwWhfSl"
-cavedb: "https://app.cavedb.net/share/9130c8d9-7e40-4c12-8f7f-366526299152.html"
+external_record: "https://app.cavedb.net/share/9130c8d9-7e40-4c12-8f7f-366526299152.html"
 tags:
   - caving
 status: seed

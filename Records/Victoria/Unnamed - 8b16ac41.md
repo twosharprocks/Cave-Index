@@ -6,7 +6,7 @@ region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 latitude: -38.00147
 longitude: 141.070001
-cavedb: "https://app.cavedb.net/share/8b16ac41-69df-44ea-b093-04b3a3caa62d.html"
+external_record: "https://app.cavedb.net/share/8b16ac41-69df-44ea-b093-04b3a3caa62d.html"
 tags:
   - caving
 status: seed

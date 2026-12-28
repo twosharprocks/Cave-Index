@@ -26,7 +26,7 @@ has_phone: "Yes"
 family: "Good"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
-cavedb: https://app.cavedb.net/share/83ed1117-e771-4e80-809a-76734d4b6f84.html
+external_record: https://app.cavedb.net/share/83ed1117-e771-4e80-809a-76734d4b6f84.html
 tags:
   - caving
 status: seed

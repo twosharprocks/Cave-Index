@@ -23,7 +23,7 @@ metadata_sources:
   - "development: ASF; https://kid.caves.org.au/kid/"
   - "karst_type: ASF; https://kid.caves.org.au/kid/"
   - "vertical_extent: ASF; https://kid.caves.org.au/kid/"
-cavedb: "https://app.cavedb.net/share/63115711-03ee-4ca9-a970-8abec9590b40.html"
+external_record: "https://app.cavedb.net/share/63115711-03ee-4ca9-a970-8abec9590b40.html"
 tags:
   - caving
 status: seed

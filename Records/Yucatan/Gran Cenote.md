@@ -16,7 +16,7 @@ exploration_potential: "Low"
 goes_to_water: "Yes"
 rating: TDI Cavern
 cave_rating: "Basic"
-cavedb: https://app.cavedb.net/share/26bf5442-254d-46df-bf82-1d6fb99ce82a.html
+external_record: https://app.cavedb.net/share/26bf5442-254d-46df-bf82-1d6fb99ce82a.html
 tags:
   - caving
 status: seed

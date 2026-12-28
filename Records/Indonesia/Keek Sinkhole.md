@@ -12,7 +12,7 @@ vertical_access: "Yes"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
 source: "Wondermondo.com"
-cavedb: "https://app.cavedb.net/share/b745b5a7-86f3-4286-a2a6-93d6c9a1b83d.html"
+external_record: "https://app.cavedb.net/share/b745b5a7-86f3-4286-a2a6-93d6c9a1b83d.html"
 tags:
   - caving
 status: seed

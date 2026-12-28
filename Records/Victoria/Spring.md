@@ -9,7 +9,7 @@ latitude: -38.039768
 longitude: 141.160573
 altitude: "23 m"
 source: "G11037_Parishplan_warwin"
-cavedb: "https://app.cavedb.net/share/69384073-9354-44ab-b7a3-2b7c9074c04b.html"
+external_record: "https://app.cavedb.net/share/69384073-9354-44ab-b7a3-2b7c9074c04b.html"
 tags:
   - caving
 status: seed

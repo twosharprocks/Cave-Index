@@ -10,7 +10,7 @@ address: "28, Pasaje Montemar, Cartagena, Región de Murcia, ESP, 30868"
 latitude: 37.58276699999999
 longitude: -1.2024559999999838
 altitude: "200 m"
-cavedb: "https://app.cavedb.net/share/3a03110d-144c-4278-b08e-ecb083b9fdd8.html"
+external_record: "https://app.cavedb.net/share/3a03110d-144c-4278-b08e-ecb083b9fdd8.html"
 tags:
   - caving
 status: seed

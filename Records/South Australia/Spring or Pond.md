@@ -12,7 +12,7 @@ altitude: "6 m"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
 source: "CFS"
-cavedb: "https://app.cavedb.net/share/e6cd0adc-22e8-4003-bf8c-2978dc820e8d.html"
+external_record: "https://app.cavedb.net/share/e6cd0adc-22e8-4003-bf8c-2978dc820e8d.html"
 tags:
   - caving
 status: seed

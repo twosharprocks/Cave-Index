@@ -8,7 +8,7 @@ address: "Waste Dump Rd, North West Cape, Western Australia, AUS, 6707"
 latitude: -22.016100999999992
 longitude: 114.107034
 altitude: "18 m"
-cavedb: "https://app.cavedb.net/share/2dc00f40-65bb-48f8-b7b7-d6739a72564c.html"
+external_record: "https://app.cavedb.net/share/2dc00f40-65bb-48f8-b7b7-d6739a72564c.html"
 tags:
   - caving
 status: seed

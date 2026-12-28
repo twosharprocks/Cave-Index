@@ -40,7 +40,7 @@ metadata_sources:
   - "exploration_status: ASF; https://kid.caves.org.au/kid/"
   - "goes_to_water corroborated by ASF"
   - "pitches: ASF; https://kid.caves.org.au/kid/"
-cavedb: "https://app.cavedb.net/share/543b542e-165d-4616-a4d9-efd044fd1b32.html"
+external_record: "https://app.cavedb.net/share/543b542e-165d-4616-a4d9-efd044fd1b32.html"
 tags:
   - caving
 status: seed

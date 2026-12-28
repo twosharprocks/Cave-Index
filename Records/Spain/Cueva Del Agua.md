@@ -17,7 +17,7 @@ exploration_potential: "High"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/spain
-cavedb: "https://app.cavedb.net/share/b3758c0d-43e2-4a4c-b9b5-d2eca6e7f4f1.html"
+external_record: "https://app.cavedb.net/share/b3758c0d-43e2-4a4c-b9b5-d2eca6e7f4f1.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Overland Trak, Mount McIntyre, South Australia, AUS, 5279"
 latitude: -37.55442500000001
 longitude: 140.49401799999998
 altitude: "105 m"
-cavedb: "https://app.cavedb.net/share/e69f760b-efea-43ad-b80e-093962af2481.html"
+external_record: "https://app.cavedb.net/share/e69f760b-efea-43ad-b80e-093962af2481.html"
 tags:
   - caving
 status: seed

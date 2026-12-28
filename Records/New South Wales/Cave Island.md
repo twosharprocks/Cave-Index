@@ -20,7 +20,7 @@ highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
 source: "TrimixDivers"
-cavedb: "https://app.cavedb.net/share/ae437d0c-e4bd-4559-b286-b2ec172f8c30.html"
+external_record: "https://app.cavedb.net/share/ae437d0c-e4bd-4559-b286-b2ec172f8c30.html"
 tags:
   - caving
 status: seed

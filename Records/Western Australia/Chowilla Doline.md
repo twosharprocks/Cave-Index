@@ -9,7 +9,7 @@ address: "Old Coach Rd, Eucla, Western Australia, AUS, 6443"
 latitude: -31.642585999999994
 longitude: 128.484469
 altitude: "92 m"
-cavedb: "https://app.cavedb.net/share/51ec96aa-a027-48af-85bc-02e213f51ef6.html"
+external_record: "https://app.cavedb.net/share/51ec96aa-a027-48af-85bc-02e213f51ef6.html"
 tags:
   - caving
 status: seed

@@ -8,7 +8,7 @@ address: "Glenburnie, South Australia, AUS, 5291"
 latitude: -37.80703599999998
 longitude: 140.96476499999994
 altitude: "70 m"
-cavedb: "https://app.cavedb.net/share/85c85c72-59e7-4327-9a25-ad766905a054.html"
+external_record: "https://app.cavedb.net/share/85c85c72-59e7-4327-9a25-ad766905a054.html"
 tags:
   - caving
 status: seed

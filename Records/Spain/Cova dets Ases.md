@@ -12,7 +12,7 @@ latitude: 39.42567700000001
 longitude: 3.265267999999992
 altitude: "8 m"
 source: "Wikiloc"
-cavedb: "https://app.cavedb.net/share/9db98957-9db8-4e13-b32e-5a6464dd03ca.html"
+external_record: "https://app.cavedb.net/share/9db98957-9db8-4e13-b32e-5a6464dd03ca.html"
 tags:
   - caving
 status: seed

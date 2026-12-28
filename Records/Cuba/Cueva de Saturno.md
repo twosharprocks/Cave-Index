@@ -14,7 +14,7 @@ goes_to_water: "Yes"
 water_type: "Fresh"
 maximum_depth: "20 m"
 tourism_potential: "High"
-cavedb: "https://app.cavedb.net/share/551f7ea9-cf34-44ff-b949-7b6146688c79.html"
+external_record: "https://app.cavedb.net/share/551f7ea9-cf34-44ff-b949-7b6146688c79.html"
 tags:
   - caving
 status: seed

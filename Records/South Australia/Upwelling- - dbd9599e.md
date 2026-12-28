@@ -8,7 +8,7 @@ address: "114, Stratmans Rd, Eight Mile Creek, South Australia, AUS, 5291"
 latitude: -38.03376700000001
 longitude: 140.76550499999996
 altitude: "6 m"
-cavedb: "https://app.cavedb.net/share/dbd9599e-2229-485c-9f7e-c5965cf394b0.html"
+external_record: "https://app.cavedb.net/share/dbd9599e-2229-485c-9f7e-c5965cf394b0.html"
 tags:
   - caving
 status: seed

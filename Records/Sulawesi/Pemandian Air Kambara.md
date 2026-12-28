@@ -15,7 +15,7 @@ goes_to_water: "Yes"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
-cavedb: "https://app.cavedb.net/share/9b7241b3-9358-4bbb-b324-09d6e20a6540.html"
+external_record: "https://app.cavedb.net/share/9b7241b3-9358-4bbb-b324-09d6e20a6540.html"
 tags:
   - caving
 status: seed

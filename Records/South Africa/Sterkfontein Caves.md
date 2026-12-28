@@ -12,7 +12,7 @@ altitude: "1477 m"
 goes_to_water: "Yes"
 tourism_potential: "Medium"
 source: "Google"
-cavedb: "https://app.cavedb.net/share/4925c1f6-b209-499a-97ee-28796bc7fde8.html"
+external_record: "https://app.cavedb.net/share/4925c1f6-b209-499a-97ee-28796bc7fde8.html"
 tags:
   - caving
 status: seed

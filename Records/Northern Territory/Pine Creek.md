@@ -8,7 +8,7 @@ address: "Goldfields Rd, Pine Creek, Northern Territory, AUS, 0847"
 latitude: -13.828000847524208
 longitude: 131.82904422283173
 altitude: "206 m"
-cavedb: "https://app.cavedb.net/share/d5bdd13a-a509-495f-9d53-f11276bfd74e.html"
+external_record: "https://app.cavedb.net/share/d5bdd13a-a509-495f-9d53-f11276bfd74e.html"
 tags:
   - caving
 status: seed
