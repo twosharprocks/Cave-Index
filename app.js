@@ -27,7 +27,7 @@ function save(push=false){
  const hash=href(state())==='#'?'#home':href(state());
  history[push?'pushState':'replaceState']({},'',hash)
 }
-function remote(x){return 'https://github.com/twosharprocks/Karst-Database/blob/'+rev+'/'+x.src}
+function remote(x){return 'https://github.com/twosharprocks/Cave-Index/blob/'+rev+'/'+x.src}
 function recordURL(id){const p=params();p.set('record',id);return '#'+p.toString()}
 function icon(x){
  const d=x.f==='Cave'?'M2 20l4-11 6-6 6 5 4 12h-6l-1-6-3-3-3 4-1 5z':x.f==='Sinkhole'?'M2 5h5l2 9 3 5 3-5 2-9h5M5 21h14':'M2 19l7-13 4 7 3-5 6 11zM7 10l3 1 1-2';
@@ -121,7 +121,7 @@ function openRecord(x){
  const d=$('record');if(!d.open){openFrom=document.activeElement;d.showModal()}
  $('copy').textContent='Copy link';$('back').hidden=!history.state?.fromCatalog;
  if(!x){$('entry').innerHTML='<h2 id="title">Record unavailable</h2><p>This entry may have been renamed or removed.</p>';return}
- document.title=x.n+' · Karst Database';
+ document.title=x.n+' · CaveIndex';
  const browse=x.p.map((v,i)=>countries.includes(x.p[0])&&(!i||sites.some(z=>z.p[0]===x.p[0]&&z.p.slice(1).includes(v)))?'<a class="pill" href="'+esc(href(i?{country:x.p[0],region:v}:{country:v}))+'">'+esc(v)+' →</a>':'').join('');
  const db=x.a.cavedb;
  const more=typeof db==='string'&&/^https?:\/\//i.test(db)?'<a href="'+esc(db)+'" target="_blank" rel="noopener">CaveDB ↗</a>':'';
@@ -141,7 +141,7 @@ function route(scroll=true){
   for(const id of ['home','places','about']){if(mode===id)$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current')}
   $('directory').hidden=mode!=='home';$('atlas').hidden=mode!=='places';$('info').hidden=mode!=='about';
   $('subtitle').textContent=num(sites.length)+' sites  ·  '+countries.length+' countries and territories';
-  document.title=(mode==='home'?'Cave index':mode==='places'?'Places':'About')+' · Karst Database';
+  document.title=(mode==='home'?'Cave index':mode==='places'?'Places':'About')+' · CaveIndex';
   if(mode==='home'){for(const id of controls)$(id).value=p.get(id)||'';regions(p.get('region'));page=Number(p.get('page'))||1;paint()}
   if(mode==='places')showPlaces();prev=key;
  }
