@@ -1,6 +1,6 @@
 # Publishing vault updates
 
-Karst-Database contains public copies of cave and regional notes maintained in a personal vault. The owner's local publisher checks for updates every 15 minutes, alongside the digital-garden website, and publishes verified changes directly to the main branch. Pull requests remain available when a separate review is wanted.
+Cave-Index contains public copies of cave and regional notes maintained in a personal vault. The owner's local publisher checks for updates every 15 minutes, alongside the digital-garden website, and publishes verified changes directly to the main branch. Pull requests remain available when a separate review is wanted.
 
 ## Reading a record
 

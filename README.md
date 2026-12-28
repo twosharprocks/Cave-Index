@@ -2,7 +2,7 @@
 
 Tags: [[Diving]], [[Caving]], [[Interests]]
 
-# Karst-Database
+# Cave-Index
 A database of karst information for cavers & divers
 # Interesting Links
 General
