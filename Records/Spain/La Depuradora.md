@@ -1,6 +1,8 @@
 ---
 title: "La Depuradora"
 catalog-type: "cave"
+aliases: []
+id: "ci-409da3d6e6d2438d81679092ad620d73"
 region: "[[Spain]]"
 state: "Catalunya"
 suburb: "l'Escala"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # La Depuradora
 
 ## Details
+
+### Identification
+
+- **ID:** ci-409da3d6e6d2438d81679092ad620d73
 
 ### Location
 

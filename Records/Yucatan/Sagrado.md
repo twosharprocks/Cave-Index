@@ -2,6 +2,8 @@
 title: Sagrado
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-4a357a4b09e44fbeb4f7e44fd2e34ee1"
 system_name: "[[Tajma Ha]]"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2023-06-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sagrado
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4a357a4b09e44fbeb4f7e44fd2e34ee1
 - **System name:** Tajma Ha
 
 ### Location

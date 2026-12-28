@@ -2,6 +2,8 @@
 title: "Thep Pratan"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-571e2c06642c485ab256e7af43589043"
 region: "[[Thailand]]"
 state: "Krabi"
 suburb: "Mueang Krabi District"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Thep Pratan
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-571e2c06642c485ab256e7af43589043
 
 ### Location
 

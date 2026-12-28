@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "L60"
+id: "ci-d1f76d3b4da5480280224ba038e0070e"
 reference: "L0060b"
 system_name: "Gran Gran"
 region: "[[Australia]]"
@@ -25,6 +26,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gran Gran - Main Entrance
@@ -41,6 +66,7 @@ Alternate access through nearby [Quarry Cave](Quarry%20Cave.md) (L15) which has 
 
 - **Feature type:** Cave
 - **Aliases:** L60
+- **ID:** ci-d1f76d3b4da5480280224ba038e0070e
 - **Reference:** L0060b
 - **System name:** Gran Gran
 

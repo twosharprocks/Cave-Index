@@ -2,6 +2,8 @@
 title: "Nurina Cave [FALSE]"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-e31883e255ab4ff0aed09568566c9aca"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nurina Cave \[FALSE\]
@@ -28,6 +54,7 @@ Mismark for [Nurina Cave - 6N46](../Roe%20Plains/Nurina%20Cave%20-%206N46.md)
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-e31883e255ab4ff0aed09568566c9aca
 
 ### Location
 

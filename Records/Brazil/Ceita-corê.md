@@ -2,6 +2,8 @@
 title: "Ceita-corê"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8413a177672d40fd92116b13e9698bd3"
 region: "[[Brazil]]"
 state: "State of Mato Grosso do Sul"
 suburb: "Bonito"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ceita-corê
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8413a177672d40fd92116b13e9698bd3
 
 ### Location
 

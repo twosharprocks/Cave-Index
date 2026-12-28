@@ -1,6 +1,8 @@
 ---
 title: "Greece"
 catalog-type: "region"
+aliases: []
+id: "ci-7ed3123189d34eb4ac456ef6fe451819"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/greece
 tags:
@@ -8,11 +10,39 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Greece
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7ed3123189d34eb4ac456ef6fe451819
 
 ### Location
 

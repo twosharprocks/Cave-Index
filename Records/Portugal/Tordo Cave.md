@@ -1,6 +1,8 @@
 ---
 title: "Tordo Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-e74865ecaa8b42f9a82bf94aa34b45ee"
 region: "[[Portugal]]"
 verification: "unverified"
 tags:
@@ -8,11 +10,39 @@ tags:
 status: "seed"
 created: "2026-10-22"
 updated: "2026-10-22"
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tordo Cave
 
 ## Details
+
+### Identification
+
+- **ID:** ci-e74865ecaa8b42f9a82bf94aa34b45ee
 
 ### Location
 

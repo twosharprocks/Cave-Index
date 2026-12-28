@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - a493d3c2"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-5a5893a5bdb44a9285c8ad9f77b581b4"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caroline"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - a493d3c2
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-5a5893a5bdb44a9285c8ad9f77b581b4
 
 ### Location
 

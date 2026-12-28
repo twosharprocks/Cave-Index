@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Gua Air Jerni"
+id: "ci-83c979b2e83c40f8bc3aa944f6225d9c"
 region: "[[Malaysia]]"
 state: "Sarawak"
 suburb: "Bahagian Miri"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clearwater Cave System
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Gua Air Jerni
+- **ID:** ci-83c979b2e83c40f8bc3aa944f6225d9c
 
 ### Location
 

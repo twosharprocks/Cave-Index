@@ -3,6 +3,7 @@ title: "Haydns Cave"
 catalog-type: "cave"
 aliases:
   - "Hayden's Cave"
+id: "ci-7fb8583192c84e5ab191e640bf12e2e5"
 reference: "L0263"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Haydns Cave
@@ -29,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** Hayden's Cave
+- **ID:** ci-7fb8583192c84e5ab191e640bf12e2e5
 - **Reference:** L0263
 
 ### Location

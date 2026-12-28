@@ -2,6 +2,8 @@
 title: "Mount Hamilton Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-dd59ccdcb2c447a3bbe6497a676a9c4f"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Nerrin Nerrin"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-08-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mount Hamilton Caves
@@ -30,6 +56,7 @@ Three lava cave entrances on south side of Mt Hamilton, with ~1km of accessible 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-dd59ccdcb2c447a3bbe6497a676a9c4f
 
 ### Location
 

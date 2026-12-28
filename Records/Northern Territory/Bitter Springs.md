@@ -1,6 +1,8 @@
 ---
 title: "Bitter Springs"
 catalog-type: "cave"
+aliases: []
+id: "ci-df6c10d2b8a04cf2a9f52c09b077124d"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "Mataranka"
@@ -16,11 +18,39 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bitter Springs
 
 ## Details
+
+### Identification
+
+- **ID:** ci-df6c10d2b8a04cf2a9f52c09b077124d
 
 ### Location
 

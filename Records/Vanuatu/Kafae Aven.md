@@ -2,6 +2,8 @@
 title: "Kafae Aven"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-3fd8a70934534356b34aeb4de1ef1bac"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "South Santo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kafae Aven
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-3fd8a70934534356b34aeb4de1ef1bac
 
 ### Location
 

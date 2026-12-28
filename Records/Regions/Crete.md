@@ -1,6 +1,8 @@
 ---
 title: "Crete"
 catalog-type: "region"
+aliases: []
+id: "ci-e3286308fe8a426388a744778fc4820c"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/greece
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-28
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Crete
@@ -50,6 +76,10 @@ Crete’s cave systems are relatively underexplored from a **cave diving** persp
 Crete is a karst-heavy island with **world-class dry caving**, including extreme vertical caves and vast labyrinthine systems. While **cave diving is less developed**, the presence of active karst springs, underwater resurgence systems, and coastal karst hints at significant potential for future exploration by skilled diving teams. It’s a ripe opportunity for first discoveries and survey work in underwater speleology.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-e3286308fe8a426388a744778fc4820c
 
 ### Location
 

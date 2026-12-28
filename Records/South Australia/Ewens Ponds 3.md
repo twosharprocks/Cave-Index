@@ -2,6 +2,8 @@
 title: "Ewens Ponds 3"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-eea0efe891dc4cb7b42ec940c24a86e2"
 reference: "L0161"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -30,6 +32,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-12-10
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ewens Ponds 3
@@ -43,6 +69,7 @@ No-Mount entry with significant flow pushing out of cave. Dive currently termina
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-eea0efe891dc4cb7b42ec940c24a86e2
 - **Reference:** L0161
 
 ### Location

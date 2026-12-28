@@ -2,6 +2,8 @@
 title: "Zarzalones"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1951d647707747e094c769f57fc0b2ce"
 region: "[[Spain]]"
 state: "Andalucía"
 suburb: "Yunquera"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-12-23
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Zarzalones
@@ -28,6 +54,7 @@ updated: 2026-12-23
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1951d647707747e094c769f57fc0b2ce
 
 ### Location
 

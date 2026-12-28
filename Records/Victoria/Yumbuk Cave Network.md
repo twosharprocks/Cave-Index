@@ -2,6 +2,8 @@
 title: "Yumbuk Cave Network"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-271c8185d3e742b781a87a82d4e1f317"
 system_name: "Yumbuck Caves"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Yumbuk Cave Network
@@ -31,6 +57,7 @@ Site identified from newspaper article published in "The Standard" about highway
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-271c8185d3e742b781a87a82d4e1f317
 - **System name:** Yumbuck Caves
 
 ### Location

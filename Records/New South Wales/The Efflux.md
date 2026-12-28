@@ -2,6 +2,8 @@
 title: "The Efflux"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f0de392eb4a44b2f9f3ca34075f5e09b"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Bungonia"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-11-21
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Efflux
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f0de392eb4a44b2f9f3ca34075f5e09b
 
 ### Location
 

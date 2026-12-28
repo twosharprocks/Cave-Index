@@ -2,6 +2,8 @@
 title: "Hodgson's Mill"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9c718f0d989142df9d6b390df8a7eb69"
 region: "[[United States]]"
 state: "Missouri"
 suburb: "Ozark County"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hodgson's Mill
@@ -33,6 +59,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9c718f0d989142df9d6b390df8a7eb69
 
 ### Location
 

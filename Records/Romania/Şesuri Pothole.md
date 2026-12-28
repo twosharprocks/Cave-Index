@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Avenul din Șesuri"
   - "Peștera 1 Mai"
+id: "ci-d5645fef4e3f4f0f9aab8d9319c2c136"
 region: "[[Romania]]"
 state: "Alba County"
 suburb: "Garda de Sus"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Şesuri Pothole
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Avenul din Șesuri; Peștera 1 Mai
+- **ID:** ci-d5645fef4e3f4f0f9aab8d9319c2c136
 
 ### Location
 

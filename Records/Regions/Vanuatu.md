@@ -8,6 +8,32 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-10-31
+id: "ci-c315be882d0c42ed93311805507c6b82"
+aliases: []
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Vanuatu

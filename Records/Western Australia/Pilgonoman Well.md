@@ -5,6 +5,7 @@ aliases:
   - "C-274"
   - "6C-274"
   - "C274"
+id: "ci-ed7d19963cf04825bc9d13d826929510"
 reference: "6C-274"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pilgonoman Well
@@ -29,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** C-274; 6C-274; C274
+- **ID:** ci-ed7d19963cf04825bc9d13d826929510
 - **Reference:** 6C-274
 
 ### Location

@@ -2,6 +2,8 @@
 title: "Alley Spring"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d3adf8c1798c4017b878aeeb0b1dd0dc"
 region: "[[United States]]"
 state: "Missouri"
 suburb: "Shannon County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Alley Spring
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d3adf8c1798c4017b878aeeb0b1dd0dc
 
 ### Location
 

@@ -5,6 +5,7 @@ feature_type: "Sinkhole"
 aliases:
   - "The Hammerhead"
   - "L247"
+id: "ci-ac1779a8180448bbb65386500267f690"
 reference: "L0247"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hammerhead Pond
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** The Hammerhead; L247
+- **ID:** ci-ac1779a8180448bbb65386500267f690
 - **Reference:** L0247
 
 ### Location

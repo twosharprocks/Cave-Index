@@ -2,6 +2,8 @@
 title: "Horse & Cart Sinkhole - 5L129"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-260ae7fa544541879bcb5d8bd0c208b0"
 reference: "L0129"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -29,6 +31,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Horse & Cart Sinkhole - 5L129
@@ -38,6 +64,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-260ae7fa544541879bcb5d8bd0c208b0
 - **Reference:** L0129
 
 ### Location

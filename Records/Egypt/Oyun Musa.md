@@ -2,6 +2,8 @@
 title: "Oyun Musa"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-008c39efedce40fcaa864b8f62073a48"
 region: "[[Egypt]]"
 suburb: "الجناين"
 address: "طريق السويس شرم الشيخ, الجناين, EGY"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Oyun Musa
@@ -33,6 +59,7 @@ Collection of fresh water springs said to be those in the area referred to as El
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-008c39efedce40fcaa864b8f62073a48
 
 ### Location
 

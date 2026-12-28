@@ -1,6 +1,8 @@
 ---
 title: Mallorca - Spain
 catalog-type: region
+aliases: []
+id: "ci-d06a1c848da4497e92571604d7cc849a"
 region:
 sub-region:
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/spain
@@ -9,6 +11,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-06-18
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mallorca - Spain
@@ -18,6 +44,10 @@ updated: 2026-06-18
 Access is highly restricted - generally scientific research only, land owner relations are restricted
 
 ## Details
+
+### Identification
+
+- **ID:** ci-d06a1c848da4497e92571604d7cc849a
 
 ### Sources and verification
 

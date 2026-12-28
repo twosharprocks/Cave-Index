@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Mamba Besar"
+id: "ci-18677082c1c54c9391a875c63d3e692d"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Oe Mamba Besar
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Mamba Besar
+- **ID:** ci-18677082c1c54c9391a875c63d3e692d
 
 ### Location
 

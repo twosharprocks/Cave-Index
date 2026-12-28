@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Nash Cave"
+id: "ci-8751e9f58fbe43ffbf043fe1e072ff8a"
 reference: "L0038"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rendelsham Cave - Location TBC
@@ -36,6 +61,7 @@ Speak to Kristie/School teacher
 
 - **Feature type:** Cave
 - **Aliases:** Nash Cave
+- **ID:** ci-8751e9f58fbe43ffbf043fe1e072ff8a
 - **Reference:** L0038
 
 ### Location

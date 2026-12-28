@@ -2,6 +2,8 @@
 title: "Pick Axe Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b36ef693da53481a87cd463ce0bcfc0b"
 reference: "L1076"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -29,6 +31,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pick Axe Cave
@@ -44,6 +70,7 @@ BC 24/9/2023:  Simple drop into cave about 1.5m high and 6m long. Head down the 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b36ef693da53481a87cd463ce0bcfc0b
 - **Reference:** L1076
 
 ### Location

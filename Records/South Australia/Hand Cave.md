@@ -2,6 +2,8 @@
 title: "Hand Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-22f8cc36efa349a19e2716295d9e04e9"
 reference: "L0003"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -29,6 +31,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hand Cave
@@ -42,6 +68,7 @@ BC 4/11/2023: Small crevice leading to long thin cave. Is about 4m deep and gets
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-22f8cc36efa349a19e2716295d9e04e9
 - **Reference:** L0003
 
 ### Location

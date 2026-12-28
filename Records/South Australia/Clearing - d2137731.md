@@ -2,6 +2,8 @@
 title: "Clearing - d2137731"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-7d1805620b17479ea8875171549288b5"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clearing - d2137731
@@ -30,6 +56,7 @@ BC 23/9/2023: Large boggy glade in the forest. Very waterlogged but no sign of k
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-7d1805620b17479ea8875171549288b5
 
 ### Location
 

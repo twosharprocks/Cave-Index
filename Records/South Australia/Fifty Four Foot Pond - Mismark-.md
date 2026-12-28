@@ -3,6 +3,7 @@ title: "Fifty Four Foot Pond - Mismark-"
 catalog-type: "cave"
 aliases:
   - "The Fifty Four Footer"
+id: "ci-dcdf0c54900d4f5b96b4849981311053"
 reference: "L0217"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fifty Four Foot Pond - Mismark-
@@ -32,6 +57,7 @@ Location from Forestry - possible mismark with true location to East (marked as 
 ### Identification
 
 - **Aliases:** The Fifty Four Footer
+- **ID:** ci-dcdf0c54900d4f5b96b4849981311053
 - **Reference:** L0217
 
 ### Location

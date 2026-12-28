@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Blue Hole"
+id: "ci-b62aac59f97c48efb1aea86cd689dbb3"
 region: "[[Bahamas]]"
 state: "North Abaco"
 address: "Unnamed Road, North Abaco, BHS"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Treasure Cay Blue Hole
@@ -37,6 +62,7 @@ Max depth ~77m
 
 - **Feature type:** Sinkhole
 - **Aliases:** Blue Hole
+- **ID:** ci-b62aac59f97c48efb1aea86cd689dbb3
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Sinking Driveway"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-f39e85193d4e47cbb280503e7a1b74dd"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinking Driveway
@@ -28,6 +54,7 @@ Local report "the driveway is hollow, sinking and paths cracking"
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-f39e85193d4e47cbb280503e7a1b74dd
 
 ### Location
 

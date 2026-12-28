@@ -2,6 +2,8 @@
 title: "Pozo Azul - b374b68c"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6e00b4afcdb846979431353834c2f0d0"
 system_name: "[[Pozo Azul]]"
 region: "[[Spain]]"
 state: "Castile and León"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pozo Azul - b374b68c
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6e00b4afcdb846979431353834c2f0d0
 - **System name:** Pozo Azul
 
 ### Location

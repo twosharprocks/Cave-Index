@@ -2,6 +2,8 @@
 title: "Unnamed - fd45740d"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-6898c338b6804140959a2f33147e4c1d"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-04-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - fd45740d
@@ -33,6 +59,7 @@ GB  31.12.23 visited and put the gopro down on some string footage uploaded
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-6898c338b6804140959a2f33147e4c1d
 
 ### Location
 

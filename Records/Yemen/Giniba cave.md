@@ -2,6 +2,8 @@
 title: "Giniba cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b1a3905a3ac94244aaaa2dd17cd9fee4"
 region: "[[Yemen]]"
 state: "Socotra"
 suburb: "Hadibu"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Giniba cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b1a3905a3ac94244aaaa2dd17cd9fee4
 
 ### Location
 

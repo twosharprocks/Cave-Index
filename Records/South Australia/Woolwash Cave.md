@@ -5,6 +5,7 @@ feature_type: "Sinkhole"
 aliases:
   - "Sheep Dip"
   - "Oil Well"
+id: "ci-70e738b351d74ebba863277cc03f1c75"
 reference: "L0048"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Woolwash Cave
@@ -36,6 +61,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Sheep Dip; Oil Well
+- **ID:** ci-70e738b351d74ebba863277cc03f1c75
 - **Reference:** L0048
 
 ### Location

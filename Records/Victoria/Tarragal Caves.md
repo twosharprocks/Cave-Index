@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Bridgewater Caves"
   - "VRO 2-7"
+id: "ci-bb45f4917d0f4ba18031f0e92e0570bb"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Cape Bridgewater"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tarragal Caves
@@ -43,6 +68,7 @@ Pollen analysis of sediments in the cave has assisted in reconstructing the Plei
 
 - **Feature type:** Cave
 - **Aliases:** Bridgewater Caves; VRO 2-7
+- **ID:** ci-bb45f4917d0f4ba18031f0e92e0570bb
 
 ### Location
 

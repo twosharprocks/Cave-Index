@@ -2,6 +2,8 @@
 title: "Lake Bullen Merri"
 catalog-type: "cave"
 feature_type: "Lake"
+aliases: []
+id: "ci-66d5d61dffc545f3ab2a801200bbfb5c"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Corangamite Shire"
@@ -29,6 +31,30 @@ tags:
 status: seed
 created: 2026-06-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: lake
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lake Bullen Merri
@@ -46,6 +72,7 @@ Because of its depth and sheltered position, it serves as an alternative dive si
 ### Identification
 
 - **Feature type:** Lake
+- **ID:** ci-66d5d61dffc545f3ab2a801200bbfb5c
 
 ### Location
 

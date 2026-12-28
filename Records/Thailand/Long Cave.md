@@ -2,6 +2,8 @@
 title: "Long Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-91b5ab64c38a4c9cbb42c3f88bf43b04"
 region: "[[Thailand]]"
 state: "Kanchanaburi"
 suburb: "Sangkhla Buri District"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Long Cave
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-91b5ab64c38a4c9cbb42c3f88bf43b04
 
 ### Location
 

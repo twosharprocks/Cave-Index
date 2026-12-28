@@ -1,6 +1,8 @@
 ---
 title: "Uman Ira"
 catalog-type: "cave"
+aliases: []
+id: "ci-01e81b3824944a8fbdba796841b55503"
 system_name: "East Timor"
 region: "[[Timor-Leste]]"
 suburb: "Lautem"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Uman Ira
@@ -24,6 +50,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-01e81b3824944a8fbdba796841b55503
 - **System name:** East Timor
 
 ### Location

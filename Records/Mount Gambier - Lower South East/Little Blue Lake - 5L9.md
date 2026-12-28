@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Baby Blue"
+id: "ci-dad400be67c1489f992e318f68b765f2"
 reference: "L0009"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -43,6 +44,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Little Blue Lake - 5L9
@@ -64,6 +89,7 @@ Photogram
 
 - **Feature type:** Sinkhole
 - **Aliases:** Baby Blue
+- **ID:** ci-dad400be67c1489f992e318f68b765f2
 - **Reference:** L0009
 
 ### Location

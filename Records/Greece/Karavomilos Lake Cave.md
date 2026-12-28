@@ -1,6 +1,8 @@
 ---
 title: "Karavomilos Lake Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-30e034584ac2418f8179372710eea93b"
 region: "[[Greece]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karavomilos Lake Cave
@@ -21,6 +47,10 @@ Submerged karst cave entered from Karavomilos Lake on Kefalonia, Greece.
 The Kefalonia–Ithaca Geopark describes a brackish karst spring and a surveyed siphon of about 260 m, with a maximum depth of 15 m. The spring belongs to the wider karst system connected to the Argostoli sinkholes.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-30e034584ac2418f8179372710eea93b
 
 ### Location
 

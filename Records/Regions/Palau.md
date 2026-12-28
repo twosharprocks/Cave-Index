@@ -1,6 +1,8 @@
 ---
 title: "Palau"
 catalog-type: "region"
+aliases: []
+id: "ci-058f65507fda4ad488f2f2c92266ff06"
 region: "[[Oceania]]"
 map: https://www.google.com/maps/place/
 smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/palau
@@ -10,6 +12,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Palau
@@ -22,6 +48,10 @@ Palau offers **year-round diving**, but the **dry season** from **October to May
 Palau's **Rock Islands**, a UNESCO World Heritage Site, are characterized by **uplifted coral limestone formations** that have been sculpted over millions of years by natural processes such as erosion, tidal action, and sea-level changes. This has resulted in a stunning karst topography featuring **mushroom-shaped islands**, **caves**, **sinkholes**, and **underground channels**. These formations are not only geologically significant but also contribute to the rich biodiversity and unique ecosystems found in the region
 
 ## Details
+
+### Identification
+
+- **ID:** ci-058f65507fda4ad488f2f2c92266ff06
 
 ### Location
 

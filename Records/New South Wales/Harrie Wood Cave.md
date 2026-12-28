@@ -2,6 +2,8 @@
 title: "Harrie Wood Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1359faf65ec3457c855241aed5d169f5"
 system_name: "Yarrangobilly"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Harrie Wood Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1359faf65ec3457c855241aed5d169f5
 - **System name:** Yarrangobilly
 
 ### Location

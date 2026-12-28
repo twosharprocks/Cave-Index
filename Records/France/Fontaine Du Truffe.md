@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Font del Truffe"
+id: "ci-71d4338637b1462bbadba1f035de3f6e"
 region: "[[France]]"
 state: "Occitanie"
 suburb: "Calès"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fontaine Du Truffe
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Font del Truffe
+- **ID:** ci-71d4338637b1462bbadba1f035de3f6e
 
 ### Location
 

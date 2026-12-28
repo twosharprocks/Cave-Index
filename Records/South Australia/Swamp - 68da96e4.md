@@ -2,6 +2,8 @@
 title: "Swamp - 68da96e4"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-4221bf7e039c4adb8a033d544107fce3"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Swamp - 68da96e4
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-4221bf7e039c4adb8a033d544107fce3
 
 ### Location
 

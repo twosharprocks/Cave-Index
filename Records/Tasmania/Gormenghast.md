@@ -2,6 +2,8 @@
 title: "Gormenghast"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-3793e22e970049cbb8309b80a66f3c5c"
 region: "[[Australia]]"
 sub-region: "[[Tasmania]]"
 suburb: "Mount Field"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gormenghast
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-3793e22e970049cbb8309b80a66f3c5c
 
 ### Location
 

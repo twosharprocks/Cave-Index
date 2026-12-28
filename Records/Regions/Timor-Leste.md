@@ -8,6 +8,32 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-23
+id: "ci-5b3f52b0a08449cb8ef56ebd69027e2c"
+aliases: []
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Timor-Leste

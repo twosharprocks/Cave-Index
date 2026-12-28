@@ -1,6 +1,8 @@
 ---
 title: "Midwerta Spring"
 catalog-type: "cave"
+aliases: []
+id: "ci-57c3d486036c466f972c628447fe94ac"
 reference: "PlaceID 346288"
 system_name: "Nurrina Station"
 region: "[[Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Midwerta Spring
@@ -25,6 +51,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-57c3d486036c466f972c628447fe94ac
 - **Reference:** PlaceID 346288
 - **System name:** Nurrina Station
 

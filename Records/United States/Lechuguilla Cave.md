@@ -1,6 +1,8 @@
 ---
 title: "Lechuguilla Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-5daed9a5a9cd40b3a893e5c1d7c3dfe4"
 region: "[[United States]]"
 state: "New Mexico"
 address: "New Mexico, USA"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lechuguilla Cave
@@ -32,6 +58,10 @@ At 150.4 miles (242.0 km), Lechuguilla Cave is the eighth-longest explored cave 
 - [Source](https://en.wikipedia.org/wiki/Lechuguilla_Cave)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-5daed9a5a9cd40b3a893e5c1d7c3dfe4
 
 ### Location
 

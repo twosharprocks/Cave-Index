@@ -2,6 +2,8 @@
 title: "Ev's Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-5c009307f445435e81b4ed3e6bcaf4ee"
 system_name: "Cooleman Caves"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ev's Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-5c009307f445435e81b4ed3e6bcaf4ee
 - **System name:** Cooleman Caves
 
 ### Location

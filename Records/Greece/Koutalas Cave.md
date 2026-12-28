@@ -2,6 +2,8 @@
 title: "Koutalas Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a50e032c1a784400a69c17e07b621d2f"
 region: "[[Greece]]"
 state: "Κρήτη"
 suburb: "Βάμος"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Koutalas Cave
@@ -30,6 +56,7 @@ Sea cave
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a50e032c1a784400a69c17e07b621d2f
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Dingo Donga Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cdb8fa849a304d018c5db8be2e5f1a1e"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dingo Donga Cave
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cdb8fa849a304d018c5db8be2e5f1a1e
 
 ### Location
 

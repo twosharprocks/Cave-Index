@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "The Horseshoe"
+id: "ci-bdcbcde242104abbaeaed8f093cfe613"
 region: "[[Spain]]"
 state: "Región de Murcia"
 suburb: "Cartagena"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # CT12 - Location TBC
@@ -37,6 +62,7 @@ This location for CT12 does NOT correspond to the map shown in the GUE research 
 
 - **Feature type:** Cave
 - **Aliases:** The Horseshoe
+- **ID:** ci-bdcbcde242104abbaeaed8f093cfe613
 
 ### Location
 

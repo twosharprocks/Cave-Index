@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "K-34"
+id: "ci-a5d81832f55147d1b5caeef4b1e3d803"
 reference: "K-34"
 system_name: "Kelly Hill Caves"
 region: "[[Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # New Years Day Cave
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** K-34
+- **ID:** ci-a5d81832f55147d1b5caeef4b1e3d803
 - **Reference:** K-34
 - **System name:** Kelly Hill Caves
 

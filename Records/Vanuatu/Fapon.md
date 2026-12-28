@@ -2,6 +2,8 @@
 title: "Fapon"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-96c9c898cbec4fe6b54a9848a8b19223"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "North Santo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fapon
@@ -31,6 +57,7 @@ Length : 888m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-96c9c898cbec4fe6b54a9848a8b19223
 
 ### Location
 

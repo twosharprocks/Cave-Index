@@ -1,6 +1,8 @@
 ---
 title: "Spring - a1df2e07"
 catalog-type: "cave"
+aliases: []
+id: "ci-b4a3e0014a7841a1806ba4029b09a918"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2025-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Spring - a1df2e07
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b4a3e0014a7841a1806ba4029b09a918
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Maramec Spring"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-680476b1c7d241db82c17fafe1660117"
 region: "[[United States]]"
 state: "Missouri"
 suburb: "Phelps County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Maramec Spring
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-680476b1c7d241db82c17fafe1660117
 
 ### Location
 

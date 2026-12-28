@@ -1,17 +1,47 @@
 ---
 title: Blue Eye
 catalog-type: "cave"
+aliases: []
+id: "ci-95cc04b85ca24ae18606728c431e700b"
 region: "[[Albania]]"
 tags:
   - caving
 status: seed
 created: 2025-11-02
 updated: 2026-08-30
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blue Eye
 
 ## Details
+
+### Identification
+
+- **ID:** ci-95cc04b85ca24ae18606728c431e700b
 
 ### Location
 

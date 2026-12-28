@@ -2,6 +2,8 @@
 title: "Witches Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e0390a866d6844bd84a7b76f3f91f136"
 reference: "L0253"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Witches Cave
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e0390a866d6844bd84a7b76f3f91f136
 - **Reference:** L0253
 
 ### Location

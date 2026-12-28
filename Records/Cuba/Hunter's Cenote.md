@@ -2,6 +2,8 @@
 title: "Hunter's Cenote"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-1bae2202d4264a31ac2ccb3c59073b5c"
 region: "[[Cuba]]"
 state: "Matanzas"
 suburb: "Cienaga de Zapata"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-06-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hunter's Cenote
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-1bae2202d4264a31ac2ccb3c59073b5c
 
 ### Location
 

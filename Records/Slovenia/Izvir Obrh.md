@@ -2,6 +2,8 @@
 title: "Izvir Obrh"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9e46bee37c6f431899e828d59079b368"
 region: "[[Slovenia]]"
 suburb: "Dolenjske Toplice"
 address: "15, Obrh, Dolenjske Toplice, SVN, 8350"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Izvir Obrh
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9e46bee37c6f431899e828d59079b368
 
 ### Location
 

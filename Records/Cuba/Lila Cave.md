@@ -2,6 +2,8 @@
 title: "Lila Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-999de1d5cd4940c8a336d4f0f103434f"
 region: "[[Cuba]]"
 state: "Matanzas"
 suburb: "Cienaga de Zapata"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2025-06-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lila Cave
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-999de1d5cd4940c8a336d4f0f103434f
 
 ### Location
 

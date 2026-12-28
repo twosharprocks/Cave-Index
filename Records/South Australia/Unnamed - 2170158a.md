@@ -2,6 +2,8 @@
 title: "Unnamed - 2170158a"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-093b42f7c8d14f75863ec791a49adc2d"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-07-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 2170158a
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-093b42f7c8d14f75863ec791a49adc2d
 
 ### Location
 

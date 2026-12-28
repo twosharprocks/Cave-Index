@@ -2,6 +2,8 @@
 title: Ellison's Cave
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-defd2cd638344aa28f88be3df373804a"
 region: "[[United States]]"
 sub-region: "[[Georgia - United States]]"
 state: Georgia
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2025-07-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ellison's Cave
@@ -28,6 +54,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-defd2cd638344aa28f88be3df373804a
 
 ### Location
 

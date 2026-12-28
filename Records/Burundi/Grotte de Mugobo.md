@@ -2,6 +2,8 @@
 title: "Grotte de Mugobo"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d61f15956d2f4003ad42142745f8c50b"
 region: "[[Burundi]]"
 state: "Ruyigi"
 suburb: "Gisuru"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotte de Mugobo
@@ -30,6 +56,7 @@ Source: Wikipedia article [List of longest cave by country](https://en.wikipedia
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d61f15956d2f4003ad42142745f8c50b
 
 ### Location
 

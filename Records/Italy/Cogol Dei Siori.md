@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Grotte Di Oliero"
+id: "ci-a6e1f297f194477fad3add6ff7b8c718"
 region: "[[Italy]]"
 state: "Veneto"
 suburb: "Valbrenta"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cogol Dei Siori
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Grotte Di Oliero
+- **ID:** ci-a6e1f297f194477fad3add6ff7b8c718
 
 ### Location
 

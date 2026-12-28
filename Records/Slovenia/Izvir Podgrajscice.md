@@ -2,6 +2,8 @@
 title: "Izvir Podgrajscice"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7640f1dca6f247a48a0ea820db4f275a"
 region: "[[Slovenia]]"
 suburb: "Vransko"
 address: "2, Prapreče, Vransko, SVN, 3305"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Izvir Podgrajscice
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7640f1dca6f247a48a0ea820db4f275a
 
 ### Location
 

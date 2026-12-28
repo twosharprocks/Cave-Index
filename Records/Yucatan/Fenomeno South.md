@@ -2,6 +2,8 @@
 title: Fenomeno South
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-da274eacd6304214abe87b81536af1ce"
 system_name: "Concha Siphon"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2024-12-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fenomeno South
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-da274eacd6304214abe87b81536af1ce
 - **System name:** Concha Siphon
 
 ### Location

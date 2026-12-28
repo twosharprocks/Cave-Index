@@ -2,6 +2,8 @@
 title: "Source Bleue (montperreux)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b6ef8a94bceb4a3d8487c20945940af7"
 region: "[[France]]"
 state: "Bourgogne-Franche-Comté"
 suburb: "Doubs"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Source Bleue (montperreux)
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b6ef8a94bceb4a3d8487c20945940af7
 
 ### Location
 

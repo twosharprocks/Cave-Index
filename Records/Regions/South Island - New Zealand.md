@@ -1,17 +1,47 @@
 ---
 title: "South Island - New Zealand"
 catalog-type: "region"
+aliases: []
+id: "ci-bf6add04acef43718ad31cc8615fa0b1"
 region: "[[New Zealand]]"
 tags:
   - caving
 status: "seed"
 created: "2026-10-22"
 updated: "2026-10-22"
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # South Island - New Zealand
 
 ## Details
+
+### Identification
+
+- **ID:** ci-bf6add04acef43718ad31cc8615fa0b1
 
 ### Location
 

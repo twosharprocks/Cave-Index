@@ -2,6 +2,8 @@
 title: "South Glory Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-65eb0aa8b4654e7d98f1cd091f3c381f"
 system_name: "Yarrangobilly"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # South Glory Cave
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-65eb0aa8b4654e7d98f1cd091f3c381f
 - **System name:** Yarrangobilly
 
 ### Location

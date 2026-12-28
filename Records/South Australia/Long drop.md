@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "K-88"
   - "K88"
+id: "ci-24fb9f79ea7543fdbbe19d7d659631b5"
 reference: "K-88"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Long drop
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** K-88; K88
+- **ID:** ci-24fb9f79ea7543fdbbe19d7d659631b5
 - **Reference:** K-88
 
 ### Location

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Morgan's Cave Main Entrance"
+id: "ci-5f892e8878c64bc6bb3c7f48aaf5be8c"
 reference: "L0034b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -31,6 +32,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Morgans
@@ -46,6 +71,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Morgan's Cave Main Entrance
+- **ID:** ci-5f892e8878c64bc6bb3c7f48aaf5be8c
 - **Reference:** L0034b
 
 ### Location

@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Tantanoola Caves"
   - "Tindalls Cave A"
+id: "ci-5a60addae2024205911ef7624cc42fea"
 reference: "L0012"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -25,6 +26,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tantanoola Tourist Cave
@@ -35,6 +60,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Tantanoola Caves; Tindalls Cave A
+- **ID:** ci-5a60addae2024205911ef7624cc42fea
 - **Reference:** L0012
 
 ### Location

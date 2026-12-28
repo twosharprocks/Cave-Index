@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Fish River Caves"
+id: "ci-4c6b62802d164eb686258642256dc894"
 system_name: "Jenolan Caves"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jenolan Caves
@@ -37,6 +62,7 @@ List of caves in Jenolan System
 
 - **Feature type:** Cave
 - **Aliases:** Fish River Caves
+- **ID:** ci-4c6b62802d164eb686258642256dc894
 - **System name:** Jenolan Caves
 
 ### Location

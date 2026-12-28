@@ -2,6 +2,8 @@
 title: "Goul de Tanneríe"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c7bc22cde86d4ed189eca74ce94d039d"
 region: "[[France]]"
 state: "Auvergne-Rhône-Alpes"
 suburb: "Bourg-Saint-Andéol"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Goul de Tanneríe
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c7bc22cde86d4ed189eca74ce94d039d
 
 ### Location
 

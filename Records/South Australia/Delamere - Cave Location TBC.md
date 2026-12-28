@@ -2,6 +2,8 @@
 title: "Delamere - Cave Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-17a706a9ba8c4f9abd9aa17999624998"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Delamere"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Delamere - Cave Location TBC
@@ -30,6 +56,7 @@ Ongoing dig by CEGSA members to unplug mud-filled cave
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-17a706a9ba8c4f9abd9aa17999624998
 
 ### Location
 

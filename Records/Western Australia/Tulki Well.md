@@ -5,6 +5,7 @@ aliases:
   - "C-149"
   - "C149"
   - "6C-149"
+id: "ci-8de4618d6b18449fbe3a415fcb93b9b7"
 reference: "6C-149"
 system_name: "Cape Range"
 region: "[[Australia]]"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tulki Well
@@ -30,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** C-149; C149; 6C-149
+- **ID:** ci-8de4618d6b18449fbe3a415fcb93b9b7
 - **Reference:** 6C-149
 - **System name:** Cape Range
 

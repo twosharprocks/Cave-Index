@@ -2,6 +2,8 @@
 title: "Kooringa Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9fca1b3b08c0439187b8bbae1c3e04c7"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Wombeyan Caves"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kooringa Cave
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9fca1b3b08c0439187b8bbae1c3e04c7
 
 ### Location
 

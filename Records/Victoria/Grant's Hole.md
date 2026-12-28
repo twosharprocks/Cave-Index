@@ -2,6 +2,8 @@
 title: "Grant's Hole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-e796928e15794849a90da4a79a0bb126"
 system_name: "[[Jamieson River]]"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2024-10-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grant's Hole
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-e796928e15794849a90da4a79a0bb126
 - **System name:** Jamieson River
 
 ### Location

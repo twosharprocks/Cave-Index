@@ -2,6 +2,8 @@
 title: "Mitta Mitta"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-050a09c354c24e03ae906ce86010e721"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Parwan"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-01-25
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mitta Mitta
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-050a09c354c24e03ae906ce86010e721
 
 ### Location
 

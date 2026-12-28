@@ -6,6 +6,7 @@ aliases:
   - "Σπήλαια Διρού"
   - "Diros Caves"
   - "Vlychada Cave of Diros"
+id: "ci-908c49daecfb4a53969079d33df0d9e7"
 region: "[[Greece]]"
 state: "Πελοπόννησος"
 suburb: "Οίτυλο"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Caves of Diros
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Σπήλαια Διρού; Diros Caves; Vlychada Cave of Diros
+- **ID:** ci-908c49daecfb4a53969079d33df0d9e7
 
 ### Location
 

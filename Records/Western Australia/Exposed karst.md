@@ -2,6 +2,8 @@
 title: "Exposed karst"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-7c39442fd5c4453ca3fd5f5f92745499"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Shire of Dundas"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2026-02-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Exposed karst
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-7c39442fd5c4453ca3fd5f5f92745499
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Dahl Al Misfar Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-7afb3ccf5c5a4050a6f8942213aad533"
 region: "[[Qatar]]"
 suburb: "الشيحانية"
 address: "الشيحانية, QAT"
@@ -13,11 +15,39 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dahl Al Misfar Cave
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7afb3ccf5c5a4050a6f8942213aad533
 
 ### Location
 

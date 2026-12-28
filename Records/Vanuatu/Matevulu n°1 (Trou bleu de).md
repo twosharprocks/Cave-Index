@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Matevulu n°1 (Trou bleu de)"
+id: "ci-b56f4bc943f7436a9f08024157dd033f"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "South East Santo"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Matevulu n°1 (Trou bleu de)
@@ -33,6 +58,7 @@ Length : Nonem
 
 - **Feature type:** Cave
 - **Aliases:** Matevulu n°1 (Trou bleu de)
+- **ID:** ci-b56f4bc943f7436a9f08024157dd033f
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Cotter Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fdef94c79e2547478883fd998f67736c"
 region: "[[Australia]]"
 sub-region: "[[ACT]]"
 suburb: "Coree"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cotter Caves
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fdef94c79e2547478883fd998f67736c
 
 ### Location
 

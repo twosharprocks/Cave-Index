@@ -1,6 +1,8 @@
 ---
 title: "Wara Kalap resurgence"
 catalog-type: "karst-system"
+aliases: []
+id: "ci-3c5503b9b89248b3b93e1fae3ced9726"
 region: "[[Papua New Guinea]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: karst_system
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wara Kalap resurgence
@@ -21,6 +47,10 @@ Resurgence and exploration catchment in the Nakanai Mountains, Papua New Guinea.
 Petzl's account of the 2015 expedition says the team reached the Wara Kalap collector through a cave they named Philip Pato. Keep Philip Pato distinct if it receives its own record.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-3c5503b9b89248b3b93e1fae3ced9726
 
 ### Location
 

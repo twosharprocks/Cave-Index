@@ -1,6 +1,8 @@
 ---
 title: "Unnamed Forestry - 2349a9d8"
 catalog-type: "cave"
+aliases: []
+id: "ci-affe5613651a4027bfc4628bf9072cc8"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glenburnie"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 2349a9d8
 
 ## Details
+
+### Identification
+
+- **ID:** ci-affe5613651a4027bfc4628bf9072cc8
 
 ### Location
 

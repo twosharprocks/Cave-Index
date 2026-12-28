@@ -1,6 +1,8 @@
 ---
 title: "Karst Feature - aee108ef"
 catalog-type: "cave"
+aliases: []
+id: "ci-c16093867824458d8d98b7c37c1af44e"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wattle Range Council"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2024-12-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst Feature - aee108ef
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Unknown karst identified by satellite
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c16093867824458d8d98b7c37c1af44e
 
 ### Location
 

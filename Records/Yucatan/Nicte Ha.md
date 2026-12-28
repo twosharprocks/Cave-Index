@@ -4,6 +4,7 @@ catalog-type: cave
 feature_type: Cave
 aliases:
   - High Voltage
+id: "ci-615021b716f7427ea77cacba00b4e849"
 system_name: "Sac Actun"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -27,6 +28,30 @@ tags:
 status: seed
 created: 2023-06-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nicte Ha
@@ -37,6 +62,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** High Voltage
+- **ID:** ci-615021b716f7427ea77cacba00b4e849
 - **System name:** Sac Actun
 
 ### Location

@@ -2,6 +2,8 @@
 title: "Victoria Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-41a84603a49148ed83d04759f56a786f"
 system_name: "Naracoorte Caves"
 region: "[[South Australia]]"
 sub-region: "[[Naracoorte Caves]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Victoria Cave
@@ -44,6 +70,7 @@ From [https://www.naracoortecaves.sa.gov.au/discover/under-the-ground/victoria-f
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-41a84603a49148ed83d04759f56a786f
 - **System name:** Naracoorte Caves
 
 ### Location

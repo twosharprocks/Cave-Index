@@ -2,6 +2,8 @@
 title: "Swan Lake"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-6b0eba74a61c4937849d075b2a7923a6"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-06-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Swan Lake
@@ -30,6 +56,7 @@ Undulating dune-limestone karst with dolines, karren and at least one small cave
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-6b0eba74a61c4937849d075b2a7923a6
 
 ### Location
 

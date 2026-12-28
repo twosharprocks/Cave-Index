@@ -1,6 +1,8 @@
 ---
 title: "Indonesia"
 catalog-type: "region"
+aliases: []
+id: "ci-90bc0d0193c54686aa32e70780e53b6a"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-05-22
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Indonesia
@@ -19,6 +45,10 @@ West Java Caves?
 - [Rawakalong Goa Lalay](https://maps.app.goo.gl/zzkVJNDWWgcmP2kF9)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-90bc0d0193c54686aa32e70780e53b6a
 
 ### Location
 

@@ -1,12 +1,38 @@
 ---
 title: "Flinders Ranges"
 catalog-type: "region"
+aliases: []
+id: "ci-0176c22d9f2541b39bf0d0649342c53e"
 region: "[[South Australia]]"
 tags:
   - caving
 status: seed
 created: 2026-05-22
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Flinders Ranges
@@ -23,6 +49,10 @@ Buckalowie Area
 ![5F - Flinders Ranges - Buckalowie (overhead)](../../Assets/7c8ec55e98643988e34dfd86990c0c85e628b1cd3c5e3b4a07bab836feba9872.jpg)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-0176c22d9f2541b39bf0d0649342c53e
 
 ### Location
 

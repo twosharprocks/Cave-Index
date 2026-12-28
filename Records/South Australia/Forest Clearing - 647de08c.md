@@ -2,6 +2,8 @@
 title: "Forest Clearing - 647de08c"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-09550bc71b6c48b885a37b85a4c7a847"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2025-01-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Forest Clearing - 647de08c
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-09550bc71b6c48b885a37b85a4c7a847
 
 ### Location
 

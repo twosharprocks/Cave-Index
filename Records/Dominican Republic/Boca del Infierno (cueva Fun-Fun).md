@@ -2,6 +2,8 @@
 title: "Boca del Infierno (cueva Fun-Fun)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0796ba3a849f42be8e3c67311ead3779"
 region: "[[Dominican Republic]]"
 state: "Hato Mayor Province"
 suburb: "Hato Mayor"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Boca del Infierno (cueva Fun-Fun)
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0796ba3a849f42be8e3c67311ead3779
 
 ### Location
 

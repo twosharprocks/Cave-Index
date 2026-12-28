@@ -2,6 +2,8 @@
 title: "Unnamed Site"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-6bc701e017a74a6cb0a3a372e3384168"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Site
@@ -33,6 +59,7 @@ Shown on "Sites around Mt Gambier" file
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-6bc701e017a74a6cb0a3a372e3384168
 
 ### Location
 

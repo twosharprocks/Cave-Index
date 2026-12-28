@@ -2,6 +2,8 @@
 title: "Clay Dam Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a7396424c00e47d5a9d5cd1de3930492"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clay Dam Cave
@@ -34,6 +60,7 @@ DRONE PHOTOS TBA
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a7396424c00e47d5a9d5cd1de3930492
 
 ### Location
 

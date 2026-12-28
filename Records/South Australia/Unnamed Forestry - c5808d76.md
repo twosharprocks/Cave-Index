@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - c5808d76"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-e4fd7942534c4998b2f857bfac0a4ea0"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Comaum"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - c5808d76
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-e4fd7942534c4998b2f857bfac0a4ea0
 
 ### Location
 

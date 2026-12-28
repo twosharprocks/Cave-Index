@@ -1,6 +1,8 @@
 ---
 title: "Bhutan"
 catalog-type: "region"
+aliases: []
+id: "ci-7a3b92354b8b43c9bd47149caf1d59ab"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/bhutan
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-19
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bhutan
@@ -21,6 +47,10 @@ Himalayan Karst near Phobjikha Valley
 - **Best Season:** April to June.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7a3b92354b8b43c9bd47149caf1d59ab
 
 ### Location
 

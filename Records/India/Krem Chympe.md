@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Krem Chympe caverns"
+id: "ci-c1dbc03595954672a51801c890881c2b"
 region: "[[India]]"
 sub-region: "Meghalaya"
 verification: "researched"
@@ -12,6 +13,30 @@ tags:
 status: seed
 created: 2026-10-27
 updated: 2026-10-27
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Krem Chympe
@@ -30,6 +55,7 @@ Peer-reviewed cavefish research documents *Neolissochilus pnar* specimens from K
 
 - **Feature type:** Cave
 - **Aliases:** Krem Chympe caverns
+- **ID:** ci-c1dbc03595954672a51801c890881c2b
 
 ### Location
 

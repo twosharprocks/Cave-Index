@@ -1,6 +1,8 @@
 ---
 title: "Sinkhole- - 1c02a107"
 catalog-type: "cave"
+aliases: []
+id: "ci-af6e200d23454610bf5e8de07d44d695"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Mount Richmond"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - 1c02a107
 
 ## Details
+
+### Identification
+
+- **ID:** ci-af6e200d23454610bf5e8de07d44d695
 
 ### Location
 

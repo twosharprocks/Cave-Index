@@ -1,6 +1,8 @@
 ---
 title: "Almonda"
 catalog-type: "cave"
+aliases: []
+id: "ci-b16da7894ded46f6ac71ee42d686fab7"
 region: "[[Portugal]]"
 suburb: "Torres Novas"
 address: "Torres Novas, PRT, 2350-223"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Almonda
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b16da7894ded46f6ac71ee42d686fab7
 
 ### Location
 

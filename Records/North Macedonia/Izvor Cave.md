@@ -6,6 +6,7 @@ aliases:
   - "Peștera Izvor"
   - "Slatinski Izvor cave"
   - "Слатински Извор"
+id: "ci-3e2b9155de754368b1a75fb1a271a9ae"
 region: "[[North Macedonia]]"
 state: "Municipality of Makedonski Brod"
 address: "Slatina, Municipality of Makedonski Brod, MKD"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Izvor Cave
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Peștera Izvor; Slatinski Izvor cave; Слатински Извор
+- **ID:** ci-3e2b9155de754368b1a75fb1a271a9ae
 
 ### Location
 

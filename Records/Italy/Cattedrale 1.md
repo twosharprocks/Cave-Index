@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cathedral Cave 1"
+id: "ci-eab2021a56514eec9a8ada60ae947ea8"
 region: "[[Italy]]"
 state: "Campania"
 suburb: "Centola"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cattedrale 1
@@ -35,6 +60,7 @@ Need to identify "Cattedrale 2" - much more extensive sea cave for divers shown 
 
 - **Feature type:** Cave
 - **Aliases:** Cathedral Cave 1
+- **ID:** ci-eab2021a56514eec9a8ada60ae947ea8
 
 ### Location
 

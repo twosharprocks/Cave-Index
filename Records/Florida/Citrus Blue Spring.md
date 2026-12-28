@@ -7,6 +7,7 @@ aliases:
   - "Big Citrus Blue"
   - "Big Blue"
   - "Citrus Big Blue"
+id: "ci-8a7667f58621436caccb02e0ee4fee02"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Hernando"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Citrus Blue Spring
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Citrus Blue; Big Citrus Blue; Big Blue; Citrus Big Blue
+- **ID:** ci-8a7667f58621436caccb02e0ee4fee02
 
 ### Location
 

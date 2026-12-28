@@ -2,6 +2,8 @@
 title: "Billemotdonggul [kr]"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-995d6c32f2cc4a0fa26fd86b77e7b6ff"
 region: "[[South Korea]]"
 state: "Jeju-do"
 address: "Jeju-do, KOR"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Billemotdonggul \[kr\]
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-995d6c32f2cc4a0fa26fd86b77e7b6ff
 
 ### Location
 

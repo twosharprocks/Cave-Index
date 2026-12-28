@@ -2,6 +2,8 @@
 title: "Benagil Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4fab481532834183bbb50edc9437f563"
 region: "[[Portugal]]"
 state: "Faro District"
 suburb: "Lagoa"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Benagil Cave
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4fab481532834183bbb50edc9437f563
 
 ### Location
 

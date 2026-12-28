@@ -6,6 +6,7 @@ aliases:
   - "Woolka Woolka Well Cave"
   - "6SH-21"
   - "6SH21"
+id: "ci-b6727be3b8204db895d0c7d5069443f7"
 reference: "6SH-21"
 system_name: "South Hill River"
 region: "[[Australia]]"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tombstone's Cave
@@ -37,6 +62,7 @@ Near Tombstones Rocks?
 
 - **Feature type:** Cave
 - **Aliases:** Woolka Woolka Well Cave; 6SH-21; 6SH21
+- **ID:** ci-b6727be3b8204db895d0c7d5069443f7
 - **Reference:** 6SH-21
 - **System name:** South Hill River
 

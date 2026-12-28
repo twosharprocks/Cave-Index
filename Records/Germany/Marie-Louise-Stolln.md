@@ -2,6 +2,8 @@
 title: "Marie-Louise-Stolln"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-34e78822c7ef4f8ba200e3b20c08c870"
 region: "[[Germany]]"
 state: "Sachsen"
 suburb: "Bad Gottleuba-Berggießhübel"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Marie-Louise-Stolln
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-34e78822c7ef4f8ba200e3b20c08c870
 
 ### Location
 

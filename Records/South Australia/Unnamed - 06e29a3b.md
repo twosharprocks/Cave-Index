@@ -2,6 +2,8 @@
 title: "Unnamed - 06e29a3b"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-bacc4c699bf04703b9fc2f906d65894a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2024-12-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 06e29a3b
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-bacc4c699bf04703b9fc2f906d65894a
 
 ### Location
 

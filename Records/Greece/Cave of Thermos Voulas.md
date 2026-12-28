@@ -2,6 +2,8 @@
 title: "Cave of Thermos Voulas"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e0cd2b77bb08420fbc69001063b0b821"
 region: "[[Greece]]"
 state: "Αττική"
 suburb: "Βούλα"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave of Thermos Voulas
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e0cd2b77bb08420fbc69001063b0b821
 
 ### Location
 

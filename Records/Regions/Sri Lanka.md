@@ -2,6 +2,8 @@
 title: "Sri Lanka"
 catalog-type: "region"
 feature_type: "Cave"
+aliases: []
+id: "ci-aad6a29332604738a55b911f7e0e7ff6"
 country: "LKA"
 region: "[[Asia]]"
 state: "Uva Province"
@@ -24,6 +26,30 @@ status: seed
 privacy: public
 created: 2026-06-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sri Lanka
@@ -41,6 +67,7 @@ Central Highlands Karst
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-aad6a29332604738a55b911f7e0e7ff6
 
 ### Location
 

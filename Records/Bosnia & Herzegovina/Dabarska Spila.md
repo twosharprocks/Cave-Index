@@ -2,6 +2,8 @@
 title: "Dabarska Spila"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-33b9ad3ed0894e918203c7a987596213"
 region: "[[Bosnia & Herzegovina]]"
 state: "Federation of Bosnia and Herzegovina"
 suburb: "Una-Sana Canton"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dabarska Spila
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-33b9ad3ed0894e918203c7a987596213
 
 ### Location
 

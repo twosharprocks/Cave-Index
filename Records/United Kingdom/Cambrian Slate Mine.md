@@ -2,6 +2,8 @@
 title: "Cambrian Slate Mine"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-7c5b0d6bd4674a67b323edfcb25278d2"
 region: "[[United Kingdom]]"
 state: "Wales"
 suburb: "Llangollen"
@@ -26,6 +28,30 @@ tags:
 status: seed
 created: 2024-12-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cambrian Slate Mine
@@ -70,6 +96,7 @@ Inside there are many interesting things to see including small artefacts to hug
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-7c5b0d6bd4674a67b323edfcb25278d2
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Wirrulla Campsite"
 catalog-type: "cave"
 feature_type: "Campsite"
+aliases: []
+id: "ci-c3d79f251ac24b869246add48e090951"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Streaky Bay"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2025-03-24
 updated: 2026-10-13
+schema_version: 1
+entity_type: campsite
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wirrulla Campsite
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Campsite
+- **ID:** ci-c3d79f251ac24b869246add48e090951
 
 ### Location
 

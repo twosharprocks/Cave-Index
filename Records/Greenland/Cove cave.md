@@ -2,6 +2,8 @@
 title: "Cove cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fc9ea159ad864ddc8d269a68942cbd90"
 region: "[[Greenland]]"
 address: "GRL"
 latitude: 80.24673330000002
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cove cave
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fc9ea159ad864ddc8d269a68942cbd90
 
 ### Location
 

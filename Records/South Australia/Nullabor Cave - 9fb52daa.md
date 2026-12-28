@@ -2,6 +2,8 @@
 title: "Nullabor Cave - 9fb52daa"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cc68bc3f6c3545d68aadd8efd2dc78fa"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nullabor Cave - 9fb52daa
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cc68bc3f6c3545d68aadd8efd2dc78fa
 
 ### Location
 

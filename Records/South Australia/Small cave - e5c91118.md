@@ -2,6 +2,8 @@
 title: "Small cave - e5c91118"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-2d2f3e5fd3214266b902e2c2bb7f9132"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caroline"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-11-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Small cave - e5c91118
@@ -30,6 +56,7 @@ BC 4/11/2023: Small entrance leading to a small tight cave that tails off after 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-2d2f3e5fd3214266b902e2c2bb7f9132
 
 ### Location
 

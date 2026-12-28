@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Mine"
 aliases:
   - "Sztolnia Marie-Agnes"
+id: "ci-9f09cf4a4a254d8bb3dd98a2b14e7e2b"
 region: "[[Poland]]"
 state: "Lower Silesian Voivodeship"
 suburb: "Świdnica County"
@@ -25,6 +26,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Marie Agnes Mine
@@ -40,6 +65,7 @@ Three levels (two flooded)
 
 - **Feature type:** Mine
 - **Aliases:** Sztolnia Marie-Agnes
+- **ID:** ci-9f09cf4a4a254d8bb3dd98a2b14e7e2b
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Quebrada de Cima"
 catalog-type: "cave"
+aliases: []
+id: "ci-9df37b7c5c914f1cae7ee77b45be45f2"
 region: "[[Portugal]]"
 suburb: "Ferreira do Zêzere"
 address: "Rua da Capela, Ferreira do Zêzere, PRT, 2240-300"
@@ -18,11 +20,39 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Quebrada de Cima
 
 ## Details
+
+### Identification
+
+- **ID:** ci-9df37b7c5c914f1cae7ee77b45be45f2
 
 ### Location
 

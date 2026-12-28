@@ -2,6 +2,8 @@
 title: "Lewy's Mark #2"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-5a0036e7c2794846acde8c139dfc6aa7"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2024-01-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lewy's Mark #2
@@ -34,6 +60,7 @@ Spot given by Ian Lewis after checking area NW of Iddlebiddy. Area proposed to b
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-5a0036e7c2794846acde8c139dfc6aa7
 
 ### Location
 

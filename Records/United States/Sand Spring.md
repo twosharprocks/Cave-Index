@@ -1,6 +1,8 @@
 ---
 title: "Sand Spring"
 catalog-type: "cave"
+aliases: []
+id: "ci-796667a19a8e450cb23f3b1cb46c542f"
 region: "[[United States]]"
 state: "Missouri"
 suburb: "Windyville"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sand Spring
 
 ## Details
+
+### Identification
+
+- **ID:** ci-796667a19a8e450cb23f3b1cb46c542f
 
 ### Location
 

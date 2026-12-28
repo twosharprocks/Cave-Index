@@ -2,6 +2,8 @@
 title: "Nario"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d117fd10c7264c9cbf3358927cf4be0d"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "West Malo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nario
@@ -31,6 +57,7 @@ Length : 14m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d117fd10c7264c9cbf3358927cf4be0d
 
 ### Location
 

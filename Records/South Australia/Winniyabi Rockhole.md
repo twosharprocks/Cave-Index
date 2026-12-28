@@ -1,6 +1,8 @@
 ---
 title: "Winniyabi Rockhole"
 catalog-type: "cave"
+aliases: []
+id: "ci-0700a76710994ab6beecc4704afe0c12"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Winniyabi Rockhole
 
 ## Details
+
+### Identification
+
+- **ID:** ci-0700a76710994ab6beecc4704afe0c12
 
 ### Location
 

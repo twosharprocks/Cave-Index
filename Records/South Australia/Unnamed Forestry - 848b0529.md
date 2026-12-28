@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 848b0529"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-105472694c0a482eaee5eb07dbd2b34c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Yahl"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 848b0529
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-105472694c0a482eaee5eb07dbd2b34c
 
 ### Location
 

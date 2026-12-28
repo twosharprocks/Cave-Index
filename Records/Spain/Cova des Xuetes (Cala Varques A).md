@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cala Varques Cave"
+id: "ci-1339398c4b424ae5a07c2733372d4d6f"
 system_name: "Coves de Cala Varques"
 region: "[[Spain]]"
 state: "Illes Balears"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova des Xuetes (Cala Varques A)
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cala Varques Cave
+- **ID:** ci-1339398c4b424ae5a07c2733372d4d6f
 - **System name:** Coves de Cala Varques
 
 ### Location

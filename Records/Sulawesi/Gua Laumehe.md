@@ -2,6 +2,8 @@
 title: "Gua Laumehe"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d7705bf1b7cd40eab7b3587d7ed556b7"
 reference: "Likely mismark"
 system_name: "Goa Bidadari"
 region: "[[Indonesia]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Laumehe
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d7705bf1b7cd40eab7b3587d7ed556b7
 - **Reference:** Likely mismark
 - **System name:** Goa Bidadari
 

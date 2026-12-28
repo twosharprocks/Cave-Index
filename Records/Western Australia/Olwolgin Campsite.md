@@ -2,6 +2,8 @@
 title: "Olwolgin Campsite"
 catalog-type: "cave"
 feature_type: "Campsite"
+aliases: []
+id: "ci-11c79a0bee34463dbb1d07c6bd56b9df"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-07-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: campsite
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Olwolgin Campsite
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Campsite
+- **ID:** ci-11c79a0bee34463dbb1d07c6bd56b9df
 
 ### Location
 

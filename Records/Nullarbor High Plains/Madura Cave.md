@@ -2,6 +2,8 @@
 title: "Madura Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c838f93a312a41a0a74a4ddbf1bf5a71"
 region: "[[Western Australia]]"
 sub-region: "[[Nullarbor High Plains]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-31
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Madura Cave
@@ -55,6 +81,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c838f93a312a41a0a74a4ddbf1bf5a71
 
 ### Location
 

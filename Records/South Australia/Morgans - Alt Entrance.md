@@ -2,6 +2,8 @@
 title: "Morgans - Alt Entrance"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7698c62f3b454f7db5ad052b6be29ead"
 reference: "L0034a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Morgans - Alt Entrance
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7698c62f3b454f7db5ad052b6be29ead
 - **Reference:** L0034a
 
 ### Location

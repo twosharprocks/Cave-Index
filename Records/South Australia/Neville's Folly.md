@@ -3,6 +3,7 @@ title: "Neville's Folly"
 catalog-type: "cave"
 aliases:
   - "K-160"
+id: "ci-a8136dd8f0784958b25df2c6f206e32f"
 reference: "K-160"
 system_name: "Kelly Hill Caves"
 region: "[[Australia]]"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Neville's Folly
@@ -27,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** K-160
+- **ID:** ci-a8136dd8f0784958b25df2c6f206e32f
 - **Reference:** K-160
 - **System name:** Kelly Hill Caves
 

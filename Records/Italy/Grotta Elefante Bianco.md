@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cave of the White Elephant"
+id: "ci-367a42ba003945dba8fb2d51eda52e8f"
 region: "[[Italy]]"
 state: "Veneto"
 suburb: "Valbrenta"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-04-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta Elefante Bianco
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cave of the White Elephant
+- **ID:** ci-367a42ba003945dba8fb2d51eda52e8f
 
 ### Location
 

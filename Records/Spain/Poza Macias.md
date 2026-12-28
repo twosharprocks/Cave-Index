@@ -2,6 +2,8 @@
 title: "Poza Macias"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-52bd62a788ed40bf9ddf077e106f2b8f"
 region: "[[Spain]]"
 state: "Andalucía"
 suburb: "Yunquera"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Poza Macias
@@ -31,6 +57,7 @@ Sinkhole/Cave?
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-52bd62a788ed40bf9ddf077e106f2b8f
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Chinhoyi Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-13ef3ad27d5e42c3869f24ee21f98de0"
 region: "[[Zimbabwe]]"
 suburb: "Makonde"
 address: "Makonde, ZWE"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Chinhoyi Caves
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-13ef3ad27d5e42c3869f24ee21f98de0
 
 ### Location
 

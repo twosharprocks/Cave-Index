@@ -2,6 +2,8 @@
 title: "Planina Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8939aefde3664a45a7afc5780ed8aaf1"
 region: "[[Slovenia]]"
 suburb: "Postojna"
 address: "175A, Planina, Postojna, SVN, 6232"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Planina Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8939aefde3664a45a7afc5780ed8aaf1
 
 ### Location
 

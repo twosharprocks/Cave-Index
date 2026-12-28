@@ -2,6 +2,8 @@
 title: "Echo Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-42f501a870774b75ac83ff669ca90f84"
 reference: "L89"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2024-04-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Echo Cave
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-42f501a870774b75ac83ff669ca90f84
 - **Reference:** L89
 
 ### Location

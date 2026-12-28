@@ -2,6 +2,8 @@
 title: "Limestone Cliffs"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-24dca338d09542ee84ab2188a11f9785"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Limestone Cliffs
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-24dca338d09542ee84ab2188a11f9785
 
 ### Location
 

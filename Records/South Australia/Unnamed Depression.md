@@ -2,6 +2,8 @@
 title: "Unnamed Depression"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-5aae5749c7334e05aecf7c144e9257b5"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Depression
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-5aae5749c7334e05aecf7c144e9257b5
 
 ### Location
 

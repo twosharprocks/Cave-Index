@@ -2,6 +2,8 @@
 title: "Mimbi Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e16166aa1b174d8b922fea47eccf2055"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Shire of Halls Creek"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-01-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mimbi Caves
@@ -37,6 +63,7 @@ There is also a new campground with modern infrastructure. That's a good way to 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e16166aa1b174d8b922fea47eccf2055
 
 ### Location
 

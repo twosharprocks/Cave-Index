@@ -2,6 +2,8 @@
 title: "Clearing - fe18a081"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-f6b86f577d9f4fd997aa5bfd3ba5fc10"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clearing - fe18a081
@@ -29,6 +55,7 @@ BC 23/8/2023: large depression with no signs of karst feature. It is covered in 
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-f6b86f577d9f4fd997aa5bfd3ba5fc10
 
 ### Location
 

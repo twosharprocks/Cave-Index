@@ -7,6 +7,7 @@ aliases:
   - "Fox Hole"
   - "Black Cockatoo"
   - "Hide-Away"
+id: "ci-3c71fb03c0ca48c095e4728ec7ab1469"
 reference: "L0086"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -30,6 +31,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Considines Cave
@@ -44,6 +69,7 @@ BC + GB 22/09/2023:  Entrance is via one of two surface hole. The larger hole re
 
 - **Feature type:** Cave
 - **Aliases:** Rabbit Hole; Fox Hole; Black Cockatoo; Hide-Away
+- **ID:** ci-3c71fb03c0ca48c095e4728ec7ab1469
 - **Reference:** L0086
 
 ### Location

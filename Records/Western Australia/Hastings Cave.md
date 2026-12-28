@@ -2,6 +2,8 @@
 title: "Hastings Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4140150c2e6e45668ccb3fb29f5f2a3c"
 system_name: "[[Drovers Cave]] National Park"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hastings Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4140150c2e6e45668ccb3fb29f5f2a3c
 - **System name:** Drovers Cave National Park
 
 ### Location

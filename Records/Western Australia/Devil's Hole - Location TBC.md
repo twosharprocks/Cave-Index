@@ -3,6 +3,7 @@ title: "Devil's Hole - Location TBC"
 catalog-type: "cave"
 aliases:
   - "Bishop's Hole"
+id: "ci-94f6a6b0db28438e883458eb8c9bb9d5"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Watheroo"
@@ -16,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Devil's Hole - Location TBC
@@ -29,6 +54,7 @@ Rough estimate of location based on description in PDF on Jingmia Cave (in refer
 ### Identification
 
 - **Aliases:** Bishop's Hole
+- **ID:** ci-94f6a6b0db28438e883458eb8c9bb9d5
 
 ### Location
 

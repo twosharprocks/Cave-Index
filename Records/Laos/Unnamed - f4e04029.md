@@ -2,6 +2,8 @@
 title: "Unnamed - f4e04029"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4cbbbe96c03f4f0eadcc71f84fd4d3ef"
 region: "[[Laos]]"
 state: "Xaisomboun Province"
 suburb: "Longcheng"
@@ -30,6 +32,30 @@ tags:
 status: seed
 created: 2026-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - f4e04029
@@ -43,6 +69,7 @@ Zero stars - do not recommend
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4cbbbe96c03f4f0eadcc71f84fd4d3ef
 
 ### Location
 

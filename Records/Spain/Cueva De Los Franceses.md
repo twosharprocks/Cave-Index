@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "French Cave"
+id: "ci-3725ebaf85ae49a3943d6c3dbd48fa9b"
 region: "[[Spain]]"
 state: "Castilla y León"
 suburb: "Pomar de Valdivia"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cueva De Los Franceses
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** French Cave
+- **ID:** ci-3725ebaf85ae49a3943d6c3dbd48fa9b
 
 ### Location
 

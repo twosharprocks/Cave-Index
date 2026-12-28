@@ -2,6 +2,8 @@
 title: "Tham Lum Pho (Approx)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-96eb769206fc4495b0ce1c4e9cc7565e"
 region: "[[Thailand]]"
 state: "Krabi"
 suburb: "Mueang Krabi District"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tham Lum Pho (Approx)
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-96eb769206fc4495b0ce1c4e9cc7565e
 
 ### Location
 

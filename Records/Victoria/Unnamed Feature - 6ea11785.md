@@ -1,6 +1,8 @@
 ---
 title: "Unnamed Feature - 6ea11785"
 catalog-type: "cave"
+aliases: []
+id: "ci-49028a6a3bcd4cb7b71a7032e3a2d4c3"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Portland West"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Feature - 6ea11785
 
 ## Details
+
+### Identification
+
+- **ID:** ci-49028a6a3bcd4cb7b71a7032e3a2d4c3
 
 ### Location
 

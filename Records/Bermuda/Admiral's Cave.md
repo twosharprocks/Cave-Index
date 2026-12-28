@@ -2,6 +2,8 @@
 title: "Admiral's Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-48d67db38e274eef9cff28202977fd47"
 region: "[[Bermuda]]"
 state: "Hamilton Parish"
 address: "3, Highland Rd, Hamilton Parish, BMU, CR 04"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Admiral's Cave
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-48d67db38e274eef9cff28202977fd47
 
 ### Location
 

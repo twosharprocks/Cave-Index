@@ -1,11 +1,37 @@
 ---
 title: "Africa"
 catalog-type: "region"
+aliases: []
+id: "ci-d7f4221adb7c40bbb3966d70dfcc1000"
 tags:
   - caving
 status: seed
 created: 2025-11-02
 updated: 2025-11-02
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Africa
@@ -15,6 +41,12 @@ updated: 2025-11-02
 [Cameroon](Cameroon.md) (HIGH RISK)
 [Democratic Republic of Congo](Democratic%20Republic%20of%20Congo.md) (HIGH RISK)
 [Rwanda](Rwanda.md) (HIGH RISK)
+
+## Details
+
+### Identification
+
+- **ID:** ci-d7f4221adb7c40bbb3966d70dfcc1000
 
 ## Sub-regions
 

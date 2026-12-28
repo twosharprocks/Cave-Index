@@ -2,6 +2,8 @@
 title: "Tears of the Turtle Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1a21092c26bf4c72a959b09830f04e11"
 region: "[[United States]]"
 state: "Montana"
 address: "Montana, USA"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tears of the Turtle Cave
@@ -31,6 +57,7 @@ Tears of the Turtle Cave is located in the Bob Marshall Wilderness in western Mo
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1a21092c26bf4c72a959b09830f04e11
 
 ### Location
 

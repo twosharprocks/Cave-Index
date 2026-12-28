@@ -2,6 +2,8 @@
 title: "Earl's Cave"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-42baaa9a386f480aad727a4cfe6e9653"
 reference: "L0101"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -28,6 +30,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Earl's Cave
@@ -41,6 +67,7 @@ Boring with difficult exit - don't do it.
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-42baaa9a386f480aad727a4cfe6e9653
 - **Reference:** L0101
 
 ### Location

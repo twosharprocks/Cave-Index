@@ -6,6 +6,7 @@ aliases:
   - "6B-1"
   - "B1"
   - "B-1"
+id: "ci-5b4be7e64bcb4d9b8ff28166cb180cc0"
 reference: "6B-1"
 system_name: "Barrow Island"
 region: "[[Australia]]"
@@ -25,6 +26,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ledge Cave
@@ -35,6 +60,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** 6B-1; B1; B-1
+- **ID:** ci-5b4be7e64bcb4d9b8ff28166cb180cc0
 - **Reference:** 6B-1
 - **System name:** Barrow Island
 

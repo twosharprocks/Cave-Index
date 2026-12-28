@@ -2,6 +2,8 @@
 title: "Grutas da Moeda"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-491f13fd9f9344a1948e59ee3b2584a1"
 region: "[[Portugal]]"
 suburb: "Batalha"
 address: "Batalha, PRT, 2495-028"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grutas da Moeda
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-491f13fd9f9344a1948e59ee3b2584a1
 
 ### Location
 

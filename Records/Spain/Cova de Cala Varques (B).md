@@ -2,6 +2,8 @@
 title: "Cova de Cala Varques (B)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-36f9d6600e0b407b8bf14bc0f767002b"
 system_name: "Coves de Cala Varques"
 region: "[[Spain]]"
 state: "Illes Balears"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova de Cala Varques (B)
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-36f9d6600e0b407b8bf14bc0f767002b
 - **System name:** Coves de Cala Varques
 
 ### Location

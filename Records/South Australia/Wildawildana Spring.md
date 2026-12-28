@@ -1,6 +1,8 @@
 ---
 title: "Wildawildana Spring"
 catalog-type: "cave"
+aliases: []
+id: "ci-c076e1ecf2b248d7b2dcaf809c8260c0"
 reference: "PlaceID 345413"
 system_name: "Nurrina Station"
 region: "[[Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wildawildana Spring
@@ -25,6 +51,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-c076e1ecf2b248d7b2dcaf809c8260c0
 - **Reference:** PlaceID 345413
 - **System name:** Nurrina Station
 

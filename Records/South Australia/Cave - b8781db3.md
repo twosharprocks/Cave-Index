@@ -1,6 +1,8 @@
 ---
 title: "Cave - b8781db3"
 catalog-type: "cave"
+aliases: []
+id: "ci-343938d5c7a849bb848c73e7af487701"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave - b8781db3
 
 ## Details
+
+### Identification
+
+- **ID:** ci-343938d5c7a849bb848c73e7af487701
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Quashies River Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8bde9fab7fd34fb1837e673189ed9a86"
 region: "[[Jamaica]]"
 state: "Trelawny Parish"
 address: "Unnamed Road, Trelawny Parish, JAM"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2024-12-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Quashies River Cave
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8bde9fab7fd34fb1837e673189ed9a86
 
 ### Location
 

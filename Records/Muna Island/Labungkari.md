@@ -5,6 +5,7 @@ feature_type: Cave
 aliases:
   - Goa Labungkari
   - Labungkari
+id: "ci-dcd4bd1c2fbb4ec1ba596afca7f0d039"
 system_name: "Laulawi"
 region: "[[Sulawesi]]"
 sub-region: "[[Muna Island]]"
@@ -38,6 +39,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Labungkari
@@ -48,6 +73,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Goa Labungkari; Labungkari
+- **ID:** ci-dcd4bd1c2fbb4ec1ba596afca7f0d039
 - **System name:** Laulawi
 
 ### Location

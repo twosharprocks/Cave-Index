@@ -1,6 +1,8 @@
 ---
 title: "Tham Dan Makhia"
 catalog-type: "cave"
+aliases: []
+id: "ci-abec31ee8fa14bc98b0b750181ef6693"
 region: "[[Laos]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tham Dan Makhia
@@ -21,6 +47,10 @@ Cave near Ban Phondou in Khammouane Province, Laos.
 An expedition report presented at EuroSpeleo Forum 2019 gives a surveyed length of 2,093 m at that time. The cave includes an underground lake; later exploration may have changed the survey.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-abec31ee8fa14bc98b0b750181ef6693
 
 ### Location
 

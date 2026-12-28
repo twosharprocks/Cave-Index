@@ -1,6 +1,8 @@
 ---
 title: "Gruta da Pena"
 catalog-type: "cave"
+aliases: []
+id: "ci-eb86a236df2c4a4ca182c297e10d2df4"
 region: "[[Portugal]]"
 state: "Leiria District"
 suburb: "Porto de Mós"
@@ -24,11 +26,39 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gruta da Pena
 
 ## Details
+
+### Identification
+
+- **ID:** ci-eb86a236df2c4a4ca182c297e10d2df4
 
 ### Location
 

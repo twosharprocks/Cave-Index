@@ -2,6 +2,8 @@
 title: "Labertouche Cave - Entrance 2"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e080dc44532240d184ce62fcd9ec10f5"
 system_name: "Labertouche Cave"
 region: "[[Australia]]"
 address: "AUS"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-01-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Labertouche Cave - Entrance 2
@@ -28,6 +54,7 @@ This entrance requires a crawl and then at least an initial drop which would req
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e080dc44532240d184ce62fcd9ec10f5
 - **System name:** Labertouche Cave
 
 ### Location

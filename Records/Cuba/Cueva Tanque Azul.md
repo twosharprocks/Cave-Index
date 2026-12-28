@@ -6,6 +6,7 @@ aliases:
   - "Caverna Tanque Azul"
   - "Blue Tank Cave"
   - "Tanque Azul"
+id: "ci-e912d85becc0469794f035847cc5c112"
 region: "[[Cuba]]"
 state: "Holguin"
 suburb: "Gibara"
@@ -30,6 +31,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cueva Tanque Azul
@@ -40,6 +65,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Caverna Tanque Azul; Blue Tank Cave; Tanque Azul
+- **ID:** ci-e912d85becc0469794f035847cc5c112
 
 ### Location
 

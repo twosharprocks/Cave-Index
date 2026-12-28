@@ -2,6 +2,8 @@
 title: Stalagmite Cave
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-7d4e76d0be67473caf2109fa86314f44"
 system_name: "Beit Shemesh"
 region: "[[Israel]]"
 state: ירושלים
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stalagmite Cave
@@ -31,6 +57,7 @@ Tourist cave with other caves in the area
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7d4e76d0be67473caf2109fa86314f44
 - **System name:** Beit Shemesh
 
 ### Location

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cave of Crystal"
+id: "ci-e355b4f9bb844b9b80e00fc6ba5baa7d"
 region: "[[Spain]]"
 state: "Región de Murcia"
 suburb: "Cartagena"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cueva del Cristal
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cave of Crystal
+- **ID:** ci-e355b4f9bb844b9b80e00fc6ba5baa7d
 
 ### Location
 

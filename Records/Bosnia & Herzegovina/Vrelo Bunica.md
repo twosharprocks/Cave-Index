@@ -2,6 +2,8 @@
 title: "Vrelo Bunica"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fb56ecdb4e4e496780f91742988da483"
 region: "[[Bosnia & Herzegovina]]"
 state: "Federacija Bosne i Hercegovine"
 suburb: "Mostar"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Vrelo Bunica
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fb56ecdb4e4e496780f91742988da483
 
 ### Location
 

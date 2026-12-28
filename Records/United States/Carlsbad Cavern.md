@@ -1,6 +1,8 @@
 ---
 title: "Carlsbad Cavern"
 catalog-type: "cave"
+aliases: []
+id: "ci-08da77a2108e4f3195ab4c46fd0e56d9"
 region: "[[United States]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Carlsbad Cavern
@@ -21,6 +47,10 @@ Cave within Carlsbad Caverns National Park, New Mexico, United States. Distinct 
 The National Park Service manages visits to Carlsbad Cavern and separately restricts entry to Lechuguilla Cave to approved work.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-08da77a2108e4f3195ab4c46fd0e56d9
 
 ### Location
 

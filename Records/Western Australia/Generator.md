@@ -2,6 +2,8 @@
 title: "Generator"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-56d3a518d6614e4794a4fbaa85504fce"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-04-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Generator
@@ -28,6 +54,7 @@ must be kept secret,  returned and emptied of petrol before storing
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-56d3a518d6614e4794a4fbaa85504fce
 
 ### Location
 

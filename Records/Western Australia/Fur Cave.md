@@ -2,6 +2,8 @@
 title: "Fur Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9b8372395d7046189fa153016d9d563f"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-05-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fur Cave
@@ -32,6 +58,7 @@ BC and MW (27/5/2023). Goes to very shallow pool at end of hard dry entry. Needs
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9b8372395d7046189fa153016d9d563f
 
 ### Location
 

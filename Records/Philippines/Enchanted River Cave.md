@@ -23,6 +23,32 @@ tags:
 status: seed
 created: 2024-03-08
 updated: 2026-10-13
+id: "ci-8c4e1715d0b845e8bab6be1f5f1e73d8"
+aliases: []
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Enchanted River Cave

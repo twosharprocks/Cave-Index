@@ -1,6 +1,8 @@
 ---
 title: "Normans Cave - Location TBC"
 catalog-type: "cave"
+aliases: []
+id: "ci-c68945b578ba4a629c0c3fdbb71a8055"
 reference: "L156"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Normans Cave - Location TBC
@@ -28,6 +54,7 @@ From Google Maps - possible mismark
 
 ### Identification
 
+- **ID:** ci-c68945b578ba4a629c0c3fdbb71a8055
 - **Reference:** L156
 
 ### Location

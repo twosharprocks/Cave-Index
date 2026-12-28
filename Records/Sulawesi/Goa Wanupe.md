@@ -2,6 +2,8 @@
 title: "Goa Wanupe"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-622f682e50c24358860cd6b7c2c261c9"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Goa Wanupe
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-622f682e50c24358860cd6b7c2c261c9
 
 ### Location
 

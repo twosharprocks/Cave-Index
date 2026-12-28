@@ -2,6 +2,8 @@
 title: "unnamed - 852461c6"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-025cbc2594fc4e44a8152402c5372b3d"
 reference: "L0907"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # unnamed - 852461c6
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-025cbc2594fc4e44a8152402c5372b3d
 - **Reference:** L0907
 
 ### Location

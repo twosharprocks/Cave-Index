@@ -3,6 +3,7 @@ title: "Sima Destapada"
 catalog-type: "cave"
 aliases:
   - "Chasm Uncovered"
+id: "ci-b8ef6dab14d74309b7801b8ac5d8792c"
 region: "[[Spain]]"
 state: "Región de Murcia"
 suburb: "Cartagena"
@@ -16,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sima Destapada
@@ -30,6 +55,7 @@ Identified from satellite survey of [Cueva Del Agua](Cueva%20Del%20Agua.md).
 ### Identification
 
 - **Aliases:** Chasm Uncovered
+- **ID:** ci-b8ef6dab14d74309b7801b8ac5d8792c
 
 ### Location
 

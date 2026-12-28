@@ -2,6 +2,8 @@
 title: "Swamp - 357f9bc1"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-1fb451351b7c4f4dbbc601d2aa91e661"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Swamp - 357f9bc1
@@ -33,6 +59,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-1fb451351b7c4f4dbbc601d2aa91e661
 
 ### Location
 

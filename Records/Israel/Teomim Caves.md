@@ -6,6 +6,7 @@ aliases:
   - "Twins Cave"
   - "Mŭghâret Umm et Tûeimîn"
   - "the cave of the mother of twins"
+id: "ci-5624b32f59354cde8b1710bbe41b22b3"
 region: "[[Israel]]"
 address: "ISR"
 latitude: 31.726080000000024
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Teomim Caves
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Twins Cave; Mŭghâret Umm et Tûeimîn; the cave of the mother of twins
+- **ID:** ci-5624b32f59354cde8b1710bbe41b22b3
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Depression - 90239528"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-f0a7e8ed3c944903b5d2ed245cbca46a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Depression - 90239528
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-f0a7e8ed3c944903b5d2ed245cbca46a
 
 ### Location
 

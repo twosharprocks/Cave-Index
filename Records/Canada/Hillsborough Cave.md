@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "White Cave"
   - "Gypsum Cave"
+id: "ci-ad93c3c6e2234be19226974d84b12a1e"
 region: "[[Canada]]"
 state: "New Brunswick"
 suburb: "Hillsborough Parish"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hillsborough Cave
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** White Cave; Gypsum Cave
+- **ID:** ci-ad93c3c6e2234be19226974d84b12a1e
 
 ### Location
 

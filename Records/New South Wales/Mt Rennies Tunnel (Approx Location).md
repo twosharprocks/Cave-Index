@@ -5,6 +5,7 @@ feature_type: "Mine"
 aliases:
   - "Mt Rennies Tunnel"
   - "Mount Rennie Tunnel"
+id: "ci-fa88f623e7824813a77c4d28176dfb4e"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Blue Mountains City Council"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-27
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mt Rennies Tunnel (Approx Location)
@@ -28,6 +53,7 @@ updated: 2026-10-27
 
 - **Feature type:** Mine
 - **Aliases:** Mt Rennies Tunnel; Mount Rennie Tunnel
+- **ID:** ci-fa88f623e7824813a77c4d28176dfb4e
 
 ### Location
 

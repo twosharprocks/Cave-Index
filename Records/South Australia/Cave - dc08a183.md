@@ -2,6 +2,8 @@
 title: "Cave - dc08a183"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f550bd202d114423ad47e12252f8f2b1"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave - dc08a183
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f550bd202d114423ad47e12252f8f2b1
 
 ### Location
 

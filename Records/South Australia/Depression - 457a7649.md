@@ -2,6 +2,8 @@
 title: "Depression - 457a7649"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-29f97027e42246f2bc19fd1b83d1899a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-05-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Depression - 457a7649
@@ -31,6 +57,7 @@ MW / BC 15/7/2023 : Depression wirh rock, not exciting
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-29f97027e42246f2bc19fd1b83d1899a
 
 ### Location
 

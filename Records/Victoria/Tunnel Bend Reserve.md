@@ -2,6 +2,8 @@
 title: "Tunnel Bend Reserve"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-baff761cd4ed4e56ace244c53c9c05f9"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Mansfield Shire"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2024-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tunnel Bend Reserve
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-baff761cd4ed4e56ace244c53c9c05f9
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: Yalan Dünya Cave
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-5ed35a7f453144f395d9588d07e4c04c"
 region: "[[Türkiye-Turkey]]"
 suburb: Gazipaşa
 address: Gazipaşa, TUR, 07900
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Yalan Dünya Cave
@@ -29,6 +55,7 @@ Tourist cave
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-5ed35a7f453144f395d9588d07e4c04c
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: Cenote Don Polo
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-b28fecea36384b5b81ab325bb67a0ae5"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 state: Quintana Roo
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-11-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote Don Polo
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b28fecea36384b5b81ab325bb67a0ae5
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Molnár János-barlang"
+id: "ci-19fd729df64e46b5b64e645eaa79c3a3"
 system_name: "Molnár János"
 region: "[[Hungary]]"
 state: "Budapest"
@@ -39,6 +40,30 @@ tags:
 status: seed
 created: 2023-07-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Molnár János
@@ -53,6 +78,7 @@ The first underwater explorations started in 1950’s. In the 70’s and 80’s 
 
 - **Feature type:** Cave
 - **Aliases:** Molnár János-barlang
+- **ID:** ci-19fd729df64e46b5b64e645eaa79c3a3
 - **System name:** Molnár János
 
 ### Location

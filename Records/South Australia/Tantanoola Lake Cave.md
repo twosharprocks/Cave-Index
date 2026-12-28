@@ -6,6 +6,7 @@ aliases:
   - "North Cave"
   - "Lake Cave"
   - "Tindalls Cave B"
+id: "ci-94fc544fe10b41639887dfe2df87527f"
 reference: "L0016"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -30,6 +31,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tantanoola Lake Cave
@@ -40,6 +65,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** North Cave; Lake Cave; Tindalls Cave B
+- **ID:** ci-94fc544fe10b41639887dfe2df87527f
 - **Reference:** L0016
 
 ### Location

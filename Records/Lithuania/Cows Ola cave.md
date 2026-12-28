@@ -2,6 +2,8 @@
 title: Cows Ola cave
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-d893dbc47f2e43cf83a769e9030014cb"
 region: "[[Lithuania]]"
 state: Panevėžys County
 suburb: Biržai District Municipality
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cows Ola cave
@@ -26,6 +52,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d893dbc47f2e43cf83a769e9030014cb
 
 ### Location
 

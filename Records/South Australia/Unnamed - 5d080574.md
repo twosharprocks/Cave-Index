@@ -2,6 +2,8 @@
 title: "Unnamed - 5d080574"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-2d7f2138a15845fcb6127da04b56aaf1"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-04-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 5d080574
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-2d7f2138a15845fcb6127da04b56aaf1
 
 ### Location
 

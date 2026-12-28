@@ -2,6 +2,8 @@
 title: Cenote
 catalog-type: cave
 feature_type: Sinkhole
+aliases: []
+id: "ci-09bd3984cc6f4be192ce9bd22890361d"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 state: Quintana Roo
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-09bd3984cc6f4be192ce9bd22890361d
 
 ### Location
 

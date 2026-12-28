@@ -24,6 +24,32 @@ tags:
 status: seed
 created: 2023-06-18
 updated: 2026-10-13
+id: "ci-76095b688eab4a07a6cb2ed85b957e80"
+aliases: []
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Xunaan Ha

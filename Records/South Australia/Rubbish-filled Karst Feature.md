@@ -2,6 +2,8 @@
 title: "Rubbish-filled Karst Feature"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-bb62dd15672e47798c3a7ed04f45520c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rubbish-filled Karst Feature
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-bb62dd15672e47798c3a7ed04f45520c
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Clearing - 942139ef"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-01d7191bc58b4ce4b3a8972e15a88663"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clearing - 942139ef
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-01d7191bc58b4ce4b3a8972e15a88663
 
 ### Location
 

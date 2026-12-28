@@ -2,6 +2,8 @@
 title: "Carroll Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-06292ff60a3d487097f2beb7e5c825e3"
 region: "[[United States]]"
 state: "Missouri"
 suburb: "Richland"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Carroll Cave
@@ -32,6 +58,7 @@ Approximate location of "Natural Entrance" from https://carrollcave.org/wp-conte
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-06292ff60a3d487097f2beb7e5c825e3
 
 ### Location
 

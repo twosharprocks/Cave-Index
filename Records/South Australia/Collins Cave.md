@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Mitchells Crossing"
   - "Mitchells Siding"
+id: "ci-6e6e3898c8ac4ce5acca8f8b816b4aea"
 reference: "L0031"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Collins Cave
@@ -37,6 +62,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Mitchells Crossing; Mitchells Siding
+- **ID:** ci-6e6e3898c8ac4ce5acca8f8b816b4aea
 - **Reference:** L0031
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Lobo Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-bf05b88277b44e7e8d82146afed4b7db"
 region: "[[Philippines]]"
 sub-region: "[[Samar]]"
 verification: "unverified"
@@ -9,11 +11,39 @@ tags:
 status: "seed"
 created: "2026-10-22"
 updated: "2026-10-22"
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lobo Cave
 
 ## Details
+
+### Identification
+
+- **ID:** ci-bf05b88277b44e7e8d82146afed4b7db
 
 ### Location
 

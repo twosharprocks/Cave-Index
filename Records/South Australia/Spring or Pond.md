@@ -2,6 +2,8 @@
 title: "Spring or Pond"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-7a312fd2864e4f2c893f1ed13cda5527"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Spring or Pond
@@ -31,6 +57,7 @@ Location for sinkhole marked on CFS topographic map
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-7a312fd2864e4f2c893f1ed13cda5527
 
 ### Location
 

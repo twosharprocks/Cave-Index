@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "White Moss"
+id: "ci-655a3938b1e846ca903a88162204c5be"
 reference: "L0001"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -40,6 +41,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Snowflake Cave
@@ -54,6 +79,7 @@ BC 4/11/2023:  Low dome leads to low sloping cave that tightens towards the end.
 
 - **Feature type:** Cave
 - **Aliases:** White Moss
+- **ID:** ci-655a3938b1e846ca903a88162204c5be
 - **Reference:** L0001
 
 ### Location

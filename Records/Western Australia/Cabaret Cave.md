@@ -2,6 +2,8 @@
 title: "Cabaret Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-686e37f38d964bd1a6ad5bb943136e65"
 system_name: "Yonderup"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cabaret Cave
@@ -33,6 +59,7 @@ Cave venue available for hire
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-686e37f38d964bd1a6ad5bb943136e65
 - **System name:** Yonderup
 
 ### Location

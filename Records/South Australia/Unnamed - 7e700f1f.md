@@ -1,6 +1,8 @@
 ---
 title: "Unnamed - 7e700f1f"
 catalog-type: "cave"
+aliases: []
+id: "ci-b1f80505cff945139938bc766ec36796"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-08-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 7e700f1f
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Large depression just north of the old wombat hole when could see water running into the hole down a rock face needs another look in overalls
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b1f80505cff945139938bc766ec36796
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Blue Gum Waterhole"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-c0ac141d1d6641f796e68f23fc250878"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Kalangadoo"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blue Gum Waterhole
@@ -32,6 +58,7 @@ Depression about 30m in diameter with boggy marsh at rhe bottom. No obvious sign
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-c0ac141d1d6641f796e68f23fc250878
 
 ### Location
 

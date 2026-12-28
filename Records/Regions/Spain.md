@@ -1,6 +1,8 @@
 ---
 title: "Spain"
 catalog-type: "region"
+aliases: []
+id: "ci-73d7eced6e724ea6ad58009b8fb182ba"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/spain
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Spain
@@ -28,6 +54,10 @@ updated: 2026-09-11
 - Opportunity to dive wrecks near Gibraltar
 
 ## Details
+
+### Identification
+
+- **ID:** ci-73d7eced6e724ea6ad58009b8fb182ba
 
 ### Location
 

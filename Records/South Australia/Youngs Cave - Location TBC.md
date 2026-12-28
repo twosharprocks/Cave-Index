@@ -2,6 +2,8 @@
 title: "Youngs Cave - Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-939268c3c11743d9bbb36d60a1c3d649"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -27,6 +29,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Youngs Cave - Location TBC
@@ -40,6 +66,7 @@ Rough location based on LSECR - look for rubbish pile?
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-939268c3c11743d9bbb36d60a1c3d649
 
 ### Location
 

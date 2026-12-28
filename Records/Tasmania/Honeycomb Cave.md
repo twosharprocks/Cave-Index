@@ -2,6 +2,8 @@
 title: "Honeycomb Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c563ea71c47a485ebfada56191fb71c8"
 region: "[[Australia]]"
 sub-region: "[[Tasmania]]"
 suburb: "Meander Valley Council"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-01-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Honeycomb Cave
@@ -32,6 +58,7 @@ There are numerous other caves in the area, which are open on a limited access b
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c563ea71c47a485ebfada56191fb71c8
 
 ### Location
 

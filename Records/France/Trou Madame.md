@@ -2,6 +2,8 @@
 title: "Trou Madame"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7526e7cbc5124e62ad4261c7e5300c89"
 region: "[[France]]"
 state: "Occitanie"
 suburb: "Cénevières"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Trou Madame
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7526e7cbc5124e62ad4261c7e5300c89
 
 ### Location
 

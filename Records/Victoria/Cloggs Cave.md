@@ -2,6 +2,8 @@
 title: "Cloggs Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d74f0ce7a63a43d2b71bbf2e7e8019e3"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Buchan"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cloggs Cave
@@ -38,6 +64,7 @@ The findings were analysed using a special staining process. After the residues 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d74f0ce7a63a43d2b71bbf2e7e8019e3
 
 ### Location
 

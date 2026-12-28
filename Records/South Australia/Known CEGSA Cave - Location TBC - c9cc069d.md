@@ -2,6 +2,8 @@
 title: "Known CEGSA Cave - Location TBC - c9cc069d"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-ac5a3c694dd04b5e9b26baf6f41b85a1"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Joanna"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Known CEGSA Cave - Location TBC - c9cc069d
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-ac5a3c694dd04b5e9b26baf6f41b85a1
 
 ### Location
 

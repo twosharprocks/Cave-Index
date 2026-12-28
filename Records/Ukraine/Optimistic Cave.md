@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Оптимистическая"
+id: "ci-a6f174ad107c403aba897c2f2bdd01bd"
 region: "[[Ukraine]]"
 state: "Ternopil Oblast"
 suburb: "Borshchivs'kyi district"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2024-05-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Optimistic Cave
@@ -52,6 +77,7 @@ Optymistychna's gypsum bed is topped with a limestone layer, which has seeped th
 
 - **Feature type:** Cave
 - **Aliases:** Оптимистическая
+- **ID:** ci-a6f174ad107c403aba897c2f2bdd01bd
 
 ### Location
 

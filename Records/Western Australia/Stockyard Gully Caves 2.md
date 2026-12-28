@@ -2,6 +2,8 @@
 title: "Stockyard Gully Caves 2"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-29c6d3cec5df4271a13c3e29a93af77c"
 system_name: "[[Stockyard Gully Caves]]"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stockyard Gully Caves 2
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-29c6d3cec5df4271a13c3e29a93af77c
 - **System name:** Stockyard Gully Caves
 
 ### Location

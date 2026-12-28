@@ -2,6 +2,8 @@
 title: "Gran Gran - Alt Entrance - 66f20edf"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-79a14deff24d4f0ab736cb08c6335d5c"
 reference: "L0060c"
 system_name: "Gran Gran"
 region: "[[Australia]]"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gran Gran - Alt Entrance - 66f20edf
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-79a14deff24d4f0ab736cb08c6335d5c
 - **Reference:** L0060c
 - **System name:** Gran Gran
 

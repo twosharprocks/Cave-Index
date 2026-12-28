@@ -2,6 +2,8 @@
 title: "Glendene Park Cave - Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-17f2ade173834e36bb0bd4ccd074802d"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-04-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Glendene Park Cave - Location TBC
@@ -30,6 +56,7 @@ Property with known cave L0238
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-17f2ade173834e36bb0bd4ccd074802d
 
 ### Location
 

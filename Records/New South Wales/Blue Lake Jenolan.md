@@ -2,6 +2,8 @@
 title: "Blue Lake Jenolan"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-3505effa43e744d1a54738beff4942cb"
 system_name: "Jenolan"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blue Lake Jenolan
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-3505effa43e744d1a54738beff4942cb
 - **System name:** Jenolan
 
 ### Location

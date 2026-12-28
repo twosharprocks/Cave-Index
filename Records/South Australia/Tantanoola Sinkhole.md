@@ -2,6 +2,8 @@
 title: "Tantanoola Sinkhole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-064747763e554b74af1ab317f3305d95"
 reference: "L0039"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tantanoola Sinkhole
@@ -35,6 +61,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-064747763e554b74af1ab317f3305d95
 - **Reference:** L0039
 
 ### Location

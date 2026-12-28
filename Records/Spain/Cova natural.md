@@ -2,6 +2,8 @@
 title: "Cova natural"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0f84c6778d134769a08b71a6896c5720"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Felanitx"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova natural
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0f84c6778d134769a08b71a6896c5720
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: Balkans
 catalog-type: region
+aliases: []
+id: "ci-1d6772aab4744eab8552fef13d8ff69a"
 region:
 sub-region:
 smarttraveller: www.smartraveller.gov.au/destinations/
@@ -9,6 +11,30 @@ tags:
 status: seed
 created: 2025-11-03
 updated: 2025-11-03
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Balkans
@@ -20,6 +46,10 @@ updated: 2025-11-03
 - **Balkans & East Med** Apr-Oct (Ideal May/Jun & Sep/Oct): 
 
 ## Details
+
+### Identification
+
+- **ID:** ci-1d6772aab4744eab8552fef13d8ff69a
 
 ### Sources and verification
 

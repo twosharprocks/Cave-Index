@@ -4,6 +4,7 @@ catalog-type: "cave"
 aliases:
   - "Koorine"
   - "Wilkies"
+id: "ci-3323794598754857b97ff86b85d7c1ef"
 reference: "L0150"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Neechy Cave
@@ -31,6 +56,7 @@ From Google maps - possible mismark, however there are interesting areas in the 
 ### Identification
 
 - **Aliases:** Koorine; Wilkies
+- **ID:** ci-3323794598754857b97ff86b85d7c1ef
 - **Reference:** L0150
 
 ### Location

@@ -2,6 +2,8 @@
 title: Roiho system
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-89ce415c94cd409da28461839364b0e8"
 region: "[[Chile]]"
 state: Valparaíso
 suburb: Easter Island
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Roiho system
@@ -26,6 +52,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-89ce415c94cd409da28461839364b0e8
 
 ### Location
 

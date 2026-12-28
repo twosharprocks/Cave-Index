@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Goa Moko"
   - "Moko Cave"
+id: "ci-124cdc59226149d2a94c45c608e43c73"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2025-07-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Moko - dc42d9c1
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Goa Moko; Moko Cave
+- **ID:** ci-124cdc59226149d2a94c45c608e43c73
 
 ### Location
 

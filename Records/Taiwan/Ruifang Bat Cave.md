@@ -2,6 +2,8 @@
 title: "Ruifang Bat Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-be5769bbf4e64d48a9c0f5211af80bd8"
 region: "[[Taiwan]]"
 state: "New Taipei City"
 suburb: "Ruifang District"
@@ -31,6 +33,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ruifang Bat Cave
@@ -40,6 +66,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-be5769bbf4e64d48a9c0f5211af80bd8
 
 ### Location
 

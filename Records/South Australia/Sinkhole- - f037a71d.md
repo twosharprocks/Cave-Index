@@ -2,6 +2,8 @@
 title: "Sinkhole- - f037a71d"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-e069580046454035afdd670740b7e617"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-05-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - f037a71d
@@ -30,6 +56,7 @@ BC 14/10/2023: Small sinkholl approx 1.5m deep. Full of forest litter,  needs cl
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-e069580046454035afdd670740b7e617
 
 ### Location
 

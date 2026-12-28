@@ -2,6 +2,8 @@
 title: "Mount Sims Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c69556bac8934c58978ce02078a9ecee"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Holowiliena South"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mount Sims Caves
@@ -29,6 +55,7 @@ Holowiliena South
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c69556bac8934c58978ce02078a9ecee
 
 ### Location
 

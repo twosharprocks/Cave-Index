@@ -2,6 +2,8 @@
 title: "Govještica"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1f1a6902b38a42cd8a8eea92f15813ac"
 region: "[[Bosnia & Herzegovina]]"
 state: "Republika Srpska"
 suburb: "Bosnian Podrinje Canton"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Govještica
@@ -26,6 +52,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1f1a6902b38a42cd8a8eea92f15813ac
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Pride Sink"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-efd0a9cc286c4ccc9f6b894cdcfdaecf"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 latitude: 27.574082999999973
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pride Sink
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-efd0a9cc286c4ccc9f6b894cdcfdaecf
 
 ### Location
 

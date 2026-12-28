@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "One Fourty Four"
   - "Airport Cave"
+id: "ci-432b8f7a5ede4e2b97263e2a6f4126e6"
 reference: "L0144a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -29,6 +30,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sheathers
@@ -43,6 +68,7 @@ Sliding hatch (no lock) with big initial drop in. Take helmet lights, expect to 
 
 - **Feature type:** Cave
 - **Aliases:** One Fourty Four; Airport Cave
+- **ID:** ci-432b8f7a5ede4e2b97263e2a6f4126e6
 - **Reference:** L0144a
 
 ### Location

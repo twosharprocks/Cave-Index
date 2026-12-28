@@ -1,6 +1,8 @@
 ---
 title: "Jamieson River"
 catalog-type: "cave"
+aliases: []
+id: "ci-a818b21b829d486a87bdbd8a9b39a359"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Mount Buller"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2024-02-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jamieson River
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Deep shelf in the river, unexplored. May have potential and worth a look.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-a818b21b829d486a87bdbd8a9b39a359
 
 ### Location
 

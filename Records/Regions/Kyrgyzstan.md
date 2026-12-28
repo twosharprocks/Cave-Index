@@ -1,6 +1,8 @@
 ---
 title: "Kyrgyzstan"
 catalog-type: "region"
+aliases: []
+id: "ci-8b6e74d6f91945c9b1ba0a4bf652df5b"
 region: "[[Central Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/kyrgyz-republic
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-19
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kyrgyzstan
@@ -17,6 +43,10 @@ updated: 2026-06-19
 [Tian Shan](https://en.wikipedia.org/wiki/Tian_Shan) Region
 
 ## Details
+
+### Identification
+
+- **ID:** ci-8b6e74d6f91945c9b1ba0a4bf652df5b
 
 ### Location
 

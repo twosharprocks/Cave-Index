@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Crater Lakes"
+id: "ci-789618fea51644ffb315a25e47b1ba78"
 region: "[[Australia]]"
 sub-region: "[[Queensland]]"
 suburb: "Tablelands Regional"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lake Barrine
@@ -36,6 +61,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Crater Lakes
+- **ID:** ci-789618fea51644ffb315a25e47b1ba78
 
 ### Location
 

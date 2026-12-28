@@ -2,6 +2,8 @@
 title: "West Drik Drik"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-788e2d91327247b29c641893a1dfb4b4"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-06-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # West Drik Drik
@@ -29,6 +55,7 @@ Significance/Management: Unknown. The karst features have been little studied.
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-788e2d91327247b29c641893a1dfb4b4
 
 ### Location
 

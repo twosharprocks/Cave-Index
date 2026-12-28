@@ -1,6 +1,8 @@
 ---
 title: "Sandy Creek Falls"
 catalog-type: "cave"
+aliases: []
+id: "ci-a7870563478a4a7da983760b5d2a4b99"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "Litchfield Park"
@@ -18,11 +20,39 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sandy Creek Falls
 
 ## Details
+
+### Identification
+
+- **ID:** ci-a7870563478a4a7da983760b5d2a4b99
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Cova de Cala Bóta"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e4d5135bd81d41e8a73d3be97f6707f3"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Manacor"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova de Cala Bóta
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e4d5135bd81d41e8a73d3be97f6707f3
 
 ### Location
 

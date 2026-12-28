@@ -2,6 +2,8 @@
 title: "Vines Fissure"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-be26199c8e3c4ad0a47921f2cc63f012"
 reference: "L0122"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Vines Fissure
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-be26199c8e3c4ad0a47921f2cc63f012
 - **Reference:** L0122
 
 ### Location

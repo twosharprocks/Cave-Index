@@ -2,6 +2,8 @@
 title: "Pyramids Cave Reserve"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-f88a787bdb8c458ba1303e33469955e3"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "East Gippsland Shire"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-01-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pyramids Cave Reserve
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-f88a787bdb8c458ba1303e33469955e3
 
 ### Location
 

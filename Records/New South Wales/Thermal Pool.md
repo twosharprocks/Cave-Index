@@ -1,6 +1,8 @@
 ---
 title: "Thermal Pool"
 catalog-type: "cave"
+aliases: []
+id: "ci-94bfc4e147a3433ea4770b61f09a97f1"
 system_name: "[[Yarrangobilly Caves]]"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Thermal Pool
@@ -28,6 +54,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-94bfc4e147a3433ea4770b61f09a97f1
 - **System name:** Yarrangobilly Caves
 
 ### Location

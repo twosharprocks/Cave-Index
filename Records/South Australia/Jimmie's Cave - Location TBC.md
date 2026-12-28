@@ -2,6 +2,8 @@
 title: "Jimmie's Cave - Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7dec2cbd0b3846d99b9f5e78c6c08d90"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Yalata"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jimmie's Cave - Location TBC
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7dec2cbd0b3846d99b9f5e78c6c08d90
 
 ### Location
 

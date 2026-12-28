@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "RockyOutcrop"
 aliases:
   - "N3959"
+id: "ci-3a9e4bf5a31443ec802595b8331a7eb2"
 reference: "N3959"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blackadder Hole
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Rocky Outcrop
 - **Aliases:** N3959
+- **ID:** ci-3a9e4bf5a31443ec802595b8331a7eb2
 - **Reference:** N3959
 
 ### Location

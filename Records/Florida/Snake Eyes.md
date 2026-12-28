@@ -2,6 +2,8 @@
 title: "Snake Eyes"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-86cd668765eb45e290e60c60b00c579a"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 address: "Florida, USA"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Snake Eyes
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-86cd668765eb45e290e60c60b00c579a
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Bone Cave"
+id: "ci-dddfaaa7fb6c4b5f9db3153cbd615eb8"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Gisborne South"
@@ -17,6 +18,30 @@ tags:
 status: seed
 created: 2024-08-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gisborne Bone Cave
@@ -27,6 +52,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Bone Cave
+- **ID:** ci-dddfaaa7fb6c4b5f9db3153cbd615eb8
 
 ### Location
 

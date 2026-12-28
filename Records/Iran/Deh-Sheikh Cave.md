@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Pataveh Cave"
+id: "ci-2b404e97411a4555b24d2c36dd6dde91"
 region: "[[Iran]]"
 address: "Iran, IRN"
 latitude: 30.94999999999999
@@ -16,6 +17,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Deh-Sheikh Cave
@@ -26,6 +51,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Pataveh Cave
+- **ID:** ci-2b404e97411a4555b24d2c36dd6dde91
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Vrelo Une"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f2ebf680509e480aa79f2a3de41542dc"
 region: "[[Croatia]]"
 suburb: "Gračac"
 address: "109, Donja Suvaja, Gračac, HRV, 23440"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Vrelo Une
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f2ebf680509e480aa79f2a3de41542dc
 
 ### Location
 

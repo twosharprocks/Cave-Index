@@ -2,6 +2,8 @@
 title: "Leon Sinks - Wakulla Springs"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d4d7fd1538a24f9bb641d1e2eb0904bb"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Wakulla County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Leon Sinks - Wakulla Springs
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d4d7fd1538a24f9bb641d1e2eb0904bb
 
 ### Location
 

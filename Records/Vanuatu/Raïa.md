@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Raïa"
+id: "ci-bfdae2c0cb9b45cdab324a1229729eda"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "Canal - Fanafo"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Raïa
@@ -34,6 +59,7 @@ Length : 10m
 
 - **Feature type:** Cave
 - **Aliases:** Raïa
+- **ID:** ci-bfdae2c0cb9b45cdab324a1229729eda
 
 ### Location
 

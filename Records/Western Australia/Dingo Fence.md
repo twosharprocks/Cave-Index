@@ -2,6 +2,8 @@
 title: "Dingo Fence"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-6eea3da3ccfc4bac9bf0505926b8ceda"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dingo Fence
@@ -29,6 +55,7 @@ Once through the fence turn West and follow fenceline track for ~10km
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-6eea3da3ccfc4bac9bf0505926b8ceda
 
 ### Location
 

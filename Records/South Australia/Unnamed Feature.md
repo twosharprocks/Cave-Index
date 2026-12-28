@@ -2,6 +2,8 @@
 title: "Unnamed Feature"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-edc2279186bc41b8b068d08a5669ab0d"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Eight Mile Creek"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Feature
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-edc2279186bc41b8b068d08a5669ab0d
 
 ### Location
 

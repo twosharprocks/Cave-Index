@@ -2,6 +2,8 @@
 title: "The Runaway Hole"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4db94532319f43d88702ecf7eead62bc"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2025-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Runaway Hole
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4db94532319f43d88702ecf7eead62bc
 
 ### Location
 

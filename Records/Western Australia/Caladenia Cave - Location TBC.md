@@ -2,6 +2,8 @@
 title: "Caladenia Cave - Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-5e7d5dd1c4774acca1f696c2e28a315a"
 reference: "EM-17"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Caladenia Cave - Location TBC
@@ -30,6 +56,7 @@ Location from Bonzle and ExplorOz - unlikely to be correct, see paper in referen
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-5e7d5dd1c4774acca1f696c2e28a315a
 - **Reference:** EM-17
 
 ### Location

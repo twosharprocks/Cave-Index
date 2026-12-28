@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - d4d8941f"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cca236f6bd6a4f0d871b105f396c706f"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Dismal Swamp"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - d4d8941f
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cca236f6bd6a4f0d871b105f396c706f
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Wall Fissure"
 catalog-type: "cave"
+aliases: []
+id: "ci-28840b35ccb644438f15f44de12c941b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wall Fissure
@@ -25,6 +51,10 @@ updated: 2026-10-13
 Identified by CA
 
 ## Details
+
+### Identification
+
+- **ID:** ci-28840b35ccb644438f15f44de12c941b
 
 ### Location
 

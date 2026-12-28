@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 6ef0a1d9"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-1b9de3e379984b06a01e9713d1e00ea8"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 6ef0a1d9
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-1b9de3e379984b06a01e9713d1e00ea8
 
 ### Location
 

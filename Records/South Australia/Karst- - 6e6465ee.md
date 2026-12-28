@@ -1,6 +1,8 @@
 ---
 title: "Karst- - 6e6465ee"
 catalog-type: "cave"
+aliases: []
+id: "ci-8d8a49e2b75a487db5a4d442cb33df55"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2025-04-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - 6e6465ee
 
 ## Details
+
+### Identification
+
+- **ID:** ci-8d8a49e2b75a487db5a4d442cb33df55
 
 ### Location
 

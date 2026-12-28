@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "L37"
+id: "ci-bc720e94e2fd4a679bfcf0fb49b208e0"
 reference: "L0037"
 system_name: "Graveyard"
 region: "[[Australia]]"
@@ -33,6 +34,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Graveyard Cave - Main Entrance
@@ -51,6 +76,7 @@ Some confusion in CEGSA map orientation - map from LSECR is 90deg out (L35 and L
 
 - **Feature type:** Cave
 - **Aliases:** L37
+- **ID:** ci-bc720e94e2fd4a679bfcf0fb49b208e0
 - **Reference:** L0037
 - **System name:** Graveyard
 

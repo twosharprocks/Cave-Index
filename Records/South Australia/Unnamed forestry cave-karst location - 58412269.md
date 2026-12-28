@@ -1,6 +1,8 @@
 ---
 title: "Unnamed forestry cave-karst location - 58412269"
 catalog-type: "cave"
+aliases: []
+id: "ci-63a94217c04e41a494456ca04d803914"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Light"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2024-04-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed forestry cave-karst location - 58412269
@@ -23,6 +49,10 @@ updated: 2026-10-13
 cave/karst one forty one timber harvest plan
 
 ## Details
+
+### Identification
+
+- **ID:** ci-63a94217c04e41a494456ca04d803914
 
 ### Location
 

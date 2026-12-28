@@ -2,6 +2,8 @@
 title: "Giant's Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a1c0c9b5e5b0442482903c3503c066ba"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Adelaide"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Giant's Cave
@@ -33,6 +59,7 @@ Morialta Conservation Park other caves likely in the same area
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a1c0c9b5e5b0442482903c3503c066ba
 
 ### Location
 

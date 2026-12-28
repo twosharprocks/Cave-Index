@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Glass Factory"
+id: "ci-b86db01d1dab406bb759564b1796a5c1"
 region: "[[Bahamas]]"
 state: "South Abaco"
 address: "Unnamed Road, South Abaco, BHS"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ralph's Cave
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Glass Factory
+- **ID:** ci-b86db01d1dab406bb759564b1796a5c1
 
 ### Location
 

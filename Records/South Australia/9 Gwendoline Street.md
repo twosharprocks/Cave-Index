@@ -2,6 +2,8 @@
 title: "9 Gwendoline Street"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-28e4c82fea244cfa8899af24970156e8"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # 9 Gwendoline Street
@@ -28,6 +54,7 @@ Report from Simon Carey of a hole in the garden that was "unfillable"
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-28e4c82fea244cfa8899af24970156e8
 
 ### Location
 

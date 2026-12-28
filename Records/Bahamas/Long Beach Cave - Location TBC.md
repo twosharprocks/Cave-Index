@@ -14,6 +14,32 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+id: "ci-1ff3662406194c73a7a2712df2add42c"
+aliases: []
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Long Beach Cave - Location TBC

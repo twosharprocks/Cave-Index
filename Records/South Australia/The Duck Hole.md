@@ -2,6 +2,8 @@
 title: "The Duck Hole"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-3f718b56c527440294e35ffcc3217605"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "German Flat"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Duck Hole
@@ -34,6 +60,7 @@ Site is a swampy area of paddock that ducks migrate through - potential mark is 
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-3f718b56c527440294e35ffcc3217605
 
 ### Location
 

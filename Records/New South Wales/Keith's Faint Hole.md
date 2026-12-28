@@ -1,6 +1,8 @@
 ---
 title: "Keith's Faint Hole"
 catalog-type: "cave"
+aliases: []
+id: "ci-d22cc9ed9307489ca16737fc67b02e12"
 system_name: "Cooleman Caves"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Keith's Faint Hole
@@ -24,6 +50,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-d22cc9ed9307489ca16737fc67b02e12
 - **System name:** Cooleman Caves
 
 ### Location

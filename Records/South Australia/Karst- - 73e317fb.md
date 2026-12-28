@@ -1,6 +1,8 @@
 ---
 title: "Karst- - 73e317fb"
 catalog-type: "cave"
+aliases: []
+id: "ci-d5027e4de4174efb9113a3c1143e3942"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Curramulka"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - 73e317fb
@@ -24,6 +50,10 @@ updated: 2026-10-13
 Near Corra-Lynn
 
 ## Details
+
+### Identification
+
+- **ID:** ci-d5027e4de4174efb9113a3c1143e3942
 
 ### Location
 

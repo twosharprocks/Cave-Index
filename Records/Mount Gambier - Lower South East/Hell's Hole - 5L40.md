@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Hell Hole"
+id: "ci-fd3e1851272247ab82e36922abf32b3e"
 reference: "L0040"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -30,6 +31,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hell's Hole - 5L40
@@ -53,6 +78,7 @@ Photogram
 
 - **Feature type:** Sinkhole
 - **Aliases:** Hell Hole
+- **ID:** ci-fd3e1851272247ab82e36922abf32b3e
 - **Reference:** L0040
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Unnamed - 99f758e1"
 catalog-type: "cave"
+aliases: []
+id: "ci-8641524e17b44deaa8ff21dffb86495f"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Kongorong"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-09-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 99f758e1
@@ -24,6 +50,10 @@ Bulldozer broke though into cave ripping limestone. Was use for irrigating out o
 LF
 
 ## Details
+
+### Identification
+
+- **ID:** ci-8641524e17b44deaa8ff21dffb86495f
 
 ### Location
 

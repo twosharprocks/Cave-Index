@@ -2,6 +2,8 @@
 title: "Grotta Del Fico - f2f7340a"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4bd8a5cdc6894554b47708104e0da51a"
 region: "[[Italy]]"
 state: "Sardinia"
 suburb: "Province of Nuoro"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta Del Fico - f2f7340a
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4bd8a5cdc6894554b47708104e0da51a
 
 ### Location
 

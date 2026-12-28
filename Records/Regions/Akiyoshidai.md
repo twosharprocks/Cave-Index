@@ -1,6 +1,8 @@
 ---
 title: "Akiyoshidai"
 catalog-type: "region"
+aliases: []
+id: "ci-c720cc955d79414f8289fc0a4fcc33ef"
 region: "[[Japan]]"
 sub-region: Mine Prefecture
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/japan
@@ -9,6 +11,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-10-31
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Akiyoshidai
@@ -64,6 +90,10 @@ Previous studies have stated that "this section was affected by the former inten
 3) Fujii, Atsushi, Limestone Cave of Nishi-Akiyoshidai, Yamaguchi Caving Club 20th Anniversary Special Issue, November 1985, pp. 24-25
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c720cc955d79414f8289fc0a4fcc33ef
 
 ### Location
 

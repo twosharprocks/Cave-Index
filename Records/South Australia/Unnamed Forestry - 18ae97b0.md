@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 18ae97b0"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-11ab0b0dca8d4c4cb322c46461c54f62"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glenburnie"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 18ae97b0
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-11ab0b0dca8d4c4cb322c46461c54f62
 
 ### Location
 

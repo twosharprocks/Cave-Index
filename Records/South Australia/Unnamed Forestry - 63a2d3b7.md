@@ -1,6 +1,8 @@
 ---
 title: "Unnamed Forestry - 63a2d3b7"
 catalog-type: "cave"
+aliases: []
+id: "ci-e8d441b841874f3c8da4c75c9e844bd7"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 63a2d3b7
 
 ## Details
+
+### Identification
+
+- **ID:** ci-e8d441b841874f3c8da4c75c9e844bd7
 
 ### Location
 

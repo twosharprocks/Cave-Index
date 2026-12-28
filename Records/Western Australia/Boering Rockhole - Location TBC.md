@@ -2,6 +2,8 @@
 title: "Boering Rockhole - Location TBC"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-4027d494d4de4cc8ad10831fed847bea"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Boering Rockhole - Location TBC
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-4027d494d4de4cc8ad10831fed847bea
 
 ### Location
 

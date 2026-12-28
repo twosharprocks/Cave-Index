@@ -2,6 +2,8 @@
 title: "Aouk-Kladuk Underground River"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9b2412704c094f339a1a6442306a4fbd"
 region: "[[Indonesia]]"
 suburb: "Sorong"
 address: "Sorong, IDN, 23777"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Aouk-Kladuk Underground River
@@ -31,6 +57,7 @@ Largest known underground river in the world
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9b2412704c094f339a1a6442306a4fbd
 
 ### Location
 

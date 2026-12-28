@@ -2,6 +2,8 @@
 title: "Harbell's cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7359d58287394e5aa8a0b697c39820c3"
 region: "[[Canada]]"
 state: "New Brunswick"
 suburb: "Saint John"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Harbell's cave
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7359d58287394e5aa8a0b697c39820c3
 
 ### Location
 

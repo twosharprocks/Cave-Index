@@ -2,6 +2,8 @@
 title: "Mobile reception"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-e7f12e715de34c8ba2a1c499ade88c6d"
 reference: "BC"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-04-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mobile reception
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-e7f12e715de34c8ba2a1c499ade88c6d
 - **Reference:** BC
 
 ### Location

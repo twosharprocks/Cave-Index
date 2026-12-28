@@ -2,6 +2,8 @@
 title: "unnamed - eb8d8d40"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-ff2fd4d3a5584a40899fe9b9b99abea4"
 reference: "L0915"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # unnamed - eb8d8d40
@@ -32,6 +58,7 @@ BC: site exists, partially filled with rubbish. Needs ladder or VA to access saf
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-ff2fd4d3a5584a40899fe9b9b99abea4
 - **Reference:** L0915
 
 ### Location

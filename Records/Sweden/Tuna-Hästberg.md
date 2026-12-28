@@ -2,6 +2,8 @@
 title: "Tuna-Hästberg"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-b2b0353d4daa4d2bb1a682c951cc3772"
 region: "[[Sweden]]"
 state: "Dalarnas län"
 suburb: "Idkerberget"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tuna-Hästberg
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-b2b0353d4daa4d2bb1a682c951cc3772
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Pálvölgyi-Mátyáshegyi System [hu]"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-42a4b9bd04eb41d48a7bf80f9251e3a7"
 region: "[[Hungary]]"
 state: "Budapest"
 suburb: "Budapest"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pálvölgyi-Mátyáshegyi System \[hu\]
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-42a4b9bd04eb41d48a7bf80f9251e3a7
 
 ### Location
 

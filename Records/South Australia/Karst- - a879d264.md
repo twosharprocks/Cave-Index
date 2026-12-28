@@ -1,6 +1,8 @@
 ---
 title: "Karst- - a879d264"
 catalog-type: "cave"
+aliases: []
+id: "ci-293d5da588d142338307bce3668cc3d0"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wattle Range Council"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2025-01-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - a879d264
 
 ## Details
+
+### Identification
+
+- **ID:** ci-293d5da588d142338307bce3668cc3d0
 
 ### Location
 

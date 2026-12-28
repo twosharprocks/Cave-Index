@@ -2,6 +2,8 @@
 title: "Gobholo cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-24f0402246fd44989ccccdb4882ac189"
 region: "[[Eswatini]]"
 state: "Hhohho Region"
 address: "Unnamed Road, Hhohho Region, SWZ"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-12-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gobholo cave
@@ -28,6 +54,7 @@ Source: Wikipedia article [List of longest cave by country](https://en.wikipedia
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-24f0402246fd44989ccccdb4882ac189
 
 ### Location
 

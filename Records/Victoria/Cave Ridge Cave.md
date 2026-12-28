@@ -2,6 +2,8 @@
 title: "Cave Ridge Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a1942d92d8f747ed9ecd914083d90469"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2025-06-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave Ridge Cave
@@ -33,6 +59,7 @@ Significance: National. Only one other cave with a large number of solution hole
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a1942d92d8f747ed9ecd914083d90469
 
 ### Location
 

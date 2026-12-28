@@ -1,6 +1,8 @@
 ---
 title: "Minamidaito (South Daito)"
 catalog-type: "region"
+aliases: []
+id: "ci-24b03bd4b9cc40beaf2380a8e82472ef"
 region: "[[Okinawa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/japan
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-28
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Minamidaito (South Daito)
@@ -20,6 +46,10 @@ updated: 2026-06-28
 - Por Parasu Komaradat was involved
 
 ## Details
+
+### Identification
+
+- **ID:** ci-24b03bd4b9cc40beaf2380a8e82472ef
 
 ### Location
 

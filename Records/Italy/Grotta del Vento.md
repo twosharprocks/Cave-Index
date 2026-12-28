@@ -2,6 +2,8 @@
 title: "Grotta del Vento"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7c8ee847c94745aab7c96c016e6a7214"
 region: "[[Italy]]"
 state: "Toscana"
 suburb: "Fabbriche di Vergemoli"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta del Vento
@@ -29,6 +55,7 @@ Show Cave
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7c8ee847c94745aab7c96c016e6a7214
 
 ### Location
 

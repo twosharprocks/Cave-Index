@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - e203c92a"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-4d20fb22608648cb89620fa9397294ad"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - e203c92a
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-4d20fb22608648cb89620fa9397294ad
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Japan"
 catalog-type: "region"
+aliases: []
+id: "ci-8400a11c42564a5cbc0765eb83225d3e"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/japan
 tags:
@@ -8,11 +10,39 @@ tags:
 status: seed
 created: 2026-10-27
 updated: 2026-10-31
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Japan
 
 ## Details
+
+### Identification
+
+- **ID:** ci-8400a11c42564a5cbc0765eb83225d3e
 
 ### Location
 

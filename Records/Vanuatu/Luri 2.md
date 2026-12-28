@@ -2,6 +2,8 @@
 title: "Luri 2"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-409d096a7a1f40ea8a8d1f55198e3a27"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "East Santo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Luri 2
@@ -31,6 +57,7 @@ Length : 25m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-409d096a7a1f40ea8a8d1f55198e3a27
 
 ### Location
 

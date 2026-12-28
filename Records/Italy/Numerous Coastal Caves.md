@@ -1,6 +1,8 @@
 ---
 title: "Numerous Coastal Caves"
 catalog-type: "cave"
+aliases: []
+id: "ci-7c24aa0115d94f0e9f4bc53e7a8bedc7"
 region: "[[Italy]]"
 state: "Puglia"
 suburb: "Gagliano del Capo"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Numerous Coastal Caves
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Significant listing of caves (including freshwater spring caves) here: https://www.bluemarineleuca.it/en/eastern-caves/
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7c24aa0115d94f0e9f4bc53e7a8bedc7
 
 ### Location
 

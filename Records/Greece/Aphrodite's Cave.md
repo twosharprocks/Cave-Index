@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Cave of Amphitrite"
   - "Amphitrite Cave"
+id: "ci-60d95903b943497697fe554885ba3d5c"
 region: "[[Greece]]"
 state: "Decentralized Administration of Epirus and Western Macedonia"
 suburb: "Epirus"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Aphrodite's Cave
@@ -28,6 +53,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cave of Amphitrite; Amphitrite Cave
+- **ID:** ci-60d95903b943497697fe554885ba3d5c
 
 ### Location
 

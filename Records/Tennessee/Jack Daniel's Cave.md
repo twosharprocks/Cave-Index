@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Cave Spring Hollow"
   - "Jack Daniel's Spring"
+id: "ci-0a069ecc917641cb82872a36efe40c1d"
 region: "[[United States]]"
 sub-region: "[[Tennessee]]"
 suburb: "Moore County"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2025-09-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jack Daniel's Cave
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cave Spring Hollow; Jack Daniel's Spring
+- **ID:** ci-0a069ecc917641cb82872a36efe40c1d
 
 ### Location
 

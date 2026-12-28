@@ -1,6 +1,8 @@
 ---
 title: "United Kingdom"
 catalog-type: "region"
+aliases: []
+id: "ci-67852f06bd3446bb82c4af162025e6e6"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/united-kingdom
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # United Kingdom
@@ -19,6 +45,10 @@ updated: 2026-09-11
 * England - [Wookey Hole](../United%20Kingdom/Wookey%20Hole.md) (Somerset), [Top 10 UK Cave Diving sites](https://www.envinsci.co.uk/top-10-cave-diving-destinations-uk/)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-67852f06bd3446bb82c4af162025e6e6
 
 ### Location
 

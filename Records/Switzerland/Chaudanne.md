@@ -2,6 +2,8 @@
 title: "Chaudanne"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f6beb94978554c3da585b6b83f3d40f2"
 region: "[[Switzerland]]"
 state: "Vaud"
 suburb: "Riviera-Pays-d'Enhaut District"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Chaudanne
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f6beb94978554c3da585b6b83f3d40f2
 
 ### Location
 

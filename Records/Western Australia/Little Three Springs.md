@@ -1,6 +1,8 @@
 ---
 title: "Little Three Springs"
 catalog-type: "cave"
+aliases: []
+id: "ci-3ab716a4eef04bd88bfa7a56d07ad8c2"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Warradarge"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Little Three Springs
@@ -24,6 +50,10 @@ Found from "Visit Turquoise Coast" Facebook Post
 - [Source](https://www.facebook.com/photo/?fbid=3025623154197369&set=pcb.3025623557530662)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-3ab716a4eef04bd88bfa7a56d07ad8c2
 
 ### Location
 

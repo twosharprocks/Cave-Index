@@ -2,6 +2,8 @@
 title: "Yogoluk Sinkhole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-6c09fbb7035a42e98d2e0241ec70f208"
 region: "[[Indonesia]]"
 suburb: "Mamberamo Tengah"
 address: "Mamberamo Tengah, IDN, 99392"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Yogoluk Sinkhole
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-6c09fbb7035a42e98d2e0241ec70f208
 
 ### Location
 

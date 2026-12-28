@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Jam Cave"
+id: "ci-eea28d83ffb9422f9f669cc96f5ef131"
 reference: "L301"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -32,6 +33,30 @@ tags:
 status: seed
 created: 2026-04-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jam Cave - 5L301
@@ -50,6 +75,7 @@ There's more cave in L301, heading back up from the northern pool! Check the 3D 
 
 - **Feature type:** Cave
 - **Aliases:** Jam Cave
+- **ID:** ci-eea28d83ffb9422f9f669cc96f5ef131
 - **Reference:** L301
 
 ### Location

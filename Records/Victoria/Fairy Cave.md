@@ -2,6 +2,8 @@
 title: "Fairy Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6299437f4efd46a1a1e32c28ec62a3bb"
 system_name: "[[Buchan Caves]]"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fairy Cave
@@ -33,6 +59,7 @@ The cave currently [2022] has a closed section in the tunnel leading to the Blac
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6299437f4efd46a1a1e32c28ec62a3bb
 - **System name:** Buchan Caves
 
 ### Location

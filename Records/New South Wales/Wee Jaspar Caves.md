@@ -2,6 +2,8 @@
 title: "Wee Jaspar Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-da25c0c362ca4807aa77847865762f3a"
 system_name: "Wee Jaspar"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wee Jaspar Caves
@@ -32,6 +58,7 @@ Numerous caves in areas
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-da25c0c362ca4807aa77847865762f3a
 - **System name:** Wee Jaspar
 
 ### Location

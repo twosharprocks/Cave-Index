@@ -2,6 +2,8 @@
 title: "Deaf Hole"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-30e35fb26d5a4c2bbd4744114a48b645"
 region: "[[Bosnia & Herzegovina]]"
 state: "Federacija Bosne i Hercegovine"
 suburb: "Bosanski Petrovac"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Deaf Hole
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-30e35fb26d5a4c2bbd4744114a48b645
 
 ### Location
 

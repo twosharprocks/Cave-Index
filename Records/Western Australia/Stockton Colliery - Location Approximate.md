@@ -5,6 +5,7 @@ feature_type: "Mine"
 aliases:
   - "Stockton Lake"
   - "Stockton Coal Mine"
+id: "ci-d3581bfb502743f4b79697888d44c476"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Shire of Collie"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stockton Colliery - Location Approximate
@@ -44,6 +69,7 @@ Location of main entrance estimated by triangulation using compass bearings take
 
 - **Feature type:** Mine
 - **Aliases:** Stockton Lake; Stockton Coal Mine
+- **ID:** ci-d3581bfb502743f4b79697888d44c476
 
 ### Location
 

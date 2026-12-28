@@ -1,6 +1,8 @@
 ---
 title: "Alviela"
 catalog-type: "cave"
+aliases: []
+id: "ci-3abe404dd2d249118fc9df6d1dc14c5a"
 region: "[[Portugal]]"
 suburb: "Alcanena"
 address: "Alcanena, PRT, 2380"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Alviela
 
 ## Details
+
+### Identification
+
+- **ID:** ci-3abe404dd2d249118fc9df6d1dc14c5a
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Γουργούθακας"
+id: "ci-24ca5b2f2b854b8086a4e585fd4cd218"
 region: "[[Greece]]"
 state: "Decentralized Administration of Crete"
 suburb: "Crete"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gourgouthakas
@@ -45,6 +70,7 @@ The cave is primarily a deep vertical shaft, filled with intersecting arcades an
 
 - **Feature type:** Cave
 - **Aliases:** Γουργούθακας
+- **ID:** ci-24ca5b2f2b854b8086a4e585fd4cd218
 
 ### Location
 

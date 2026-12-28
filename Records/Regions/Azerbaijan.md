@@ -1,6 +1,8 @@
 ---
 title: Azerbaijan
 catalog-type: region
+aliases: []
+id: "ci-d717d005deb14d9f93e57c3ef46c225f"
 region:
 sub-region:
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/azerbaijan
@@ -9,6 +11,30 @@ tags:
 status: seed
 created: 2025-11-03
 updated: 2025-11-03
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Azerbaijan
@@ -31,6 +57,10 @@ Areas of Interest: Talysh and Caucasus Foothills
 - Some springs in **south-eastern Azerbaijan (Talysh Range)** appear strong enough to support substantial submerged conduits.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-d717d005deb14d9f93e57c3ef46c225f
 
 ### Sources and verification
 

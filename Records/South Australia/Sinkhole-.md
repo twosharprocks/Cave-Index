@@ -2,6 +2,8 @@
 title: "Sinkhole-"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-0565d97d3bf64cdf8b852359ca815cfa"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Port MacDonnell"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole-
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-0565d97d3bf64cdf8b852359ca815cfa
 
 ### Location
 

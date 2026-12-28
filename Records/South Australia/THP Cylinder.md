@@ -2,6 +2,8 @@
 title: "THP Cylinder"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-48230ad0796145d08b130e10803a0505"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-05-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # THP Cylinder
@@ -30,6 +56,7 @@ From Col's list
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-48230ad0796145d08b130e10803a0505
 
 ### Location
 

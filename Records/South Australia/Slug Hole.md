@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "SolutionTube"
 aliases:
   - "L121"
+id: "ci-62a5ec0ce0534eb08ae06ff6308ae135"
 reference: "L0121"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Slug Hole
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Solution Tube
 - **Aliases:** L121
+- **ID:** ci-62a5ec0ce0534eb08ae06ff6308ae135
 - **Reference:** L0121
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Karst- From Col"
 catalog-type: "cave"
+aliases: []
+id: "ci-db446b0b64d84afdbd314c73d345c730"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-10-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- From Col
 
 ## Details
+
+### Identification
+
+- **ID:** ci-db446b0b64d84afdbd314c73d345c730
 
 ### Location
 

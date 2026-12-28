@@ -2,6 +2,8 @@
 title: "Arch Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f903dd3234b74850814816cbd12627b2"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Borenore"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Arch Cave
@@ -29,6 +55,7 @@ Borenore Karst Conservation Reserve
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f903dd3234b74850814816cbd12627b2
 
 ### Location
 

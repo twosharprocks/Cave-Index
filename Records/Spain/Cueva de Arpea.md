@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Grotte d'Arpea"
   - "Harpea's Cave"
+id: "ci-63147d5abb6e4d678c033c641495f18f"
 region: "[[Spain]]"
 state: "Comunidad Foral de Navarra"
 suburb: "Orbaizeta"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cueva de Arpea
@@ -37,6 +62,7 @@ On French-Spanish border
 
 - **Feature type:** Cave
 - **Aliases:** Grotte d'Arpea; Harpea's Cave
+- **ID:** ci-63147d5abb6e4d678c033c641495f18f
 
 ### Location
 

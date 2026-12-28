@@ -5,6 +5,7 @@ aliases:
   - "C-273"
   - "6C273"
   - "C273"
+id: "ci-9574037c725b45d1b3515478e58e2b80"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "North West Cape"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Five Mile Well
@@ -29,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** C-273; 6C273; C273
+- **ID:** ci-9574037c725b45d1b3515478e58e2b80
 
 ### Location
 

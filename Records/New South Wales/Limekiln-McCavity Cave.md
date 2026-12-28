@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Limekiln"
   - "McCavity"
+id: "ci-0d4765d4fe3a4d72a76d34416a82ffab"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Dubbo Regional Council"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Limekiln-McCavity Cave
@@ -35,6 +60,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Limekiln; McCavity
+- **ID:** ci-0d4765d4fe3a4d72a76d34416a82ffab
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Kongorong Sinkhole - Location TBC"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-aa7b0c27ecc345a58337b9d03cfaa471"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Kongorong"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kongorong Sinkhole - Location TBC
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-aa7b0c27ecc345a58337b9d03cfaa471
 
 ### Location
 

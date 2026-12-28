@@ -1,6 +1,8 @@
 ---
 title: "Butcher"
 catalog-type: "cave"
+aliases: []
+id: "ci-778227a7240a40f1a722992b39a025db"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2024-04-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Butcher
@@ -23,6 +49,10 @@ updated: 2026-10-13
 lead from JDZ
 
 ## Details
+
+### Identification
+
+- **ID:** ci-778227a7240a40f1a722992b39a025db
 
 ### Location
 

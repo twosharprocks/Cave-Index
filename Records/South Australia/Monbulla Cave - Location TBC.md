@@ -1,6 +1,8 @@
 ---
 title: "Monbulla Cave - Location TBC"
 catalog-type: "cave"
+aliases: []
+id: "ci-77b02a3aadef46f9950c09512afeab2c"
 reference: "L005"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Monbulla Cave - Location TBC
@@ -27,6 +53,7 @@ Estimate based on various Google Maps - possible mismark, worth further literatu
 
 ### Identification
 
+- **ID:** ci-77b02a3aadef46f9950c09512afeab2c
 - **Reference:** L005
 
 ### Location

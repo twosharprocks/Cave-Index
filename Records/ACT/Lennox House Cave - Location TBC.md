@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Limestone Plains Cave"
+id: "ci-5d3737c620a74a8aa0e724c05f7bf038"
 system_name: "Lake Burley Griffin"
 region: "[[Australia]]"
 sub-region: "[[ACT]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lennox House Cave - Location TBC
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Limestone Plains Cave
+- **ID:** ci-5d3737c620a74a8aa0e724c05f7bf038
 - **System name:** Lake Burley Griffin
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Tennessee"
 catalog-type: "region"
+aliases: []
+id: "ci-03ff59e699034b1aab5121b76419f294"
 region: "[[United States]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tennessee
@@ -17,6 +43,10 @@ updated: 2026-09-11
 * Speak to Scott (Mexico)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-03ff59e699034b1aab5121b76419f294
 
 ### Location
 

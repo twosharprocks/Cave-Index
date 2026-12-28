@@ -2,6 +2,8 @@
 title: "Sima del Sombrero"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d52f60671f7b43678592b1bf7e18adbc"
 region: "[[Spain]]"
 state: "Cantabria"
 suburb: "Soba"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-10-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sima del Sombrero
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d52f60671f7b43678592b1bf7e18adbc
 
 ### Location
 

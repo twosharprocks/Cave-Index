@@ -2,6 +2,8 @@
 title: "Wellington Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7e31588a06a748abbe7ee6602b4373cf"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Apsley"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wellington Caves
@@ -37,6 +63,7 @@ Accommodation
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7e31588a06a748abbe7ee6602b4373cf
 
 ### Location
 

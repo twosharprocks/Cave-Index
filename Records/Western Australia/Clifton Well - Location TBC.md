@@ -2,6 +2,8 @@
 title: "Clifton Well - Location TBC"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-4df8619cfe76431285e3539e55dfd4f3"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Clifton Well - Location TBC
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-4df8619cfe76431285e3539e55dfd4f3
 
 ### Location
 

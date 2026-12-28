@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 27f0efdc"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-b9c876f2d69f4991b1f821746ba9129d"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caveton"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 27f0efdc
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-b9c876f2d69f4991b1f821746ba9129d
 
 ### Location
 

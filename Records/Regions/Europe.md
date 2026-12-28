@@ -1,6 +1,8 @@
 ---
 title: "Europe"
 catalog-type: "region"
+aliases: []
+id: "ci-44ee8c6e59504bce9a60c5bbbcd293b9"
 map: https://www.google.com/maps/place/
 tags:
   - trips
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-06-18
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Europe
@@ -20,6 +46,10 @@ Central
 Eastern
 
 ## Details
+
+### Identification
+
+- **ID:** ci-44ee8c6e59504bce9a60c5bbbcd293b9
 
 ### Sources and verification
 

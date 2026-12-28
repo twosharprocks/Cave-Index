@@ -2,6 +2,8 @@
 title: "The Cave of the Great Gorge [sq]"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6d1748592600448c8bb044634c8b0e31"
 region: "[[Kosovo]]"
 address: "M9"
 latitude: 42.66500830000001
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Cave of the Great Gorge \[sq\]
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6d1748592600448c8bb044634c8b0e31
 
 ### Location
 

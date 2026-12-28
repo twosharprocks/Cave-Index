@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Source of the Gorgazzo"
+id: "ci-959549e520aa4c75a2e5cd997888d197"
 system_name: "Gorgazzo"
 region: "[[Italy]]"
 state: "Friuli-Venezia Giulia"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sorgente del Gorgazzo
@@ -37,6 +62,7 @@ Current max depth 222m (cave continues)
 
 - **Feature type:** Cave
 - **Aliases:** Source of the Gorgazzo
+- **ID:** ci-959549e520aa4c75a2e5cd997888d197
 - **System name:** Gorgazzo
 
 ### Location

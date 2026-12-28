@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Wild Caves at The Dip"
+id: "ci-4635707214234076ad5b2e683f8664c8"
 system_name: "Wee Jaspar"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Dip
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Wild Caves at The Dip
+- **ID:** ci-4635707214234076ad5b2e683f8664c8
 - **System name:** Wee Jaspar
 
 ### Location

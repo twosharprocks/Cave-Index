@@ -2,6 +2,8 @@
 title: "Cova Submarina de Cala sa Nau"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-910fb9f2a5c644f58863888d090072ff"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Felanitx"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova Submarina de Cala sa Nau
@@ -30,6 +56,7 @@ Sea cave under island
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-910fb9f2a5c644f58863888d090072ff
 
 ### Location
 

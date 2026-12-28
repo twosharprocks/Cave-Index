@@ -2,6 +2,8 @@
 title: "Running Springs"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6be50786d62a46e386e787d696b426e3"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Live Oak"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Running Springs
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6be50786d62a46e386e787d696b426e3
 
 ### Location
 

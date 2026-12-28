@@ -2,6 +2,8 @@
 title: "Nezel Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1d767a3551d04692b6aedec879dec943"
 region: "[[Iran]]"
 address: "Iran, IRN"
 latitude: 30.791382999999996
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nezel Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1d767a3551d04692b6aedec879dec943
 
 ### Location
 

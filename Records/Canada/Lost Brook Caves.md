@@ -2,6 +2,8 @@
 title: "Lost Brook Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8d6b01eb12f241c1b2cfeba7ded50e0b"
 region: "[[Canada]]"
 state: "New Brunswick"
 suburb: "Hillsborough Parish"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lost Brook Caves
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8d6b01eb12f241c1b2cfeba7ded50e0b
 
 ### Location
 

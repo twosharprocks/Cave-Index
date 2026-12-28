@@ -2,6 +2,8 @@
 title: "MF4 - Mt Fairy Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-079878c6a25349aa811252b1afcd0731"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Queanbeyan-Palerang Regional Council"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # MF4 - Mt Fairy Cave
@@ -32,6 +58,7 @@ DO NOT DISCLOSE CAVE LOCATION
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-079878c6a25349aa811252b1afcd0731
 
 ### Location
 

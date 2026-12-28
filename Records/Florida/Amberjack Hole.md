@@ -2,6 +2,8 @@
 title: "Amberjack Hole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-7f7e1fa68c3143ffbc180ea4ba494dd5"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 latitude: 27
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Amberjack Hole
@@ -31,6 +57,7 @@ Rim @34m, bottom @72m
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-7f7e1fa68c3143ffbc180ea4ba494dd5
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Unnamed - 6a71157b"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-b7cfaf22dac84d0e9377c9f9a2fe69b2"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caveton"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-03-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 6a71157b
@@ -28,6 +54,7 @@ small rocky entrance. 50cm no access
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-b7cfaf22dac84d0e9377c9f9a2fe69b2
 
 ### Location
 

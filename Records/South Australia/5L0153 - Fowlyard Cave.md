@@ -1,6 +1,8 @@
 ---
 title: 5L0153 - Fowlyard Cave
 catalog-type: cave
+aliases: []
+id: "ci-36c533f9e8f646a0bf3e5f3133b4a484"
 reference: "L0153"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-12-10
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # 5L0153 - Fowlyard Cave
@@ -25,6 +51,7 @@ updated: 2026-12-10
 
 ### Identification
 
+- **ID:** ci-36c533f9e8f646a0bf3e5f3133b4a484
 - **Reference:** L0153
 
 ### Location

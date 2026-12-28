@@ -8,6 +8,32 @@ tags:
 status: seed
 created: 2026-03-29
 updated: 2026-08-30
+id: "ci-017e8e126e534238a47e0a97541fd4d0"
+aliases: []
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Centenary Cave, Myponga

@@ -4,6 +4,7 @@ catalog-type: cave
 feature_type: Cave
 aliases:
   - Tajma Hal
+id: "ci-45c819c058674538821ca8f3e509fc4c"
 system_name: "Tajma Ha"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -27,6 +28,30 @@ tags:
 status: seed
 created: 2023-06-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tajma Ha
@@ -37,6 +62,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Tajma Hal
+- **ID:** ci-45c819c058674538821ca8f3e509fc4c
 - **System name:** Tajma Ha
 
 ### Location

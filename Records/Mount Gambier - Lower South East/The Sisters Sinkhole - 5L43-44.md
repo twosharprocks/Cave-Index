@@ -5,6 +5,7 @@ feature_type: "Sinkhole"
 aliases:
   - "Double Well"
   - "The Two Sisters"
+id: "ci-bebac4d18a9144bf9393f546f7d59897"
 reference: "L0043"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -34,6 +35,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Sisters Sinkhole - 5L43-44
@@ -53,6 +78,7 @@ Photogram
 
 - **Feature type:** Sinkhole
 - **Aliases:** Double Well; The Two Sisters
+- **ID:** ci-bebac4d18a9144bf9393f546f7d59897
 - **Reference:** L0043
 
 ### Location

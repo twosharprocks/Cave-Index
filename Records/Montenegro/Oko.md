@@ -2,6 +2,8 @@
 title: "Oko"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-199fdebd2efc47738f9a4722c0d0503b"
 region: "[[Montenegro]]"
 suburb: "Gusinje"
 address: "Gusinje, MNE, 84326"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Oko
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-199fdebd2efc47738f9a4722c0d0503b
 
 ### Location
 

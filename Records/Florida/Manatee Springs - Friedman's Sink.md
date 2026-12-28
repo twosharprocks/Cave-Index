@@ -2,6 +2,8 @@
 title: "Manatee Springs - Friedman's Sink"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9490d86137a84c36b1b74e119a04de59"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Levy County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Manatee Springs - Friedman's Sink
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9490d86137a84c36b1b74e119a04de59
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Bushman's Hole"
+id: "ci-f9d8a6489a004a18adcfa40f694c91a5"
 region: "[[South Africa]]"
 state: "Northern Cape"
 suburb: "ZF Mgcawu District Municipality"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-12-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Boesmansgat Sinkhole
@@ -46,6 +71,7 @@ In October 2022 Karen van den Oever broke her own Guinness World Record[4] as th
 
 - **Feature type:** Cave
 - **Aliases:** Bushman's Hole
+- **ID:** ci-f9d8a6489a004a18adcfa40f694c91a5
 
 ### Location
 

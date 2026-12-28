@@ -3,6 +3,7 @@ title: "Sima de Hornos"
 catalog-type: "cave"
 aliases:
   - "Horn Chasm"
+id: "ci-301adcfd8a52402dad461e689089f381"
 region: "[[Spain]]"
 state: "Región de Murcia"
 suburb: "Cartagena"
@@ -16,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sima de Hornos
@@ -30,6 +55,7 @@ Identified from satellite image of Cueva del Agua network.
 ### Identification
 
 - **Aliases:** Horn Chasm
+- **ID:** ci-301adcfd8a52402dad461e689089f381
 
 ### Location
 

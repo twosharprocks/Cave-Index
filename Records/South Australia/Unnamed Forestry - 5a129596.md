@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 5a129596"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-a906b5f05c8d4a1aa887e1bf277bf901"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 5a129596
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-a906b5f05c8d4a1aa887e1bf277bf901
 
 ### Location
 

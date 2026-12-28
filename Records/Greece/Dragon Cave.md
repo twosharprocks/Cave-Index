@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Cave Drakotrypa"
   - "Thassos Dragon Cave"
+id: "ci-471c704495bd4622a5c9179a23039395"
 region: "[[Greece]]"
 state: "Decentralized Administration of Macedonia and Thrace"
 suburb: "East Macedonia and Thrace"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2025-06-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dragon Cave
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cave Drakotrypa; Thassos Dragon Cave
+- **ID:** ci-471c704495bd4622a5c9179a23039395
 
 ### Location
 

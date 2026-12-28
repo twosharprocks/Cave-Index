@@ -2,6 +2,8 @@
 title: "Laufbalavatn"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-99506a66307740cbb89764e3ef871e49"
 region: "[[Iceland]]"
 state: "Rangárþing ytra"
 address: "F210, Rangárþing ytra, ISL, 851"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Laufbalavatn
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-99506a66307740cbb89764e3ef871e49
 
 ### Location
 

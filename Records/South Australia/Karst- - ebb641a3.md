@@ -1,6 +1,8 @@
 ---
 title: "Karst- - ebb641a3"
 catalog-type: "cave"
+aliases: []
+id: "ci-af1399f25bdd43e79dc59a0c7001c5ec"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - ebb641a3
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Marked on ExploreOz
 
 ## Details
+
+### Identification
+
+- **ID:** ci-af1399f25bdd43e79dc59a0c7001c5ec
 
 ### Location
 

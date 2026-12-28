@@ -2,6 +2,8 @@
 title: Caverna del Templo
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-e44fac47dc6b4f94916631221127d03a"
 region: "[[Argentina]]"
 state: Neuquén Province
 suburb: Picunches Department
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Caverna del Templo
@@ -26,6 +52,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e44fac47dc6b4f94916631221127d03a
 
 ### Location
 

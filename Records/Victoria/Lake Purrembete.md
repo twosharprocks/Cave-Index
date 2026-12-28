@@ -2,6 +2,8 @@
 title: "Lake Purrembete"
 catalog-type: "cave"
 feature_type: "Lake"
+aliases: []
+id: "ci-f2e695e4415141159ea2d9c0766f1005"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Corangamite Shire"
@@ -31,6 +33,30 @@ tags:
 status: seed
 created: 2026-06-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: lake
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lake Purrembete
@@ -50,6 +76,7 @@ Visibility: Can be quite poor (averaging 10 metres or less) and it gets dark qui
 ### Identification
 
 - **Feature type:** Lake
+- **ID:** ci-f2e695e4415141159ea2d9c0766f1005
 
 ### Location
 

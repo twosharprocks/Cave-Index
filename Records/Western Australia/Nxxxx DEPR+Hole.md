@@ -2,6 +2,8 @@
 title: "Nxxxx DEPR+Hole"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-cf04c2169a5744d7b5d66b00ad6e3bd9"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nxxxx DEPR+Hole
@@ -31,6 +57,7 @@ BC 26/11/2024: Depression has been dug about 1m down. Rock looks loose
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-cf04c2169a5744d7b5d66b00ad6e3bd9
 
 ### Location
 

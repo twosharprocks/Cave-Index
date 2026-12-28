@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Yallingup Cave"
+id: "ci-c02a2dc242ec4297aab5d1e990512b04"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Yallingup"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ngilgi Cave
@@ -28,6 +53,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Yallingup Cave
+- **ID:** ci-c02a2dc242ec4297aab5d1e990512b04
 
 ### Location
 

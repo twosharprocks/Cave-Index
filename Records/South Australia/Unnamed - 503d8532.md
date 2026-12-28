@@ -2,6 +2,8 @@
 title: "Unnamed - 503d8532"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-b2bb1da2bd59400ba006ea8b28c76941"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-04-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 503d8532
@@ -32,6 +58,7 @@ Small rocky outcrop, possibly small solution tube forming
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-b2bb1da2bd59400ba006ea8b28c76941
 
 ### Location
 

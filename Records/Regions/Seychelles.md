@@ -1,6 +1,8 @@
 ---
 title: "Seychelles"
 catalog-type: "region"
+aliases: []
+id: "ci-7b0b0ca2ae034f51bfabae7f9fdb3be6"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/seychelles
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-19
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Seychelles
@@ -21,6 +47,10 @@ Mahé & Praslin Karst Pockets
 - **Best Season:** May to October.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7b0b0ca2ae034f51bfabae7f9fdb3be6
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Poland"
 catalog-type: "region"
+aliases: []
+id: "ci-633b5cba36854329b01009fcd148855a"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/poland
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Poland
@@ -17,6 +43,10 @@ updated: 2026-09-11
 [Kowary Uranium Mine](https://xray-mag.com/content/kowary-uranium-mine-poland)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-633b5cba36854329b01009fcd148855a
 
 ### Location
 

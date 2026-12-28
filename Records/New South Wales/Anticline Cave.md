@@ -2,6 +2,8 @@
 title: "Anticline Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-880100cff6544a7c921c63aa9624aee0"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 address: "97-101, Caves Rd, Dubbo Regional Council, New South Wales, AUS, 2820"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2025-09-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Anticline Cave
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-880100cff6544a7c921c63aa9624aee0
 
 ### Location
 

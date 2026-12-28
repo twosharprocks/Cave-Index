@@ -1,6 +1,8 @@
 ---
 title: "Unnamed - 7a76181b"
 catalog-type: "cave"
+aliases: []
+id: "ci-764c8a6ad5af46d791b1a8443988aa70"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Cape Douglas"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-11-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 7a76181b
@@ -26,6 +52,10 @@ updated: 2026-10-13
 29/11/23 Have been told of a larg crack in the sea floor by people chasing crayfish 1 person said he things there fresh water coming out of the crack as you can feel the temperature change when over top of it and also said he could free dive down into the hole need too locate exact spot and go back for another look
 
 ## Details
+
+### Identification
+
+- **ID:** ci-764c8a6ad5af46d791b1a8443988aa70
 
 ### Location
 

@@ -7,6 +7,7 @@ aliases:
   - "J2"
   - "6J2"
   - "6J-2"
+id: "ci-9eea1ddb50fb4e389be07f717e3d2227"
 reference: "6J-2"
 system_name: "Stockton Gully Caves"
 region: "[[Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Drovers Cave
@@ -36,6 +61,7 @@ Location from Waze - locked gate in picture very different from Stockton Gully C
 
 - **Feature type:** Cave
 - **Aliases:** Drovers Cave; J2; 6J2; 6J-2
+- **ID:** ci-9eea1ddb50fb4e389be07f717e3d2227
 - **Reference:** 6J-2
 - **System name:** Stockton Gully Caves
 

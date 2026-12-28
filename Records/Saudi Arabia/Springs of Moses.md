@@ -2,6 +2,8 @@
 title: "Springs of Moses"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-54a065e246614678808c9b382ffad5c0"
 region: "[[Saudi Arabia]]"
 suburb: "البدع"
 address: "4370, البدع, SAU, 49743"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Springs of Moses
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-54a065e246614678808c9b382ffad5c0
 
 ### Location
 

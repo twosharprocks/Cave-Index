@@ -8,6 +8,7 @@ aliases:
   - "Big Hole"
   - "\\\"Blacks\\"
   - "Blacks Hole"
+id: "ci-fd2c5ebe22bf4218b417732ffc42a2d6"
 reference: "L0047"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -29,6 +30,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Black Hole - 5L47 - CLOSED
@@ -39,6 +64,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Devil's Punchbowl; Miniature Blue Lake; Big Hole; \\"Blacks\\; Blacks Hole
+- **ID:** ci-fd2c5ebe22bf4218b417732ffc42a2d6
 - **Reference:** L0047
 
 ### Location

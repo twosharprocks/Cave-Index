@@ -2,6 +2,8 @@
 title: "Ryan's Solution Tube"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-8602a99596ce4af880cb1f1ea00064ff"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ryan's Solution Tube
@@ -32,6 +58,7 @@ Hole searched for after report from Simon Carey (previous owner) of large cave u
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-8602a99596ce4af880cb1f1ea00064ff
 
 ### Location
 

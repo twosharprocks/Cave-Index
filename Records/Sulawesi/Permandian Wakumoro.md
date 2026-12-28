@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Mata Air Fotuno Rete Wakumoro"
+id: "ci-40dca3c4b07b4130b96c98b8f163deea"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Permandian Wakumoro
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Mata Air Fotuno Rete Wakumoro
+- **ID:** ci-40dca3c4b07b4130b96c98b8f163deea
 
 ### Location
 

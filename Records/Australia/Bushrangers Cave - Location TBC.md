@@ -2,6 +2,8 @@
 title: "Bushrangers Cave - Location TBC"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-be90f0e880cc4c03980f9d751d87783e"
 system_name: "[[Abercrombie Caves]]"
 region: "[[Australia]]"
 address: "AUS"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bushrangers Cave - Location TBC
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-be90f0e880cc4c03980f9d751d87783e
 - **System name:** Abercrombie Caves
 
 ### Location

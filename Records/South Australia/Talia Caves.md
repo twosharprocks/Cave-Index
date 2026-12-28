@@ -1,6 +1,8 @@
 ---
 title: "Talia Caves"
 catalog-type: "cave"
+aliases: []
+id: "ci-95bdec2044004e00b73bb1d8b10e6db9"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Talia"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Talia Caves
@@ -24,6 +50,10 @@ updated: 2026-10-13
 - [Source](https://elliston.com.au/attractions/talia-caves-talia-beach/)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-95bdec2044004e00b73bb1d8b10e6db9
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Breathing Tube Cave"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-7f9f6b2cc07b4e2ab15015cbfcfca8a9"
 reference: "L0300"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Breathing Tube Cave
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-7f9f6b2cc07b4e2ab15015cbfcfca8a9
 - **Reference:** L0300
 
 ### Location

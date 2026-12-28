@@ -2,6 +2,8 @@
 title: "Anahulu Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-3e12438dca83415d9c5b2de8abcfda6d"
 region: "[[Tonga]]"
 state: "Tongatapu"
 suburb: "Tatakamotonga"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Anahulu Cave
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-3e12438dca83415d9c5b2de8abcfda6d
 
 ### Location
 

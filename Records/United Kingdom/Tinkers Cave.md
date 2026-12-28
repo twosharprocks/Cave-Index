@@ -2,6 +2,8 @@
 title: "Tinkers Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0855312bcd564b4db5dad2d57df7527b"
 region: "[[United Kingdom]]"
 state: "Scotland"
 suburb: "Wick"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2024-11-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tinkers Cave
@@ -37,6 +63,7 @@ There seems to be confusion about cave dwellers. This is called Tinker's cave on
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0855312bcd564b4db5dad2d57df7527b
 
 ### Location
 

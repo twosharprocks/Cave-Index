@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "MR7"
+id: "ci-54ac552ee5c94b18b234a680f0102327"
 region: "[[United States]]"
 sub-region: "[[Tennessee]]"
 suburb: "Moore County"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2025-09-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Motlow Cave
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** MR7
+- **ID:** ci-54ac552ee5c94b18b234a680f0102327
 
 ### Location
 

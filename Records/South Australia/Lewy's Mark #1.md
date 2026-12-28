@@ -2,6 +2,8 @@
 title: "Lewy's Mark #1"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-4f3be16acd3047cd8f6b0f78ff11711e"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2024-01-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lewy's Mark #1
@@ -38,6 +64,7 @@ Visited by Grubby Wombat on 2025-09-20 with nothing found
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-4f3be16acd3047cd8f6b0f78ff11711e
 
 ### Location
 

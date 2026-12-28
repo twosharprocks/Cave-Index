@@ -2,6 +2,8 @@
 title: "Initiation Pot - 34c55774"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-f19c2708b92c49c092167f427baca528"
 reference: "L0183"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Initiation Pot - 34c55774
@@ -32,6 +58,7 @@ Simple Solution tube
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-f19c2708b92c49c092167f427baca528
 - **Reference:** L0183
 
 ### Location

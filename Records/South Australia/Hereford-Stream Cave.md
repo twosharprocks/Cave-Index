@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Wye Caves (Formerly S104 & S103)"
+id: "ci-9710357277e1499c9cb320968d5dafa0"
 reference: "L0071"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hereford-Stream Cave
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Wye Caves (Formerly S104 & S103)
+- **ID:** ci-9710357277e1499c9cb320968d5dafa0
 - **Reference:** L0071
 
 ### Location

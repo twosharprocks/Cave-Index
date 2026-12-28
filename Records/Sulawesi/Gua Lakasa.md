@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Lakasa Cave"
   - "Goa Lakasa"
+id: "ci-d00bce6c8f914b5f839cd450d52a3b41"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2025-07-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Lakasa
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Lakasa Cave; Goa Lakasa
+- **ID:** ci-d00bce6c8f914b5f839cd450d52a3b41
 
 ### Location
 

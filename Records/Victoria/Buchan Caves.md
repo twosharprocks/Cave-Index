@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Murrindal Potholes Eastern Master Cave"
+id: "ci-b9b124b0d23e4b15abe2778e8fe158db"
 system_name: "Buchan Caves"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Buchan Caves
@@ -40,6 +65,7 @@ Includes Elk River
 
 - **Feature type:** Cave
 - **Aliases:** Murrindal Potholes Eastern Master Cave
+- **ID:** ci-b9b124b0d23e4b15abe2778e8fe158db
 - **System name:** Buchan Caves
 
 ### Location

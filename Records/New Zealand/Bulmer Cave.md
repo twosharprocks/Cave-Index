@@ -2,6 +2,8 @@
 title: "Bulmer Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0c7f2f50727a40918d1e4822daa09981"
 region: "[[New Zealand]]"
 state: "Tasman"
 suburb: "Kahurangi National Park"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2024-11-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bulmer Cave
@@ -31,6 +57,7 @@ Bulmer Cavern is New Zealand's longest cave system, running for 74.3 km (46.2 mi
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0c7f2f50727a40918d1e4822daa09981
 
 ### Location
 

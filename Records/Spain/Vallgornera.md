@@ -2,6 +2,8 @@
 title: "Vallgornera"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e0ae2a8d841a499483dbcad9b1a1228f"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Llucmajor"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Vallgornera
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e0ae2a8d841a499483dbcad9b1a1228f
 
 ### Location
 

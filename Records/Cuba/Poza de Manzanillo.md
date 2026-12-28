@@ -2,6 +2,8 @@
 title: "Poza de Manzanillo"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-940c5cdb81f6416b9273273df28415ce"
 region: "[[Cuba]]"
 state: "Holguin"
 suburb: "Gibara"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Poza de Manzanillo
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-940c5cdb81f6416b9273273df28415ce
 
 ### Location
 

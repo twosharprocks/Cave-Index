@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Ординская Пещера"
+id: "ci-fd0549e00a4a423aa4774bcfd90693e0"
 system_name: "Orda Cave"
 region: "[[Russia]]"
 state: "Perm Krai"
@@ -41,6 +42,30 @@ tags:
 status: seed
 created: 2023-07-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Orda Cave
@@ -55,6 +80,7 @@ Located near Orda village in Perm region, Ural, Orda Cave is also the biggest un
 
 - **Feature type:** Cave
 - **Aliases:** Ординская Пещера
+- **ID:** ci-fd0549e00a4a423aa4774bcfd90693e0
 - **System name:** Orda Cave
 
 ### Location

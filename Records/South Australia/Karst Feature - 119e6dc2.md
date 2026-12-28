@@ -1,6 +1,8 @@
 ---
 title: "Karst Feature - 119e6dc2"
 catalog-type: "cave"
+aliases: []
+id: "ci-177c22744f7143bc96a35abae26c61d5"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst Feature - 119e6dc2
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Identified by CA
 
 ## Details
+
+### Identification
+
+- **ID:** ci-177c22744f7143bc96a35abae26c61d5
 
 ### Location
 

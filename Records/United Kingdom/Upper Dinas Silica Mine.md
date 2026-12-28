@@ -2,6 +2,8 @@
 title: "Upper Dinas Silica Mine"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-18add4cd4b99402ca6eb7c8aac3fb34e"
 region: "[[United Kingdom]]"
 state: "Wales"
 suburb: "Neath"
@@ -27,6 +29,30 @@ tags:
 status: seed
 created: 2024-11-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Upper Dinas Silica Mine
@@ -44,6 +70,7 @@ Visitors should note that the silica mines and the surface area surrounding is a
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-18add4cd4b99402ca6eb7c8aac3fb34e
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Eagle Nest Bend"
 catalog-type: "cave"
+aliases: []
+id: "ci-6a0442e19c894cf09c3145a733646b87"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -16,11 +18,39 @@ tags:
 status: seed
 created: 2025-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Eagle Nest Bend
 
 ## Details
+
+### Identification
+
+- **ID:** ci-6a0442e19c894cf09c3145a733646b87
 
 ### Location
 

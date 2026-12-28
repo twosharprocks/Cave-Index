@@ -1,6 +1,8 @@
 ---
 title: Goa Lalauwi
 catalog-type: cave
+aliases: []
+id: "ci-5825647b3ac44440a0ec03dc716b9ba4"
 region: "[[Sulawesi]]"
 sub-region: "[[Muna Island]]"
 rating: TDI Intro to Cave
@@ -10,6 +12,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-09-11
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Goa Lalauwi
@@ -22,6 +48,10 @@ From Anita: [Sulawesi - Anita Futterer - GuidelinesDec2024](../../Assets/8fb3bb7
 - [Expedition Buteng](https://www.facebook.com/nixieexpeditions/) @ Goa Lalauwi
 
 ## Details
+
+### Identification
+
+- **ID:** ci-5825647b3ac44440a0ec03dc716b9ba4
 
 ### Location
 

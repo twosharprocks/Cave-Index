@@ -1,6 +1,8 @@
 ---
 title: "Unnamed - d357ecc1"
 catalog-type: "cave"
+aliases: []
+id: "ci-5288e540b8334dd3a99bc770010f297c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caveton"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2024-03-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - d357ecc1
 
 ## Details
+
+### Identification
+
+- **ID:** ci-5288e540b8334dd3a99bc770010f297c
 
 ### Location
 

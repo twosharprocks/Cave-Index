@@ -1,6 +1,8 @@
 ---
 title: "The Big Springs"
 catalog-type: "cave"
+aliases: []
+id: "ci-c6b692a3c7d2464d848bf958d68bb505"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2025-06-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Big Springs
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c6b692a3c7d2464d848bf958d68bb505
 
 ### Location
 

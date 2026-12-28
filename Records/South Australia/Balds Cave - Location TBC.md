@@ -1,6 +1,8 @@
 ---
 title: "Balds Cave - Location TBC"
 catalog-type: "cave"
+aliases: []
+id: "ci-c18fdac56d884b41825bbb91cc620922"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wattle Range"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-22
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Balds Cave - Location TBC
@@ -23,6 +49,10 @@ updated: 2026-10-22
 Location from Google - possible mismark, however there are interesting spots in surrounding area to check
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c18fdac56d884b41825bbb91cc620922
 
 ### Location
 

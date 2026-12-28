@@ -2,6 +2,8 @@
 title: "Covalagua"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-ab085b23e3254525b7f1e04a3a4e4234"
 system_name: "Covalagua"
 region: "[[Spain]]"
 state: "Castile and León"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Covalagua
@@ -36,6 +62,7 @@ One of several caves in the area. 200m development into cliff face
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-ab085b23e3254525b7f1e04a3a4e4234
 - **System name:** Covalagua
 
 ### Location

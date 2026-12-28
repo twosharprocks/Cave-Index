@@ -8,6 +8,32 @@ tags:
 status: reference
 created: 2026-04-03
 updated: 2026-10-31
+id: "ci-d21ad9a9601d48b1ad62fd3b50a6d9fe"
+aliases: []
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Terayama Cave

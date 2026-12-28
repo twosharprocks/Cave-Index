@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Émergence de la Dragonnière"
   - "Dragonniére De Banne"
+id: "ci-bfafa19e64944cf38fef4cb5a04779aa"
 region: "[[France]]"
 state: "Occitanie"
 suburb: "Cabrerets"
@@ -28,6 +29,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dragonière
@@ -38,6 +63,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Émergence de la Dragonnière; Dragonniére De Banne
+- **ID:** ci-bfafa19e64944cf38fef4cb5a04779aa
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Izvir Bilpa"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1d4aaa2a856c4f5587dff6e39f4bd887"
 region: "[[Slovenia]]"
 suburb: "Kočevje"
 address: "918, Kočevje, SVN, 8342"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Izvir Bilpa
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1d4aaa2a856c4f5587dff6e39f4bd887
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - e3ec471e"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-ce3334062d324b3c8b0052fd5fcb0dba"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount McIntyre"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - e3ec471e
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-ce3334062d324b3c8b0052fd5fcb0dba
 
 ### Location
 

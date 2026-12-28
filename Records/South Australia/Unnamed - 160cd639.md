@@ -2,6 +2,8 @@
 title: "Unnamed - 160cd639"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-e2f07e8a38b547e9884a8e08ec652b51"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-03-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 160cd639
@@ -28,6 +54,7 @@ large depression ~100m diameter and 10m deep. No sign of rock or any
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-e2f07e8a38b547e9884a8e08ec652b51
 
 ### Location
 

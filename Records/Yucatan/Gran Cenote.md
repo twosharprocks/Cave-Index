@@ -2,6 +2,8 @@
 title: Gran Cenote
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-00374762c050427f946c0b53b467ee94"
 system_name: "Sac Actun"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gran Cenote
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-00374762c050427f946c0b53b467ee94
 - **System name:** Sac Actun
 
 ### Location

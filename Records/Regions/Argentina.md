@@ -1,12 +1,38 @@
 ---
 title: "Argentina"
 catalog-type: "region"
+aliases: []
+id: "ci-1b531ffb8dd34786857e20244e421ebc"
 region: "[[South America]]"
 tags:
   - caving
 status: seed
 created: 2026-09-11
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Argentina
@@ -16,6 +42,10 @@ updated: 2026-09-11
 Argentina is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-1b531ffb8dd34786857e20244e421ebc
 
 ### Location
 

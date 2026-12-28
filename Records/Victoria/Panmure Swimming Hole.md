@@ -2,6 +2,8 @@
 title: "Panmure Swimming Hole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-0e3a9cc2329442bb821bcf848a15e4df"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Panmure"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2024-07-24
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Panmure Swimming Hole
@@ -37,6 +63,7 @@ Wikipedia entry refers to freshwater spring nearby https://en.wikipedia.org/wiki
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-0e3a9cc2329442bb821bcf848a15e4df
 
 ### Location
 

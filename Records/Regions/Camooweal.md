@@ -1,6 +1,8 @@
 ---
 title: Camooweal
 catalog-type: region
+aliases: []
+id: "ci-7a4df577913b41d88fd490b81c0cd912"
 region:
 sub-region:
 smarttraveller: www.smartraveller.gov.au/destinations/
@@ -9,11 +11,39 @@ tags:
 status: seed
 created: 2025-11-02
 updated: 2025-11-02
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Camooweal
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7a4df577913b41d88fd490b81c0cd912
 
 ### Sources and verification
 

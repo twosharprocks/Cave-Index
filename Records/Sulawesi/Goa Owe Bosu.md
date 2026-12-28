@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Gua Owe Bosu"
+id: "ci-9ddb0657239c458b938e15e6fb7cb78a"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Goa Owe Bosu
@@ -34,6 +59,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Gua Owe Bosu
+- **ID:** ci-9ddb0657239c458b938e15e6fb7cb78a
 
 ### Location
 

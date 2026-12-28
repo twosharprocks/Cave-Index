@@ -2,6 +2,8 @@
 title: "Stick-Tomato Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-31da39d43ff449198ce4000b2d4af772"
 system_name: "Naracoorte Caves"
 region: "[[South Australia]]"
 sub-region: "[[Naracoorte Caves]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2024-01-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stick-Tomato Cave
@@ -39,6 +65,7 @@ From [https://www.naracoortecaves.sa.gov.au/discover/under-the-ground/stick-toma
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-31da39d43ff449198ce4000b2d4af772
 - **System name:** Naracoorte Caves
 
 ### Location

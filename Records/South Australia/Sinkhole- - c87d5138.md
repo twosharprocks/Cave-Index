@@ -2,6 +2,8 @@
 title: "Sinkhole- - c87d5138"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-aaecf97131034c22b0e61dc59b137138"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-05-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - c87d5138
@@ -32,6 +58,7 @@ BC 6/8/2023 : could not find any sign. Maybe destroyed
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-aaecf97131034c22b0e61dc59b137138
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Unnamed - d594bb2a"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-53e020b3b7194f25bceb61ec68cb4503"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-09-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - d594bb2a
@@ -31,6 +57,7 @@ BC 4/11/2023: Has some potential but needs a lot of clearing and is very high ab
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-53e020b3b7194f25bceb61ec68cb4503
 
 ### Location
 

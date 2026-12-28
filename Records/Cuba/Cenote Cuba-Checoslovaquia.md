@@ -3,6 +3,7 @@ title: "Cenote Cuba-Checoslovaquia"
 catalog-type: "cave"
 aliases:
   - "Casimba Cuba-Checoslovaquia"
+id: "ci-f57ed27c597f4db7847185b8d71fca24"
 region: "[[Cuba]]"
 verification: "researched"
 tags:
@@ -10,6 +11,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote Cuba-Checoslovaquia
@@ -27,6 +52,7 @@ The Cuban geosite declaration lists it as geosite 183 in the Sendero de las Roca
 ### Identification
 
 - **Aliases:** Casimba Cuba-Checoslovaquia
+- **ID:** ci-f57ed27c597f4db7847185b8d71fca24
 
 ### Location
 

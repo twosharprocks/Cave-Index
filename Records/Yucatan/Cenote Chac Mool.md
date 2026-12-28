@@ -2,6 +2,8 @@
 title: Cenote Chac Mool
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-67877467848740aba7ab786f9add2db1"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 state: Quintana Roo
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-11-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote Chac Mool
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-67877467848740aba7ab786f9add2db1
 
 ### Location
 

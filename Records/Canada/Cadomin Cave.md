@@ -2,6 +2,8 @@
 title: "Cadomin Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-951016864f034b7db91d6a8cf90b6366"
 region: "[[Canada]]"
 state: "Alberta"
 suburb: "Yellowhead County"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cadomin Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-951016864f034b7db91d6a8cf90b6366
 
 ### Location
 

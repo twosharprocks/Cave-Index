@@ -1,6 +1,8 @@
 ---
 title: "Poio"
 catalog-type: "cave"
+aliases: []
+id: "ci-a3e0dd8619b24625819ca3eeda8f320f"
 region: "[[Portugal]]"
 suburb: "Porto de Mós"
 address: "141, Rua General Trindade, Porto de Mós, PRT, 2485-133"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Poio
 
 ## Details
+
+### Identification
+
+- **ID:** ci-a3e0dd8619b24625819ca3eeda8f320f
 
 ### Location
 

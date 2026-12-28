@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Water Cave"
+id: "ci-035f639010774c27b7777e57a8a08d0d"
 system_name: "Cueva del Agua"
 region: "[[Spain]]"
 state: "Región de Murcia"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cueva Del Agua
@@ -42,6 +67,7 @@ Photogram
 
 - **Feature type:** Cave
 - **Aliases:** Water Cave
+- **ID:** ci-035f639010774c27b7777e57a8a08d0d
 - **System name:** Cueva del Agua
 
 ### Location

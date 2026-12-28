@@ -2,6 +2,8 @@
 title: "Sinkhole- - 554ffc07"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-b9664f94d489452cb0be3772ded09dfb"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - 554ffc07
@@ -33,6 +59,7 @@ BC 5/8/23 :Looks like just a pond, no sign of karst
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-b9664f94d489452cb0be3772ded09dfb
 
 ### Location
 

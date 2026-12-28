@@ -2,6 +2,8 @@
 title: "Cova des Coll - Surface Entrance (Location TBC)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-860605d1ef7b49dd902ef30984025d8a"
 region: "[[Spain]]"
 state: "Balearic Islands"
 suburb: "Balearic Islands"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova des Coll - Surface Entrance (Location TBC)
@@ -34,6 +60,7 @@ Estimated location of surface doline
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-860605d1ef7b49dd902ef30984025d8a
 
 ### Location
 

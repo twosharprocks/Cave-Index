@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "SolutionTube"
 aliases:
   - "Defense Bore"
+id: "ci-bccd8beb77d046e5bd4b22382624236b"
 system_name: "Cape Range"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # FFW-25
@@ -35,6 +60,7 @@ Water bore
 
 - **Feature type:** Solution Tube
 - **Aliases:** Defense Bore
+- **ID:** ci-bccd8beb77d046e5bd4b22382624236b
 - **System name:** Cape Range
 
 ### Location

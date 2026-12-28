@@ -2,6 +2,8 @@
 title: "Frosted Floor Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0a1ddc12d0a74a4fb3718397151447eb"
 reference: "K-11"
 system_name: "Kelly Hill Caves"
 region: "[[Australia]]"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Frosted Floor Cave
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0a1ddc12d0a74a4fb3718397151447eb
 - **Reference:** K-11
 - **System name:** Kelly Hill Caves
 

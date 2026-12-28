@@ -3,6 +3,7 @@ title: "Honeysuckle Sinkhole"
 catalog-type: "cave"
 aliases:
   - "\"Unnamed\" in LSECR"
+id: "ci-e132a0dc11344fdba903864bed461322"
 reference: "L0054"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Honeysuckle Sinkhole
@@ -29,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Aliases:** "Unnamed" in LSECR
+- **ID:** ci-e132a0dc11344fdba903864bed461322
 - **Reference:** L0054
 
 ### Location

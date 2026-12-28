@@ -1,6 +1,8 @@
 ---
 title: Dinaric Karst Belt
 catalog-type: region
+aliases: []
+id: "ci-c897552ce628464c91dc74b68f15a502"
 region:
 sub-region:
 map: https://www.google.com/maps/place/
@@ -12,6 +14,30 @@ tags:
 status: seed
 created: 2025-06-29
 updated: 2025-06-29
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dinaric Karst Belt
@@ -35,6 +61,10 @@ Spans the following countries:
 - [Italy](Italy.md) - northeastern edge near the Karst Plateau/Carso region, bordering Slovenia
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c897552ce628464c91dc74b68f15a502
 
 ### Sources and verification
 

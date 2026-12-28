@@ -2,6 +2,8 @@
 title: "Yubdura Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f9900f62d6a2456d9a3aa5ce08373aa9"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Shire of Dundas"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Yubdura Cave
@@ -35,6 +61,7 @@ Line into water - connects to Olwolgin?
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f9900f62d6a2456d9a3aa5ce08373aa9
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Dul Hraniczna"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-b130028853c74f54bdd37480899a320a"
 system_name: "Mine Hraniczna"
 region: "[[Czechia]]"
 state: "Olomouc Region"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2024-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dul Hraniczna
@@ -32,6 +58,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-b130028853c74f54bdd37480899a320a
 - **System name:** Mine Hraniczna
 
 ### Location

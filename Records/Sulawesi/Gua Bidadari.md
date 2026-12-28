@@ -2,6 +2,8 @@
 title: "Gua Bidadari"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-2936d3e8a9cd42519a8fa338cdcce706"
 system_name: "Goa Bidadari"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Bidadari
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-2936d3e8a9cd42519a8fa338cdcce706
 - **System name:** Goa Bidadari
 
 ### Location

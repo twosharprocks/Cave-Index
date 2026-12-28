@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - ba9097bf"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-e5c8b37e64674ff58d7ad71ea2b425a1"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Dismal Swamp"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - ba9097bf
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-e5c8b37e64674ff58d7ad71ea2b425a1
 
 ### Location
 

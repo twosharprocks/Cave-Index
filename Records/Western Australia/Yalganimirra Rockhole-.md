@@ -1,6 +1,8 @@
 ---
 title: "Yalganimirra Rockhole-"
 catalog-type: "cave"
+aliases: []
+id: "ci-a151a65581e64aafaf9fb4a29a1e78e6"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Mundrabilla"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Yalganimirra Rockhole-
 
 ## Details
+
+### Identification
+
+- **ID:** ci-a151a65581e64aafaf9fb4a29a1e78e6
 
 ### Location
 

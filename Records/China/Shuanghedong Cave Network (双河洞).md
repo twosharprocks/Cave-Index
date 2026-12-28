@@ -2,6 +2,8 @@
 title: "Shuanghedong Cave Network (双河洞)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-33b2c624f24c4ffb9c934b205708f53d"
 region: "[[China]]"
 state: "Guizhou"
 address: "Wèi Mìng Míng De Dào Lù, Guizhou, CHN, 563402"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Shuanghedong Cave Network (双河洞)
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-33b2c624f24c4ffb9c934b205708f53d
 
 ### Location
 

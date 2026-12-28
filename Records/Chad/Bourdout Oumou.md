@@ -2,6 +2,8 @@
 title: "Bourdout Oumou"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c866f70325ae41019e986a3221adbf52"
 region: "[[Chad]]"
 state: "Ennedi-Ouest"
 suburb: "Fada"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bourdout Oumou
@@ -29,6 +55,7 @@ Source: Wikipedia article [List of longest cave by country](https://en.wikipedia
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c866f70325ae41019e986a3221adbf52
 
 ### Location
 

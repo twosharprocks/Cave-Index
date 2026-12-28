@@ -1,6 +1,8 @@
 ---
 title: "Wangi Falls"
 catalog-type: "cave"
+aliases: []
+id: "ci-cb688f9cd6e54f45bf03cc3c6231c47c"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "Litchfield Park"
@@ -17,11 +19,39 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wangi Falls
 
 ## Details
+
+### Identification
+
+- **ID:** ci-cb688f9cd6e54f45bf03cc3c6231c47c
 
 ### Location
 

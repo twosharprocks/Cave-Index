@@ -1,6 +1,8 @@
 ---
 title: "Hole"
 catalog-type: "cave"
+aliases: []
+id: "ci-57d38cb6caaa44bdb944aa5405f8e9d2"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Carpenter Rocks"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hole
@@ -25,6 +51,10 @@ updated: 2026-10-13
 Marked on exploreoz EOTopo map, Identified by CA
 
 ## Details
+
+### Identification
+
+- **ID:** ci-57d38cb6caaa44bdb944aa5405f8e9d2
 
 ### Location
 

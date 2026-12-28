@@ -2,6 +2,8 @@
 title: "Paradise Springs"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6d99778bde0648f9b21a3a37658c2f6a"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Marion County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Paradise Springs
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6d99778bde0648f9b21a3a37658c2f6a
 
 ### Location
 

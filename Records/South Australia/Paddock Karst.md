@@ -1,6 +1,8 @@
 ---
 title: "Paddock Karst"
 catalog-type: "cave"
+aliases: []
+id: "ci-f8fa59a5053b4565a5e4b86689438958"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2024-04-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Paddock Karst
@@ -23,6 +49,10 @@ updated: 2026-10-13
 2024-April: Spotted from road by MW
 
 ## Details
+
+### Identification
+
+- **ID:** ci-f8fa59a5053b4565a5e4b86689438958
 
 ### Location
 

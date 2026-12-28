@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cave Flat"
+id: "ci-e43e56e7a3164c57a73cd22a2cf16365"
 system_name: "[[Burrinjuck Dam]]"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave Island
@@ -40,6 +65,7 @@ Numerous caves in area (see https://www.trimixdivers.com/trimix5/?page_id=4378)
 
 - **Feature type:** Cave
 - **Aliases:** Cave Flat
+- **ID:** ci-e43e56e7a3164c57a73cd22a2cf16365
 - **System name:** Burrinjuck Dam
 
 ### Location

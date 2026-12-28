@@ -2,6 +2,8 @@
 title: "Ngovo cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6eed6931fcac4658862787ab92ede04f"
 region: "[[Democratic Republic of Congo]]"
 state: "Kongo Central"
 suburb: "Mbanza-Ngungu"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ngovo cave
@@ -29,6 +55,7 @@ Source: Wikipedia article [List of longest cave by country](https://en.wikipedia
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6eed6931fcac4658862787ab92ede04f
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Log Na Sionna - Shannon Pot"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-921f2c2b3389494abaa087649aa3a2f9"
 region: "[[Ireland]]"
 suburb: "Glangevlin"
 address: "Derrylahan, Glangevlin, IRL"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Log Na Sionna - Shannon Pot
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-921f2c2b3389494abaa087649aa3a2f9
 
 ### Location
 

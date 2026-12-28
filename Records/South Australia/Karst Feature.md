@@ -1,6 +1,8 @@
 ---
 title: "Karst Feature"
 catalog-type: "cave"
+aliases: []
+id: "ci-552acbb704f14241a394f61c72553911"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Monbulla"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst Feature
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Suggested by CA
 
 ## Details
+
+### Identification
+
+- **ID:** ci-552acbb704f14241a394f61c72553911
 
 ### Location
 

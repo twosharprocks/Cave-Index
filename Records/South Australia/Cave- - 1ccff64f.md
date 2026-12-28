@@ -2,6 +2,8 @@
 title: "Cave- - 1ccff64f"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-ef1f34dbc9eb46fd8fc40d0e555e8b6f"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-24
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave- - 1ccff64f
@@ -28,6 +54,7 @@ Area identified by SW
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-ef1f34dbc9eb46fd8fc40d0e555e8b6f
 
 ### Location
 

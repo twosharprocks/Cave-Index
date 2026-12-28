@@ -2,6 +2,8 @@
 title: "Mount Shank Waterhole"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-27acdf0cf39943a4aa425d654a06b602"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mount Shank Waterhole
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-27acdf0cf39943a4aa425d654a06b602
 
 ### Location
 

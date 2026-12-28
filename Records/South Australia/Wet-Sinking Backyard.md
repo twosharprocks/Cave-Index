@@ -2,6 +2,8 @@
 title: "Wet-Sinking Backyard"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-fac00b0753474293ac2e3dc6733907f5"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wet-Sinking Backyard
@@ -31,6 +57,7 @@ This site is very close to the main "140deg" fissure line of the [Englebrecht's 
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-fac00b0753474293ac2e3dc6733907f5
 
 ### Location
 

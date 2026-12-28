@@ -2,6 +2,8 @@
 title: "Karst- - 2f89cb22"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-da493ab61fb04352bf4d1998ca964b3c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - 2f89cb22
@@ -28,6 +54,7 @@ SSE fracture line from Little Blue to One Tree to exposed limestone
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-da493ab61fb04352bf4d1998ca964b3c
 
 ### Location
 

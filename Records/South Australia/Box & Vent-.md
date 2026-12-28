@@ -1,6 +1,8 @@
 ---
 title: "Box & Vent-"
 catalog-type: "cave"
+aliases: []
+id: "ci-ba796de1472546c2a0c7c4df901aad6b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Box & Vent-
@@ -24,6 +50,10 @@ updated: 2026-10-13
 2021-Aug: MW spotted & photographed while visiting nearby forestry marks. Appears to be esky box sunk into ground with some sort of equipment inside (pump? switch?) with small chimney nearby (septic vent?) and four star pickets placed around box & chimney (no fence wire)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-ba796de1472546c2a0c7c4df901aad6b
 
 ### Location
 

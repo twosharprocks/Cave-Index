@@ -2,6 +2,8 @@
 title: "Hang Son Doong"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cf5a8035c93546c9a29e8bf2e16b1d03"
 region: "[[Vietnam]]"
 suburb: "Huyện Bố Trạch"
 address: "Huyện Bố Trạch, VNM"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hang Son Doong
@@ -29,6 +55,7 @@ World's largest cave by volume
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cf5a8035c93546c9a29e8bf2e16b1d03
 
 ### Location
 

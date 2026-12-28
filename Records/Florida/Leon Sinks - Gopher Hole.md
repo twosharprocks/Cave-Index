@@ -2,6 +2,8 @@
 title: "Leon Sinks - Gopher Hole"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-ade41daed6ad458fb0dbb61a71c167dc"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Leon County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Leon Sinks - Gopher Hole
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-ade41daed6ad458fb0dbb61a71c167dc
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Doline - ba4b3388"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-6ea9c510f12c4eb28a19e664329f1818"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount McIntyre"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Doline - ba4b3388
@@ -30,6 +56,7 @@ Checked 23-06-2023 by MW: Spotted from satellite imagery, visited on foot. Simpl
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-6ea9c510f12c4eb28a19e664329f1818
 
 ### Location
 

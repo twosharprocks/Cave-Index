@@ -5,6 +5,7 @@ feature_type: Cave
 aliases:
   - Lanto Cave
   - Goa Lanto
+id: "ci-0057a6a5ea7f4baaaaf7c5cb499b0dca"
 region: "[[Sulawesi]]"
 sub-region: "[[Baubau Island]]"
 state: South East Sulawesi
@@ -40,6 +41,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Lanto
@@ -55,6 +80,7 @@ Possible lead at southern end of cave (east side of rockpile) which leads up to 
 
 - **Feature type:** Cave
 - **Aliases:** Lanto Cave; Goa Lanto
+- **ID:** ci-0057a6a5ea7f4baaaaf7c5cb499b0dca
 
 ### Location
 

@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Devils Eye"
   - "Devils Ear"
+id: "ci-32e0eaab3ab9497d9401cc95993c2e18"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Gilchrist County"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ginnie Springs
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Devils Eye; Devils Ear
+- **ID:** ci-32e0eaab3ab9497d9401cc95993c2e18
 
 ### Location
 

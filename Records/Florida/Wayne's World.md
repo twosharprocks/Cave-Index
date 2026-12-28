@@ -2,6 +2,8 @@
 title: "Wayne's World"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a7f9ceec66504e199e6b575d3f2a5c8f"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Pasco County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wayne's World
@@ -30,6 +56,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a7f9ceec66504e199e6b575d3f2a5c8f
 
 ### Location
 

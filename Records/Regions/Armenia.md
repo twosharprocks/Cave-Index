@@ -1,6 +1,8 @@
 ---
 title: "Armenia"
 catalog-type: "region"
+aliases: []
+id: "ci-496da66392ae446bb34e30bd008745f3"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/armenia
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2025-11-03
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Armenia
@@ -32,6 +58,10 @@ Area of Interest: Vayots Dzor, Syunik, Tavush
 - Local geology and hydrology suggest **first-descent opportunities**, especially during spring melt (April–June).
 
 ## Details
+
+### Identification
+
+- **ID:** ci-496da66392ae446bb34e30bd008745f3
 
 ### Location
 

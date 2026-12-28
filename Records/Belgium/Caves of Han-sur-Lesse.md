@@ -2,6 +2,8 @@
 title: "Caves of Han-sur-Lesse"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-aa11a12b3f5546e0b4311efeeec9bc29"
 region: "[[Belgium]]"
 state: "Wallonia"
 suburb: "Namur"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Caves of Han-sur-Lesse
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-aa11a12b3f5546e0b4311efeeec9bc29
 
 ### Location
 

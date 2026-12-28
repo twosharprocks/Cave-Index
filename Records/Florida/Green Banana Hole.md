@@ -2,6 +2,8 @@
 title: "Green Banana Hole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-44cd4ba541d344f8a464246f3efb13de"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 latitude: 26.80119000000002
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Green Banana Hole
@@ -30,6 +56,7 @@ Rim @47m, bottom @130m
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-44cd4ba541d344f8a464246f3efb13de
 
 ### Location
 

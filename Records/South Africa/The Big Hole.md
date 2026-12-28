@@ -6,6 +6,7 @@ aliases:
   - "Kimberley Mine"
   - "Tim Kuilmine"
   - "Groot Gat"
+id: "ci-109fe6cba67f48dc92ec494d8b72ad42"
 region: "[[South Africa]]"
 state: "Northern Cape"
 suburb: "Cecil Sussman"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-08-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Big Hole
@@ -39,6 +64,7 @@ Max depth 40m
 
 - **Feature type:** Sinkhole
 - **Aliases:** Kimberley Mine; Tim Kuilmine; Groot Gat
+- **ID:** ci-109fe6cba67f48dc92ec494d8b72ad42
 
 ### Location
 

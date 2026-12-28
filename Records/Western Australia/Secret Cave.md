@@ -2,6 +2,8 @@
 title: "Secret Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-180d63bc85ae48f88a1a11a1ebf18f55"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-04-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Secret Cave
@@ -30,6 +56,7 @@ BC (5/2023) Large rectangular collapse approx 40x15m. Has multiple ways down wit
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-180d63bc85ae48f88a1a11a1ebf18f55
 
 ### Location
 

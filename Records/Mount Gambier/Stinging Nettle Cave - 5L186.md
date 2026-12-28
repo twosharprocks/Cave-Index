@@ -33,6 +33,31 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+id: "ci-f6b4ae5f65b0453d8fe1459c9cea7b70"
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stinging Nettle Cave - 5L186

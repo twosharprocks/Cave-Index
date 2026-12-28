@@ -24,6 +24,32 @@ tags:
 status: seed
 created: 2023-06-15
 updated: 2026-10-13
+id: "ci-95ef1b6594b44d5f8dbcd14c4d7db14e"
+aliases: []
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dos Palmas

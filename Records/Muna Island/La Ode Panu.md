@@ -2,6 +2,8 @@
 title: La Ode Panu
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-da28e3c6695e4d28bf49b0bd1d9a6fe9"
 region: "[[Sulawesi]]"
 sub-region: "[[Muna Island]]"
 suburb: Muna
@@ -35,6 +37,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # La Ode Panu
@@ -44,6 +70,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-da28e3c6695e4d28bf49b0bd1d9a6fe9
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Solomon Islands"
 catalog-type: "region"
+aliases: []
+id: "ci-73f49bd15b21484e96d1ef4563c86d36"
 region: "[[Oceania]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/solomon-islands
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-19
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Solomon Islands
@@ -21,6 +47,10 @@ Guadalcanal & Choiseul Karst
 - **Best Season:** May to October.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-73f49bd15b21484e96d1ef4563c86d36
 
 ### Location
 

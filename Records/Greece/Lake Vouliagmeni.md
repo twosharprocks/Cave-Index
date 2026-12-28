@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Vouliagmeni Cave"
+id: "ci-9edb2e96c8444fddbe5fb9e24e103f93"
 region: "[[Greece]]"
 state: "Decentralized Administration of Attica"
 suburb: "Attica"
@@ -28,6 +29,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lake Vouliagmeni
@@ -42,6 +67,7 @@ Two different holes - one incredibly dangerous, the other safe for recreational 
 
 - **Feature type:** Cave
 - **Aliases:** Vouliagmeni Cave
+- **ID:** ci-9edb2e96c8444fddbe5fb9e24e103f93
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Gouffre de Friouato"
+id: "ci-9786ba3e679b46a3be259210bdf8b350"
 region: "[[Morocco]]"
 state: "فاس - مكناس"
 suburb: "باب بودير"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Friouato Caves
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Gouffre de Friouato
+- **ID:** ci-9786ba3e679b46a3be259210bdf8b350
 
 ### Location
 

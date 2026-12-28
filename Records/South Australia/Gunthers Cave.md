@@ -2,6 +2,8 @@
 title: "Gunthers Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9206e3f4727d48678af20bfd39f424e8"
 reference: "L1062"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gunthers Cave
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9206e3f4727d48678af20bfd39f424e8
 - **Reference:** L1062
 
 ### Location

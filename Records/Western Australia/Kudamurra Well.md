@@ -7,6 +7,7 @@ aliases:
   - "C-25"
   - "C25"
   - "Kuddamurra Well"
+id: "ci-900387fa836e4d4f9c23c5bcb263ddfe"
 system_name: "Cape Range"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kudamurra Well
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** 6C-25; C-25; C25; Kuddamurra Well
+- **ID:** ci-900387fa836e4d4f9c23c5bcb263ddfe
 - **System name:** Cape Range
 
 ### Location

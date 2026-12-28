@@ -2,6 +2,8 @@
 title: "Water-filled Solution tube"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-31b12a2124ca4fddb6d9e92dcd216968"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Compton"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-05-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Water-filled Solution tube
@@ -34,6 +60,7 @@ MW / BC : hole with water to top.
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-31b12a2124ca4fddb6d9e92dcd216968
 
 ### Location
 

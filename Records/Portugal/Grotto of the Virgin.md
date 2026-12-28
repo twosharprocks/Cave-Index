@@ -2,6 +2,8 @@
 title: "Grotto of the Virgin"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0cdf3871a2d6427face312b31cf8cc23"
 region: "[[Portugal]]"
 suburb: "Sintra"
 address: "20, Estrada da Pena, Sintra, PRT, 2710-609"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotto of the Virgin
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0cdf3871a2d6427face312b31cf8cc23
 
 ### Location
 

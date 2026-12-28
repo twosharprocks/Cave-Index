@@ -2,6 +2,8 @@
 title: "Unnamed feature - c274220a"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-1037e714c6c74970b00d562446b2e863"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caroline"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-11-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed feature - c274220a
@@ -29,6 +55,7 @@ BC 4/11/2023: Small rocky entrance, nothing interesting
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-1037e714c6c74970b00d562446b2e863
 
 ### Location
 

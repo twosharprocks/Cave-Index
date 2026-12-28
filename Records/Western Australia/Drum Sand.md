@@ -2,6 +2,8 @@
 title: "Drum Sand"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-9613e3f1af394ea1b6c190b5e83961fd"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-05-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Drum Sand
@@ -35,6 +61,7 @@ Ground is flat but stamping you hear a hollow underneath. Dug down about 1.5m an
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-9613e3f1af394ea1b6c190b5e83961fd
 
 ### Location
 

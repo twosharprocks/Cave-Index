@@ -2,6 +2,8 @@
 title: "Green Grotto Caves"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7e761f1c095543ae817b5e50c8ec40c5"
 region: "[[Jamaica]]"
 state: "St. Ann Parish"
 address: "A1, A1, St. Ann Parish, JAM"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Green Grotto Caves
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7e761f1c095543ae817b5e50c8ec40c5
 
 ### Location
 

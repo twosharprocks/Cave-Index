@@ -2,6 +2,8 @@
 title: "Ben Hall's Cave"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-4d58e8058454438195287a9f1e439800"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Piney Range"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ben Hall's Cave
@@ -32,6 +58,7 @@ Reported to be little more than a rocky overhang
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-4d58e8058454438195287a9f1e439800
 
 ### Location
 

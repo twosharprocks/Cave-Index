@@ -5,6 +5,7 @@ feature_type: "Sinkhole"
 aliases:
   - "Nimby Nimby"
   - "Ngambingambi"
+id: "ci-a7d9b400bade4840821fcec4cc970459"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "McArthur"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2024-11-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Numby Numby
@@ -34,6 +59,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Nimby Nimby; Ngambingambi
+- **ID:** ci-a7d9b400bade4840821fcec4cc970459
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Kowary Uranium Mine"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-050b8653e39b474890194afc259ab955"
 region: "[[Poland]]"
 state: "Woj. Dolnośląskie"
 suburb: "Kowary"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kowary Uranium Mine
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-050b8653e39b474890194afc259ab955
 
 ### Location
 

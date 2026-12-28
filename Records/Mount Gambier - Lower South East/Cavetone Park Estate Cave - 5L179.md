@@ -2,6 +2,8 @@
 title: "Cavetone Park Estate Cave - 5L179"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d48fae4c048c4bc9976b6d98ef3e1d8c"
 reference: "L0179"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2025-11-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cavetone Park Estate Cave - 5L179
@@ -39,6 +65,7 @@ Checked DEC2022 - Found sign reading "L940", dropped down 6m solution tube, iden
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d48fae4c048c4bc9976b6d98ef3e1d8c
 - **Reference:** L0179
 
 ### Location

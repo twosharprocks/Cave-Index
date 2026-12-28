@@ -2,6 +2,8 @@
 title: "Other Riverside Cave-"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-019a1277f0bb443b8fb21831956f1e69"
 system_name: "Glenelg River"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2025-04-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Other Riverside Cave-
@@ -31,6 +57,7 @@ Vague description of caves on the other side of the Glenelg river from G14 ([Gra
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-019a1277f0bb443b8fb21831956f1e69
 - **System name:** Glenelg River
 
 ### Location

@@ -2,6 +2,8 @@
 title: "River Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d3dd40130e44440a98d780559f4d7dae"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Arrowsmith"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # River Cave
@@ -28,6 +54,7 @@ Location from Arrowsmith Hydrogen Project Assessment paper
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d3dd40130e44440a98d780559f4d7dae
 
 ### Location
 

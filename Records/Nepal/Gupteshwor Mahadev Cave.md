@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Patale Chango"
   - "गुप्तेश्वर महादेव गुफा"
+id: "ci-8678a7323e224b2ca4de7623ff0c7b78"
 region: "[[Nepal]]"
 state: "Gandaki Province"
 suburb: "Kaski"
@@ -20,6 +21,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gupteshwor Mahadev Cave
@@ -30,6 +55,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Patale Chango; गुप्तेश्वर महादेव गुफा
+- **ID:** ci-8678a7323e224b2ca4de7623ff0c7b78
 
 ### Location
 

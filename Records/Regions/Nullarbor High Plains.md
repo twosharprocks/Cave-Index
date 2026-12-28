@@ -1,12 +1,38 @@
 ---
 title: "Nullarbor High Plains"
 catalog-type: "region"
+aliases: []
+id: "ci-c8b89b518fc245e29db19f956a197f37"
 region: "[[Western Australia]]"
 tags:
   - caving
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nullarbor High Plains
@@ -20,6 +46,10 @@ Invite Robyn, Mikko, Yoshi out to Roe/Cocklebiddy?
 First Timer Trips: Weebubbie, Murra, Burnabbie, Tommy Graham's
 
 ## Details
+
+### Identification
+
+- **ID:** ci-c8b89b518fc245e29db19f956a197f37
 
 ### Location
 

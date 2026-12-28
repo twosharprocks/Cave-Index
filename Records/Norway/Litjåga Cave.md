@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Litjaga Cave"
+id: "ci-7130149f32344c3f8e42498cac1b2f66"
 system_name: "Litjåga grotte"
 region: "[[Norway]]"
 state: "Nordland"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-28
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Litjåga Cave
@@ -37,6 +62,7 @@ Suunto's first-person account places the cave in Nordland. The saved Facebook vi
 
 - **Feature type:** Cave
 - **Aliases:** Litjaga Cave
+- **ID:** ci-7130149f32344c3f8e42498cac1b2f66
 - **System name:** Litjåga grotte
 
 ### Location

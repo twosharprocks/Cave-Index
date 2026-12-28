@@ -2,6 +2,8 @@
 title: "Litjåga"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-bb7e2675f018459f835a6a43232b260d"
 region: "[[Norway]]"
 state: "Nordland"
 suburb: "Storforsheia"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Litjåga
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-bb7e2675f018459f835a6a43232b260d
 
 ### Location
 

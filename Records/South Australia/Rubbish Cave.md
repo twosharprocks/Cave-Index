@@ -2,6 +2,8 @@
 title: "Rubbish Cave"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-8ab24f563efd477a88d8bf72bbf5a5d9"
 reference: "L0045"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rubbish Cave
@@ -33,6 +59,7 @@ Feature destroyed
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-8ab24f563efd477a88d8bf72bbf5a5d9
 - **Reference:** L0045
 
 ### Location

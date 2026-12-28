@@ -2,6 +2,8 @@
 title: "Felicitas"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-b124c70d134a491a9e702401b9c9d706"
 region: "[[Germany]]"
 state: "Nordrhein-Westfalen"
 suburb: "Schmallenberg"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Felicitas
@@ -35,6 +61,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-b124c70d134a491a9e702401b9c9d706
 
 ### Location
 

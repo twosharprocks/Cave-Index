@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Ispinigoli Cave"
+id: "ci-da5143ab04ea4a7ab460b900eb958473"
 region: "[[Italy]]"
 state: "Sardinia"
 suburb: "Province of Nuoro"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-08-20
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta di Ispinigoli
@@ -34,6 +59,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Ispinigoli Cave
+- **ID:** ci-da5143ab04ea4a7ab460b900eb958473
 
 ### Location
 

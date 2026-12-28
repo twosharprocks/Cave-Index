@@ -1,12 +1,38 @@
 ---
 title: Cave Regions
 catalog-type: index
+aliases: []
+id: "ci-f5410282922945418d855260652fad56"
 tags:
   - expeditions
   - caving
 status: seed
 created: 2026-06-19
 updated: 2026-10-22
+schema_version: 1
+entity_type: index
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave Regions
@@ -19,6 +45,12 @@ Cave regions are organised from broad geography down to country pages, local cav
 - [ASF KID](http://kid.caves.org.au/kid/users/search/standard)
 - [MapCarta](https://mapcarta.com/)
 - [Google Earth](https://earth.google.com/web/)
+
+## Details
+
+### Identification
+
+- **ID:** ci-f5410282922945418d855260652fad56
 
 ## [Africa](Africa.md)
 

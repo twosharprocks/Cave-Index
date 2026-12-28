@@ -1,6 +1,8 @@
 ---
 title: "Woodendinna Spring"
 catalog-type: "cave"
+aliases: []
+id: "ci-ffa851441fa846b48207148133d60a08"
 system_name: "Nurrina Station"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Woodendinna Spring
@@ -23,6 +49,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-ffa851441fa846b48207148133d60a08
 - **System name:** Nurrina Station
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Hole Covered By Tin"
 catalog-type: "cave"
+aliases: []
+id: "ci-6b1f971d8a9843d1bdb9a1bda4630bd9"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hole Covered By Tin
@@ -26,6 +52,10 @@ updated: 2026-10-13
 Hole identified by CA
 
 ## Details
+
+### Identification
+
+- **ID:** ci-6b1f971d8a9843d1bdb9a1bda4630bd9
 
 ### Location
 

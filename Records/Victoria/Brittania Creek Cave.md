@@ -2,6 +2,8 @@
 title: "Brittania Creek Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c57b5a0213464cf89876da55dc8c1b54"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Wesburn"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-01-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Brittania Creek Cave
@@ -32,6 +58,7 @@ Brittania Creek Cave is a unique attraction within the Great Forest National Par
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c57b5a0213464cf89876da55dc8c1b54
 
 ### Location
 

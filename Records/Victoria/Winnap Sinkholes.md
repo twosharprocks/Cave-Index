@@ -2,6 +2,8 @@
 title: "Winnap Sinkholes"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-aca0efc2653048bba6782c33c316a2dc"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-06-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Winnap Sinkholes
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-aca0efc2653048bba6782c33c316a2dc
 
 ### Location
 

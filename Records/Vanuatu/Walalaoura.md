@@ -2,6 +2,8 @@
 title: "Walalaoura"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d2c4018fb86a473cb5667a2a4f08f6c4"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "West Malo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Walalaoura
@@ -31,6 +57,7 @@ Length : 40m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d2c4018fb86a473cb5667a2a4f08f6c4
 
 ### Location
 

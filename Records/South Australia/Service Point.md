@@ -2,6 +2,8 @@
 title: "Service Point"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-196947d4a5bf489abbb4eebc97116fcf"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wandilo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Service Point
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-196947d4a5bf489abbb4eebc97116fcf
 
 ### Location
 

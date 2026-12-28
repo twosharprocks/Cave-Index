@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - b30fad73"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-8f01fbed62564ec7934227f5b2ae65f0"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Joanna"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - b30fad73
@@ -32,6 +58,7 @@ MW visited on foot: Limestone outcrop covered in prickle bush with 0.3m limeston
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-8f01fbed62564ec7934227f5b2ae65f0
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "L0254"
+id: "ci-c9226644325b47f9a414c4d1e6d12205"
 reference: "L0254"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Battle-Axe Cave
@@ -40,6 +65,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** L0254
+- **ID:** ci-c9226644325b47f9a414c4d1e6d12205
 - **Reference:** L0254
 
 ### Location

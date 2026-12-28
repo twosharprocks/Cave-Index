@@ -8,6 +8,7 @@ aliases:
   - "J3"
   - "6J-3"
   - "6J3"
+id: "ci-2427aae44f0745c9a745073a7e6db8a5"
 reference: "6J-3"
 system_name: "[[Drovers Cave]] National Park"
 region: "[[Australia]]"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Moorba Cave
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Guano Cave; Moora Cave; J3; 6J-3; 6J3
+- **ID:** ci-2427aae44f0745c9a745073a7e6db8a5
 - **Reference:** 6J-3
 - **System name:** Drovers Cave National Park
 

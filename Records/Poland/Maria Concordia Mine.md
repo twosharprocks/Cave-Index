@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Mine"
 aliases:
   - "Kopalnia Maria Concordia"
+id: "ci-3b8a32aad4d14b8ba9e11fdca2351f34"
 region: "[[Poland]]"
 state: "Lower Silesian Voivodeship"
 suburb: "Wrocław County"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Maria Concordia Mine
@@ -34,6 +59,7 @@ updated: 2026-10-13
 
 - **Feature type:** Mine
 - **Aliases:** Kopalnia Maria Concordia
+- **ID:** ci-3b8a32aad4d14b8ba9e11fdca2351f34
 
 ### Location
 

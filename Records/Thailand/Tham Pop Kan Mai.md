@@ -2,6 +2,8 @@
 title: "Tham Pop Kan Mai"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-2564221bd2024c47a9d9bd2c102a2df9"
 reference: "KR0134"
 region: "[[Thailand]]"
 state: "Krabi"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tham Pop Kan Mai
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-2564221bd2024c47a9d9bd2c102a2df9
 - **Reference:** KR0134
 
 ### Location

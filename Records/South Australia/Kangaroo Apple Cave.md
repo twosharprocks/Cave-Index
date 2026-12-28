@@ -2,6 +2,8 @@
 title: "Kangaroo Apple Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-39815e4229ba4f7c8330994c65985069"
 reference: "L0339"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kangaroo Apple Cave
@@ -33,6 +59,7 @@ BC: 2m drop into open cavern leading to a 7 meter cave about 1m wide and 1.5m hi
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-39815e4229ba4f7c8330994c65985069
 - **Reference:** L0339
 
 ### Location

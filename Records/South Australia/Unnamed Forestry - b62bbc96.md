@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - b62bbc96"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-0791266f953f4a1c87640174d8583b35"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wandilo"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - b62bbc96
@@ -31,6 +57,7 @@ BC 4/11/2023: 1m deep depression.  No sign of karst or entrance
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-0791266f953f4a1c87640174d8583b35
 
 ### Location
 

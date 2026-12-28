@@ -1,6 +1,8 @@
 ---
 title: "Luis Piedra Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-b23a17cf7e4a469cbedc0304e2e0bcb2"
 region: "[[Cuba]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Luis Piedra Cave
@@ -21,6 +47,10 @@ Flooded cave near Quivicán, Cuba.
 A Cuban cave diving federation report lists Luis Piedra among explored flooded caves near Quivicán, with approximately 700 m of installed line at the time of that report. A biological study records cavefish specimens from Luis Piedra collected in 1993. These are historical observations, not current survey figures.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b23a17cf7e4a469cbedc0304e2e0bcb2
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 8fc122e9"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-b7b9d92219f14cac8acc38141e28e0e8"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Poolaijelo"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 8fc122e9
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-b7b9d92219f14cac8acc38141e28e0e8
 
 ### Location
 

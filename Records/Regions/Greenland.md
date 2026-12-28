@@ -1,6 +1,8 @@
 ---
 title: "Greenland"
 catalog-type: "region"
+aliases: []
+id: "ci-97019150aa214ec2a93f5f999632339d"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/denmark
 tags:
@@ -8,11 +10,39 @@ tags:
 status: seed
 created: "2025-12-19"
 updated: "2026-10-22"
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Greenland
 
 ## Details
+
+### Identification
+
+- **ID:** ci-97019150aa214ec2a93f5f999632339d
 
 ### Location
 

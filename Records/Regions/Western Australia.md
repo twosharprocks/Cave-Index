@@ -1,12 +1,38 @@
 ---
 title: "Western Australia"
 catalog-type: "region"
+aliases: []
+id: "ci-cb058a673327444ba93e74636760f24b"
 region: "[[Australia]]"
 tags:
   - caving
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Western Australia
@@ -24,6 +50,10 @@ updated: 2026-09-11
 	- [Kija Blue](https://www.cavediving.net.au/index.php/siteinfo/?site=60)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-cb058a673327444ba93e74636760f24b
 
 ### Location
 

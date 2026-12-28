@@ -2,6 +2,8 @@
 title: "Alviela Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c7f889d75eb84cbab33614d4b5e96268"
 region: "[[Portugal]]"
 state: "Santarém District"
 suburb: "Alcanena"
@@ -30,6 +32,30 @@ tags:
 status: seed
 created: 2025-09-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Alviela Cave
@@ -39,6 +65,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c7f889d75eb84cbab33614d4b5e96268
 
 ### Location
 

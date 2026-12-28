@@ -2,6 +2,8 @@
 title: "Dornoch River Head"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7ab5bbf398ea457dae995c2a993a8a16"
 system_name: "Dornoch River"
 region: "[[Jamaica]]"
 state: "St. Ann Parish"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2024-12-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dornoch River Head
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7ab5bbf398ea457dae995c2a993a8a16
 - **System name:** Dornoch River
 
 ### Location

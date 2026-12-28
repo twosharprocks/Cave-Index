@@ -2,6 +2,8 @@
 title: "The Lips"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-d2d9a3f2b3d3426ba86fba379c7b6c2b"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Citrus County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # The Lips
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-d2d9a3f2b3d3426ba86fba379c7b6c2b
 
 ### Location
 

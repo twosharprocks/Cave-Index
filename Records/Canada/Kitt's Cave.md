@@ -2,6 +2,8 @@
 title: "Kitt's Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b5b9828307c844af9d1fbd36dc7e5ec5"
 region: "[[Canada]]"
 state: "New Brunswick"
 suburb: "Hammond"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kitt's Cave
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b5b9828307c844af9d1fbd36dc7e5ec5
 
 ### Location
 

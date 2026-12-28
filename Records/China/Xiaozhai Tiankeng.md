@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Xiaozhai Heavenly Pit"
+id: "ci-8b13b8e9aacb48ab96e795e38b634bfc"
 region: "[[China]]"
 address: "CHN"
 latitude: 30.75062300000002
@@ -17,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-07
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Xiaozhai Tiankeng
@@ -31,6 +56,7 @@ World's deepest sinkhole
 
 - **Feature type:** Sinkhole
 - **Aliases:** Xiaozhai Heavenly Pit
+- **ID:** ci-8b13b8e9aacb48ab96e795e38b634bfc
 
 ### Location
 

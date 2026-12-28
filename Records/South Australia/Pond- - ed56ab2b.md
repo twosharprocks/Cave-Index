@@ -2,6 +2,8 @@
 title: "Pond- - ed56ab2b"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-e7627d75c7134e49ba213e6a720d74c3"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Eight Mile Creek"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pond- - ed56ab2b
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-e7627d75c7134e49ba213e6a720d74c3
 
 ### Location
 

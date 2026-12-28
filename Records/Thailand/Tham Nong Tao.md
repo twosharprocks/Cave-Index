@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Turtle Swamp Cave"
   - "Turtle Cave"
+id: "ci-f812cbd300e24d6f963b376e2c097cbf"
 region: "[[Thailand]]"
 state: "Krabi"
 suburb: "Ao Luek District"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2025-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tham Nong Tao
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Turtle Swamp Cave; Turtle Cave
+- **ID:** ci-f812cbd300e24d6f963b376e2c097cbf
 
 ### Location
 

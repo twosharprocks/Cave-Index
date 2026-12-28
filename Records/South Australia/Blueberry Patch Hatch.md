@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Sellicks Hill Quarry"
+id: "ci-d011a8c6a68e498381753d5dcdc36423"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Sellicks Hill"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blueberry Patch Hatch
@@ -35,6 +60,7 @@ Coordinates from Reddit - location is far from Sellicks Hill and possibly someth
 
 - **Feature type:** Cave
 - **Aliases:** Sellicks Hill Quarry
+- **ID:** ci-d011a8c6a68e498381753d5dcdc36423
 
 ### Location
 

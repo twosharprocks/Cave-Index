@@ -1,6 +1,8 @@
 ---
 title: "South Africa"
 catalog-type: "region"
+aliases: []
+id: "ci-79ce1323a055483b8f8eead8218c69dd"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/south-africa
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # South Africa
@@ -17,6 +43,10 @@ updated: 2026-09-11
 Talk to Ebi Hussain
 
 ## Details
+
+### Identification
+
+- **ID:** ci-79ce1323a055483b8f8eead8218c69dd
 
 ### Location
 

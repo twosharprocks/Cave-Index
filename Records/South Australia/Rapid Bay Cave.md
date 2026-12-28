@@ -2,6 +2,8 @@
 title: "Rapid Bay Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-449d81e0d9dd4f82ac15e7b244d8f30b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Rapid Bay"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rapid Bay Cave
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-449d81e0d9dd4f82ac15e7b244d8f30b
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Junction Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8bb5db6e754d46f3a704e10bf1840d85"
 system_name: "[[Wombeyan Caves]]"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Junction Cave
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8bb5db6e754d46f3a704e10bf1840d85
 - **System name:** Wombeyan Caves
 
 ### Location

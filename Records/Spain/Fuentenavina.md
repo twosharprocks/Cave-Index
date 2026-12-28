@@ -2,6 +2,8 @@
 title: "Fuentenavina"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-3c03af756fa84c438a1ca60a1cff741a"
 system_name: "Bocanegra"
 region: "[[Spain]]"
 state: "Castile-La Mancha"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fuentenavina
@@ -36,6 +62,7 @@ Benches near entrance points
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-3c03af756fa84c438a1ca60a1cff741a
 - **System name:** Bocanegra
 
 ### Location

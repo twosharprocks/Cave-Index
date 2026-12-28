@@ -2,6 +2,8 @@
 title: "Natural Spring"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-785da5bc32c84118bc281b937b8123c1"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Dartmoor"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Natural Spring
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-785da5bc32c84118bc281b937b8123c1
 
 ### Location
 

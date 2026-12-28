@@ -2,6 +2,8 @@
 title: "Blue Hole of Dahab"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-f12ce7f0b4cd4c329ebc9808e1a362e7"
 region: "[[Egypt]]"
 suburb: "دهب"
 address: "دهب, EGY"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blue Hole of Dahab
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-f12ce7f0b4cd4c329ebc9808e1a362e7
 
 ### Location
 

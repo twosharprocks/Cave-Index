@@ -2,6 +2,8 @@
 title: "Moko Morete - 2nd Entrance-"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-30178b2607b04968b54e5d17bf0d2953"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-09-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Moko Morete - 2nd Entrance-
@@ -29,6 +55,7 @@ Suspected point where [Moko Morete](../Muna%20Island/Moko%20Morete.md) surfaces 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-30178b2607b04968b54e5d17bf0d2953
 
 ### Location
 

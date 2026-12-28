@@ -2,6 +2,8 @@
 title: "Unnamed - beb881e5"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-e30c02ff2760466dbb6e6e3397e73c39"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2026-01-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - beb881e5
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-e30c02ff2760466dbb6e6e3397e73c39
 
 ### Location
 

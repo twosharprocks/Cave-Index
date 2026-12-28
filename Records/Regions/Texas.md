@@ -1,6 +1,8 @@
 ---
 title: "Texas"
 catalog-type: "region"
+aliases: []
+id: "ci-5d800c64c23f4d72a261c9cc09637546"
 region: "[[United States]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Texas
@@ -18,6 +44,10 @@ updated: 2026-09-11
 * Matt Carricka "Off The Ranch" (Invites cave explorers) [YouTube](https://www.youtube.com/watch?v=se0fSoDddL4&list=WL&index=13) and exploring wet tunnels [YouTube](https://www.youtube.com/watch?v=sYOCJz72zhU&list=WL&index=14)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-5d800c64c23f4d72a261c9cc09637546
 
 ### Location
 

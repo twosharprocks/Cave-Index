@@ -2,6 +2,8 @@
 title: "Qattine Azar"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a954e0fdeb2f46d48871686b146c8740"
 system_name: "Qattine Azar"
 region: "[[Lebanon]]"
 state: "جبل لبنان"
@@ -25,6 +27,30 @@ tags:
 status: seed
 created: 2024-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Qattine Azar
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a954e0fdeb2f46d48871686b146c8740
 - **System name:** Qattine Azar
 
 ### Location

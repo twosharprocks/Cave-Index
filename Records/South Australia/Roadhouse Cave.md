@@ -2,6 +2,8 @@
 title: "Roadhouse Cave"
 catalog-type: "cave"
 feature_type: "Destroyed"
+aliases: []
+id: "ci-e4872cdc0cff485586ef0f614c12eb13"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Nullarbor"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-07-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Roadhouse Cave
@@ -34,6 +60,7 @@ No cave, just a tree with lots of rubbish and drums
 ### Identification
 
 - **Feature type:** Destroyed
+- **ID:** ci-e4872cdc0cff485586ef0f614c12eb13
 
 ### Location
 

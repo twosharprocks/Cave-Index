@@ -1,6 +1,8 @@
 ---
 title: "Algar Seco"
 catalog-type: "cave"
+aliases: []
+id: "ci-7ad3d4f3f48a4ea4ad8a2f3da2d1279c"
 region: "[[Portugal]]"
 suburb: "Lagoa"
 address: "Estrada do Algar Seco, Lagoa, PRT, 8400-526"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Algar Seco
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7ad3d4f3f48a4ea4ad8a2f3da2d1279c
 
 ### Location
 

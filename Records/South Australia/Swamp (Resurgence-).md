@@ -1,6 +1,8 @@
 ---
 title: "Swamp (Resurgence-)"
 catalog-type: "cave"
+aliases: []
+id: "ci-d5bf19572d414281a9fcf80a993b4dac"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2025-04-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Swamp (Resurgence-)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-d5bf19572d414281a9fcf80a993b4dac
 
 ### Location
 

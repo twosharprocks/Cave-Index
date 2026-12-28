@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "CT12 (according to GUE?)"
+id: "ci-240e5e6423944fe89f392eba22052d02"
 system_name: "Cala del Moraig"
 region: "[[Spain]]"
 state: "Comunidad Valenciana"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Moraig - Location TBC
@@ -37,6 +62,7 @@ Location not exact - source local information for confirmation
 
 - **Feature type:** Cave
 - **Aliases:** CT12 (according to GUE?)
+- **ID:** ci-240e5e6423944fe89f392eba22052d02
 - **System name:** Cala del Moraig
 
 ### Location

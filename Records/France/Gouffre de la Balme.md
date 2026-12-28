@@ -2,6 +2,8 @@
 title: "Gouffre de la Balme"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-23be59c2fe54478cb26b134334dc8d13"
 region: "[[France]]"
 state: "Auvergne-Rhône-Alpes"
 suburb: "La Balme-les-Grottes"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gouffre de la Balme
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-23be59c2fe54478cb26b134334dc8d13
 
 ### Location
 

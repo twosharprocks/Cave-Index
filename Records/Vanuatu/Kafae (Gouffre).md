@@ -2,6 +2,8 @@
 title: "Kafae (Gouffre)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fb4ac450ed9546a89a9124608f66a605"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "West Santo"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kafae (Gouffre)
@@ -30,6 +56,7 @@ Length : Nonem
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fb4ac450ed9546a89a9124608f66a605
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Underground Lake Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-bb623e76472f406ba7ab5e6f2af4299d"
 region: "[[Canada]]"
 state: "New Brunswick"
 suburb: "Hillsborough Parish"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Underground Lake Cave
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-bb623e76472f406ba7ab5e6f2af4299d
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Rotal (Gouffre)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-bff9e6bef9754ba2a1a8fbba1960fb84"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "East Santo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rotal (Gouffre)
@@ -31,6 +57,7 @@ Length : 86m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-bff9e6bef9754ba2a1a8fbba1960fb84
 
 ### Location
 

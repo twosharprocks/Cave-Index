@@ -6,6 +6,7 @@ aliases:
   - "Pub Paddock"
   - "Mt Burr Bat"
   - "L70"
+id: "ci-81720cdd9cf64a68b259b019f6203fa8"
 reference: "L0070"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mount Burr Cave - L70
@@ -36,6 +61,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Pub Paddock; Mt Burr Bat; L70
+- **ID:** ci-81720cdd9cf64a68b259b019f6203fa8
 - **Reference:** L0070
 
 ### Location

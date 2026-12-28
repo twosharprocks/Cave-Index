@@ -2,6 +2,8 @@
 title: "GPS Tube"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-cb88bd0699ff49109048fa8a5f213b7b"
 reference: "L0418"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # GPS Tube
@@ -35,6 +61,7 @@ Checked 15-07-2023 by MW - Solution tube has collapsed, only 1m deep
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-cb88bd0699ff49109048fa8a5f213b7b
 - **Reference:** L0418
 
 ### Location

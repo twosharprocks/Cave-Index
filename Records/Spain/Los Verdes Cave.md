@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Cueva de los Verdes"
+id: "ci-8af4ca4557b94430a28ae9bf4b1e67a3"
 region: "[[Spain]]"
 state: "Canary Islands"
 suburb: "Las Palmas"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2025-11-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Los Verdes Cave
@@ -36,6 +61,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cueva de los Verdes
+- **ID:** ci-8af4ca4557b94430a28ae9bf4b1e67a3
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Ginnie Springs"
+id: "ci-8cd5aa5f61db4e3a84c628ddc1db7404"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Levy County"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Catfish Hotel
@@ -37,6 +62,7 @@ Entry point for divers (NOT [Manatee Spring](Manatee%20Spring.md))
 
 - **Feature type:** Cave
 - **Aliases:** Ginnie Springs
+- **ID:** ci-8cd5aa5f61db4e3a84c628ddc1db7404
 
 ### Location
 

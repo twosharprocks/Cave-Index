@@ -1,6 +1,8 @@
 ---
 title: "Réunion Island"
 catalog-type: "region"
+aliases: []
+id: "ci-6eea46d6ea394188bb30e615cbf49452"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/france
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-06-19
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Réunion Island
@@ -23,6 +49,10 @@ Fly Perth -> Mauritius - Réunion
 - **Best Season:** May to October (dry season).
 
 ## Details
+
+### Identification
+
+- **ID:** ci-6eea46d6ea394188bb30e615cbf49452
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Goa Wasanctum"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-7bd7b44d8bf74ddd8b8b1cafe1330ac2"
 region: "[[Indonesia]]"
 sub-region: "Southeast Sulawesi"
 verification: "researched"
@@ -10,6 +12,30 @@ tags:
 status: seed
 created: 2026-10-27
 updated: 2026-10-27
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Goa Wasanctum
@@ -27,6 +53,7 @@ A CaveForce Expedition video describes large chambers alternating with narrow pa
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-7bd7b44d8bf74ddd8b8b1cafe1330ac2
 
 ### Location
 

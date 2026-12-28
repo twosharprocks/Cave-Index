@@ -1,6 +1,8 @@
 ---
 title: "Karst Feature- - 69835905"
 catalog-type: "cave"
+aliases: []
+id: "ci-b6e8bd7eecc0404ca82c9b636f5b891f"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst Feature- - 69835905
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Clump of trees with potential karst identified by satellite imagery
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b6e8bd7eecc0404ca82c9b636f5b891f
 
 ### Location
 

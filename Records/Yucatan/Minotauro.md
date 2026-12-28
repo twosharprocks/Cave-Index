@@ -2,6 +2,8 @@
 title: Minotauro
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-8711f0a1765f44bb9ddcbdc784b5840e"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 state: Quintana Roo
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-11-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Minotauro
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8711f0a1765f44bb9ddcbdc784b5840e
 
 ### Location
 

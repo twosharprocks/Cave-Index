@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Bigonda cave"
   - "Vigondola"
+id: "ci-87734c917a6f45d284b48d169697e979"
 region: "[[Italy]]"
 state: "Trentino-Alto Adige"
 suburb: "Grigno"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta della Bigonda
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Bigonda cave; Vigondola
+- **ID:** ci-87734c917a6f45d284b48d169697e979
 
 ### Location
 

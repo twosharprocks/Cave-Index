@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "M-3"
+id: "ci-89880c01be2e47bd8c029678ffeb7fe6"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Murrindal"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2024-01-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Shades of Death Cave
@@ -46,6 +71,7 @@ Murrindal valley has numerous cave reserves today. The Shades Of Death Cave is l
 
 - **Feature type:** Cave
 - **Aliases:** M-3
+- **ID:** ci-89880c01be2e47bd8c029678ffeb7fe6
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Snake Hill Cave System - d34506f6"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c5bba777cad54275bfaccdfe6b7d21b7"
 reference: "L0119a"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Snake Hill Cave System - d34506f6
@@ -35,6 +61,7 @@ Opens into 2 reasonable sized cave 3-5m in diameter. Lots of graffiti. No obviou
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c5bba777cad54275bfaccdfe6b7d21b7
 - **Reference:** L0119a
 
 ### Location

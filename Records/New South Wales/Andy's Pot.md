@@ -1,6 +1,8 @@
 ---
 title: "Andy's Pot"
 catalog-type: "cave"
+aliases: []
+id: "ci-c983beeb4af143f7bf59194f752ed707"
 system_name: "Cooleman Caves"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Andy's Pot
@@ -24,6 +50,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-c983beeb4af143f7bf59194f752ed707
 - **System name:** Cooleman Caves
 
 ### Location

@@ -2,6 +2,8 @@
 title: "Sinkhole - b5e15991"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-ac5721b85cde4a6c8614c20d65048741"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole - b5e15991
@@ -30,6 +56,7 @@ Location for sinkhole marked on CFS5 topographic map
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-ac5721b85cde4a6c8614c20d65048741
 
 ### Location
 

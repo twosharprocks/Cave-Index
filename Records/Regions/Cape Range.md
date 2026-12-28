@@ -1,6 +1,8 @@
 ---
 title: Cape Range
 catalog-type: region
+aliases: []
+id: "ci-1eb47c5fead240f88b2a09c101f63155"
 region:
 sub-region:
 smarttraveller: www.smartraveller.gov.au/destinations/
@@ -9,11 +11,39 @@ tags:
 status: seed
 created: 2026-01-22
 updated: 2026-01-22
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cape Range
 
 ## Details
+
+### Identification
+
+- **ID:** ci-1eb47c5fead240f88b2a09c101f63155
 
 ### Sources and verification
 

@@ -1,6 +1,8 @@
 ---
 title: "Algeria"
 catalog-type: "region"
+aliases: []
+id: "ci-16ce5aff552445c6a6ee718090b0b33a"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/algeria
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2025-10-28
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Algeria
@@ -41,6 +67,10 @@ Algeria has **extensive cave systems**, many of which are of speleological, ecol
 Yes, **Algeria is rich in limestone karst and contains many caves**, including some of the **deepest in Africa**. The **Djurdjura Mountains** are particularly notable for their karst terrain and vertical caves, making the country an intriguing — though logistically demanding — destination for karst and cave exploration.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-16ce5aff552445c6a6ee718090b0b33a
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Source Du Lison - 9e8c5d2e"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cd3562e4d30742029ec6952d4ab12d98"
 region: "[[France]]"
 state: "Bourgogne-Franche-Comté"
 suburb: "Crouzet-Migette"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Source Du Lison - 9e8c5d2e
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cd3562e4d30742029ec6952d4ab12d98
 
 ### Location
 

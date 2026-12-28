@@ -1,6 +1,8 @@
 ---
 title: "Kosovo"
 catalog-type: "region"
+aliases: []
+id: "ci-b26a1a899b3848758fecb8519b5d8075"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/kosovo
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Kosovo
@@ -56,6 +82,10 @@ Kosovo is a **karst-rich, speleologically active country** with **strong potenti
 Would you like a list of coordinates for the most promising spring sources or assistance identifying them in satellite/topographic data?
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b26a1a899b3848758fecb8519b5d8075
 
 ### Location
 

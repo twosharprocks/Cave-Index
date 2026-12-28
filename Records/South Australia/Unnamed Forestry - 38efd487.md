@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - 38efd487"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-a7b3fa11c58e40a9a024b66facf509fc"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wandilo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 38efd487
@@ -30,6 +56,7 @@ BC 14/10/2024: Large depression about 15m across. Not sign of any karst or leads
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-a7b3fa11c58e40a9a024b66facf509fc
 
 ### Location
 

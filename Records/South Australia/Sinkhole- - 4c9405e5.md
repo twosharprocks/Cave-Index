@@ -1,6 +1,8 @@
 ---
 title: "Sinkhole- - 4c9405e5"
 catalog-type: "cave"
+aliases: []
+id: "ci-e0d33f56733d40ae9c5ba2fca4587634"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glencoe"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - 4c9405e5
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Near to Google Maps mismark for "Glencoe East Cave"
 
 ## Details
+
+### Identification
+
+- **ID:** ci-e0d33f56733d40ae9c5ba2fca4587634
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Green Bay Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-4e908f6446ff4de097f091aaecc78cee"
 region: "[[Bermuda]]"
 state: "Hamilton Parish"
 address: "15-21, Studio Ln, Hamilton Parish, BMU"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Green Bay Cave
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-4e908f6446ff4de097f091aaecc78cee
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Steinbrücken Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fdcd9f2338a1465ea23b986ccbf80f20"
 system_name: "Schwarzmooskogel-Höhlen"
 region: "[[Austria]]"
 state: "Steiermark"
@@ -24,6 +26,30 @@ tags:
 status: seed
 created: 2024-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Steinbrücken Cave
@@ -33,6 +59,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fdcd9f2338a1465ea23b986ccbf80f20
 - **System name:** Schwarzmooskogel-Höhlen
 
 ### Location

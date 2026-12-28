@@ -2,6 +2,8 @@
 title: "Tham Phra Wang Daeng"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-fa949b1138dc4e9c8597ae02ba236194"
 region: "[[Thailand]]"
 state: "Phitsanulok"
 suburb: "Noen Maprang District"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tham Phra Wang Daeng
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-fa949b1138dc4e9c8597ae02ba236194
 
 ### Location
 

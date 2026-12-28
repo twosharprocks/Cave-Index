@@ -2,6 +2,8 @@
 title: "Source du Castor"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9b0ae7c13b22416fb3415d30d9703da4"
 region: "[[France]]"
 state: "Auvergne-Rhône-Alpes"
 suburb: "Saint-Remèze"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Source du Castor
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9b0ae7c13b22416fb3415d30d9703da4
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "K-195"
+id: "ci-fdc5ef9c2b394607ba96d1bd7cf86c01"
 reference: "K-195"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Phoenix Cave
@@ -33,6 +58,7 @@ Significant
 
 - **Feature type:** Cave
 - **Aliases:** K-195
+- **ID:** ci-fdc5ef9c2b394607ba96d1bd7cf86c01
 - **Reference:** K-195
 
 ### Location

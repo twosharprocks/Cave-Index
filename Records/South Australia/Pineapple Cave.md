@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "K-165"
+id: "ci-8fbe2cfd8d0242f2b140b6efbeb4a225"
 reference: "K-165"
 system_name: "Kelly Hill Caves"
 region: "[[Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Pineapple Cave
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** K-165
+- **ID:** ci-8fbe2cfd8d0242f2b140b6efbeb4a225
 - **Reference:** K-165
 - **System name:** Kelly Hill Caves
 

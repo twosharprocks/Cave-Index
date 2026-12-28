@@ -1,6 +1,8 @@
 ---
 title: "Murna Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-c859fd89c7f24122b15ee1d063a9c268"
 reference: "L0201"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Murna Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-c859fd89c7f24122b15ee1d063a9c268
 - **Reference:** L0201
 
 ### Location

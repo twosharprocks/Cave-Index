@@ -1,6 +1,8 @@
 ---
 title: "Karst- - 65e55cbc"
 catalog-type: "cave"
+aliases: []
+id: "ci-2d47cfecf8e94d9aaefca10460a933e0"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Glenelg Shire"
@@ -14,11 +16,39 @@ tags:
 status: seed
 created: 2025-04-23
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - 65e55cbc
 
 ## Details
+
+### Identification
+
+- **ID:** ci-2d47cfecf8e94d9aaefca10460a933e0
 
 ### Location
 

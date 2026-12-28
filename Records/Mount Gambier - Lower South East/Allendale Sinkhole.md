@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Allendale East"
   - "Hole-In-The-Road"
+id: "ci-2ea289767d164b379696f10276bc923b"
 reference: "L0011"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -60,6 +61,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-09-11
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Allendale Sinkhole
@@ -74,6 +99,7 @@ Known as the 'hole in the middle of the road', Allendale is one the of the first
 
 - **Feature type:** Cave
 - **Aliases:** Allendale East; Hole-In-The-Road
+- **ID:** ci-2ea289767d164b379696f10276bc923b
 - **Reference:** L0011
 
 ### Location

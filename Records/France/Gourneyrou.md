@@ -2,6 +2,8 @@
 title: "Gourneyrou"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-20ffdf38588b46ffb9f4adaa052ad8f1"
 region: "[[France]]"
 state: "Occitanie"
 suburb: "Saint-Maurice-Navacelles"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gourneyrou
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-20ffdf38588b46ffb9f4adaa052ad8f1
 
 ### Location
 

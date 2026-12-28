@@ -2,6 +2,8 @@
 title: "Alvarium Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b8d7e3423dca49e4a3d141573dd77060"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Shire of Dundas"
@@ -27,6 +29,30 @@ tags:
 status: seed
 created: 2023-06-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Alvarium Cave
@@ -44,6 +70,7 @@ Entry is simple and the line is obvious. You will drop through some pretty dirty
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b8d7e3423dca49e4a3d141573dd77060
 
 ### Location
 

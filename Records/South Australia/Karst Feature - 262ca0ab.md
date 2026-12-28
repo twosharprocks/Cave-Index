@@ -2,6 +2,8 @@
 title: "Karst Feature - 262ca0ab"
 catalog-type: "cave"
 feature_type: "RockyOutcrop"
+aliases: []
+id: "ci-e4e362301fba48ad8e5917e644af5560"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Kongorong"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst Feature - 262ca0ab
@@ -30,6 +56,7 @@ Site independently identified by CA & Col
 ### Identification
 
 - **Feature type:** Rocky Outcrop
+- **ID:** ci-e4e362301fba48ad8e5917e644af5560
 
 ### Location
 

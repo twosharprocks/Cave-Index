@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Dolina do Pai João"
+id: "ci-d01507010e594a26a073c6fc2f278c30"
 region: "[[Brazil]]"
 sub-region: "Mato Grosso"
 verification: "researched"
@@ -12,6 +13,30 @@ tags:
 status: seed
 created: 2026-10-27
 updated: 2026-10-27
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Dolina Pai João
@@ -30,6 +55,7 @@ Global Underwater Explorers' 2024 project brief reports approximately 700 m of p
 
 - **Feature type:** Cave
 - **Aliases:** Dolina do Pai João
+- **ID:** ci-d01507010e594a26a073c6fc2f278c30
 
 ### Location
 

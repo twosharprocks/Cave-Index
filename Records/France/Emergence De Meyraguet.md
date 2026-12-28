@@ -2,6 +2,8 @@
 title: "Emergence De Meyraguet"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-11bcf2fc08b24902b7764a3d16d688c6"
 region: "[[France]]"
 state: "Occitanie"
 suburb: "Lacave"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Emergence De Meyraguet
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-11bcf2fc08b24902b7764a3d16d688c6
 
 ### Location
 

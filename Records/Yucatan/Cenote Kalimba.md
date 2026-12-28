@@ -2,6 +2,8 @@
 title: Cenote Kalimba
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-a6e98d1fb56a4652970a1139cffef2e8"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 state: Quintana Roo
@@ -27,6 +29,30 @@ tags:
 status: seed
 created: 2023-10-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote Kalimba
@@ -36,6 +62,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a6e98d1fb56a4652970a1139cffef2e8
 
 ### Location
 

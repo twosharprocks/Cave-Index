@@ -2,6 +2,8 @@
 title: "Diros cave [el]"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-0160b6e60ec64537acf338c0a18df751"
 region: "[[Greece]]"
 state: "Decentralized Administration of Peloponnese, Western Greece and the Ionian"
 suburb: "Peloponnese Region"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Diros cave \[el\]
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-0160b6e60ec64537acf338c0a18df751
 
 ### Location
 

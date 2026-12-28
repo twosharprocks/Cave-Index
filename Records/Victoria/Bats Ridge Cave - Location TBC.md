@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Bats Cave Hill"
+id: "ci-c953837d3d2f4ca484ea7fd1d209936f"
 reference: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_5-5"
 system_name: "Bats Ridge Caves"
 region: "[[Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bats Ridge Cave - Location TBC
@@ -37,6 +62,7 @@ The largest syngenetic karst area in Victoria and of high speleological importan
 
 - **Feature type:** Cave
 - **Aliases:** Bats Cave Hill
+- **ID:** ci-c953837d3d2f4ca484ea7fd1d209936f
 - **Reference:** <https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_5-5>
 - **System name:** Bats Ridge Caves
 

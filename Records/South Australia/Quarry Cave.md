@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "L15"
+id: "ci-41f9304e94644c8b9bd27350cb344d9c"
 reference: "L0015"
 system_name: "Gran Gran"
 region: "[[Australia]]"
@@ -24,6 +25,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Quarry Cave
@@ -38,6 +63,7 @@ Checked 23-06-2023 by MW: Clear and easy alternate entrance to Gran Gran system,
 
 - **Feature type:** Cave
 - **Aliases:** L15
+- **ID:** ci-41f9304e94644c8b9bd27350cb344d9c
 - **Reference:** L0015
 - **System name:** Gran Gran
 

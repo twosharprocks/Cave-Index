@@ -2,6 +2,8 @@
 title: "Caravan Park Sinkhole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-c0d5a75cc4cd4cb69b2bcccef8cd315e"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Gambier"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-31
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Caravan Park Sinkhole
@@ -31,6 +57,7 @@ Multiple reports from K. Mott (CEGSA) of regular collapse. The caravan park sink
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-c0d5a75cc4cd4cb69b2bcccef8cd315e
 
 ### Location
 

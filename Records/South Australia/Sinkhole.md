@@ -2,6 +2,8 @@
 title: "Sinkhole"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-0bc1d4502f494fc5b5c33ebd7b9df8db"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole
@@ -29,6 +55,7 @@ Private Property
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-0bc1d4502f494fc5b5c33ebd7b9df8db
 
 ### Location
 

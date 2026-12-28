@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Cueva Del Puenta"
   - "Bridge Cave"
+id: "ci-4afb5fc6864f491495a74ccb2dff4a2a"
 system_name: "Pirata-Pont-Piqueta"
 region: "[[Spain]]"
 state: "Balearic Islands"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova de Pont
@@ -40,6 +65,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Cueva Del Puenta; Bridge Cave
+- **ID:** ci-4afb5fc6864f491495a74ccb2dff4a2a
 - **System name:** Pirata-Pont-Piqueta
 
 ### Location

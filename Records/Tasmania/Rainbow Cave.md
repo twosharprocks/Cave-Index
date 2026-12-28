@@ -2,6 +2,8 @@
 title: "Rainbow Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-043db280838c467daf0d88d35c2c680c"
 region: "[[Australia]]"
 sub-region: "[[Tasmania]]"
 suburb: "Florentine"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Rainbow Cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-043db280838c467daf0d88d35c2c680c
 
 ### Location
 

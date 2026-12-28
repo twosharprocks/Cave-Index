@@ -2,6 +2,8 @@
 title: "Land Owner - Corra-Lynn Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-04cceb1d66e047eb8cda93114c2879e9"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Curramulka"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Land Owner - Corra-Lynn Cave
@@ -32,6 +58,7 @@ Land owner for [Corra-Lynn Cave](Corra-Lynn%20Cave.md) (cave located to the West
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-04cceb1d66e047eb8cda93114c2879e9
 
 ### Location
 

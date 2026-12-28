@@ -1,6 +1,8 @@
 ---
 title: "Sweden"
 catalog-type: "region"
+aliases: []
+id: "ci-d77cc11f56334888a18ea1b5be01c606"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/sweden
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sweden
@@ -17,6 +43,10 @@ updated: 2026-09-11
 [Aventyrsgruvan Mine](https://aventyrsgruvan.se/en/), [Långban Mine](../Sweden/L%C3%A5ngban%20Mine.md)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-d77cc11f56334888a18ea1b5be01c606
 
 ### Location
 

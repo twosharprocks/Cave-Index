@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Depression"
 aliases:
   - "One Fourty Four"
+id: "ci-0b3ac8cc2bcb46f3a994257a7c064747"
 reference: "L0144c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sheathers C
@@ -37,6 +62,7 @@ Collapse - part of Sheathers but no obvious entrance
 
 - **Feature type:** Depression
 - **Aliases:** One Fourty Four
+- **ID:** ci-0b3ac8cc2bcb46f3a994257a7c064747
 - **Reference:** L0144c
 
 ### Location

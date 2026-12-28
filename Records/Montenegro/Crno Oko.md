@@ -2,6 +2,8 @@
 title: "Crno Oko"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-03a21d16ec164570b18a11d3e9647ba5"
 region: "[[Montenegro]]"
 suburb: "Danilovgrad"
 address: "Mugosina Livada, Danilovgrad, MNE, 81412"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Crno Oko
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-03a21d16ec164570b18a11d3e9647ba5
 
 ### Location
 

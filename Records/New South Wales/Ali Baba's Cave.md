@@ -2,6 +2,8 @@
 title: "Ali Baba's Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6c8757e2a0e6465eb0474c72bb1d4793"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Lithgow City Council"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2025-01-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ali Baba's Cave
@@ -34,6 +60,7 @@ However, this is an erosional cave, and it is quite huge, as erosional caves are
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6c8757e2a0e6465eb0474c72bb1d4793
 
 ### Location
 

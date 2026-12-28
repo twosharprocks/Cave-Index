@@ -1,6 +1,8 @@
 ---
 title: "Thampanna Rockhole-"
 catalog-type: "cave"
+aliases: []
+id: "ci-b84bd21327f5445cb3668599be843b84"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Mundrabilla"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Thampanna Rockhole-
@@ -112,6 +138,10 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 <!-- ASF slide images: end -->
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b84bd21327f5445cb3668599be843b84
 
 ### Location
 

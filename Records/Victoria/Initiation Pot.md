@@ -2,6 +2,8 @@
 title: "Initiation Pot"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-18e9339db7a1424ab2087101f7df7e25"
 reference: "L183"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Initiation Pot
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-18e9339db7a1424ab2087101f7df7e25
 - **Reference:** L183
 
 ### Location

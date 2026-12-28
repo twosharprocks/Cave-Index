@@ -2,6 +2,8 @@
 title: "Unnamed Cave - 6ce658e1"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-24b4f535e1a74ead8156e3a1144bbc2e"
 reference: "Place ID 102730"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-01
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Cave - 6ce658e1
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-24b4f535e1a74ead8156e3a1144bbc2e
 - **Reference:** Place ID 102730
 
 ### Location

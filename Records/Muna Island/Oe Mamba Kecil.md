@@ -6,6 +6,7 @@ aliases:
   - Mamba Kucil
   - Mamba Kecil
   - Oe Mamba
+id: "ci-907e40cfe9ba4ff389a4a7d4d3b402a2"
 region: "[[Sulawesi]]"
 sub-region: "[[Muna Island]]"
 state: South East Sulawesi
@@ -39,6 +40,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Oe Mamba Kecil
@@ -54,6 +79,7 @@ Depth +70m - use CCR
 
 - **Feature type:** Sinkhole
 - **Aliases:** Mamba Kucil; Mamba Kecil; Oe Mamba
+- **ID:** ci-907e40cfe9ba4ff389a4a7d4d3b402a2
 
 ### Location
 

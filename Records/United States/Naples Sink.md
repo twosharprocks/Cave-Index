@@ -2,6 +2,8 @@
 title: "Naples Sink"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cfd3133509db45de99fdf5f630adf5e6"
 region: "[[United States]]"
 address: "USA"
 latitude: 25.84581000000003
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Naples Sink
@@ -28,6 +54,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cfd3133509db45de99fdf5f630adf5e6
 
 ### Location
 

@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Cave of the Fountain"
   - "Fountain Cave"
+id: "ci-81b4a3905d884098b8db08b2e532fd7d"
 region: "[[Spain]]"
 state: "Castilla y León"
 suburb: "Valle de Valdelucio"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Fuente de la Cueva
@@ -35,6 +60,7 @@ Spring for Mundilla River, emerging out of small ridge in limestone cliff
 
 - **Feature type:** Cave
 - **Aliases:** Cave of the Fountain; Fountain Cave
+- **ID:** ci-81b4a3905d884098b8db08b2e532fd7d
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Cova de sa Xitxarra"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-acdfe4d0fa3541c28c7aa482fdf08829"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Alcúdia"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova de sa Xitxarra
@@ -29,6 +55,7 @@ Similar area to Font de ses Aiguades
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-acdfe4d0fa3541c28c7aa482fdf08829
 
 ### Location
 

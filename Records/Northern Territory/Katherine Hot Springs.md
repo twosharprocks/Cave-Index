@@ -2,6 +2,8 @@
 title: "Katherine Hot Springs"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9b9dfc0463194b7eaaf9711aa436e70e"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "Katherine Municipality"
@@ -23,6 +25,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Katherine Hot Springs
@@ -36,6 +62,7 @@ Need to dive at night because diver activity silts out the swimming area on the 
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9b9dfc0463194b7eaaf9711aa436e70e
 
 ### Location
 

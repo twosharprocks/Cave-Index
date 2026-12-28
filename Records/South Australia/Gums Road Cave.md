@@ -1,6 +1,8 @@
 ---
 title: "Gums Road Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-8e4dfbe4bb254de2acc75703a675268a"
 reference: "L0063"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gums Road Cave
@@ -29,6 +55,7 @@ Location estimated. Silt Cave also supposed to be "just north" of Gums Road Cave
 
 ### Identification
 
+- **ID:** ci-8e4dfbe4bb254de2acc75703a675268a
 - **Reference:** L0063
 
 ### Location

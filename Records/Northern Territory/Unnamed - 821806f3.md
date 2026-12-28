@@ -2,6 +2,8 @@
 title: "Unnamed - 821806f3"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-ef2f61bfb62944539fad8f10dc969efc"
 region: "[[Australia]]"
 sub-region: "[[Northern Territory]]"
 suburb: "Mount Bundey"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2024-11-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 821806f3
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-ef2f61bfb62944539fad8f10dc969efc
 
 ### Location
 

@@ -1,6 +1,8 @@
 ---
 title: "Swamphole Cave - Mismark-"
 catalog-type: "cave"
+aliases: []
+id: "ci-7aced7ded07047448e08722d48027da8"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount McIntyre"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Swamphole Cave - Mismark-
@@ -25,6 +51,10 @@ From Google Maps - possible mismark.
 Site reviewed by "John Ralston" (who is this? why review it?)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-7aced7ded07047448e08722d48027da8
 
 ### Location
 

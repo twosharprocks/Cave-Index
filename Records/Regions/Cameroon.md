@@ -1,6 +1,8 @@
 ---
 title: "Cameroon"
 catalog-type: "region"
+aliases: []
+id: "ci-02a7dfc9a12541f18546453ab3d06af9"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/cameroon
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-01-22
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cameroon
@@ -21,6 +47,10 @@ Mandara Mountains Karst (CLOSE TO NIGERIA - DO NOT TRAVEL)
 - **Best Season:** December to February.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-02a7dfc9a12541f18546453ab3d06af9
 
 ### Location
 

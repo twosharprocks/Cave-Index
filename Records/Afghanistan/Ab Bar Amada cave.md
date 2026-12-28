@@ -2,6 +2,8 @@
 title: "Ab Bar Amada cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-db78bac3f74841969def8cdd932bbbf7"
 region: "[[Afghanistan]]"
 state: "Parwan"
 suburb: "Khinjan"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ab Bar Amada cave
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-db78bac3f74841969def8cdd932bbbf7
 
 ### Location
 

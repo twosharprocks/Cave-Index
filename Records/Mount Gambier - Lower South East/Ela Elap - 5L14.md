@@ -5,6 +5,7 @@ feature_type: "Sinkhole"
 aliases:
   - "Green Lake"
   - "Eloh Elap"
+id: "ci-7f4597d160e14602af3ad4c0d40b857c"
 reference: "L0014"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -30,6 +31,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-12-10
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ela Elap - 5L14
@@ -40,6 +65,7 @@ updated: 2026-12-10
 
 - **Feature type:** Sinkhole
 - **Aliases:** Green Lake; Eloh Elap
+- **ID:** ci-7f4597d160e14602af3ad4c0d40b857c
 - **Reference:** L0014
 
 ### Location

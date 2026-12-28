@@ -1,6 +1,8 @@
 ---
 title: "Well"
 catalog-type: "cave"
+aliases: []
+id: "ci-69ef9d34be83428a83d257fa8c7cbf05"
 reference: "L1025"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Well
@@ -25,6 +51,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-69ef9d34be83428a83d257fa8c7cbf05
 - **Reference:** L1025
 
 ### Location

@@ -2,6 +2,8 @@
 title: "Blackmore's Sinkhole"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-5652603776294db59188713ec76ac7fc"
 reference: "L0104"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -27,6 +29,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blackmore's Sinkhole
@@ -42,6 +68,7 @@ Identified from road, location for Blackmore's confirmed. Goes under highway?
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-5652603776294db59188713ec76ac7fc
 - **Reference:** L0104
 
 ### Location

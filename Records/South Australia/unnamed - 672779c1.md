@@ -2,6 +2,8 @@
 title: "unnamed - 672779c1"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-e9c2e3ba35b04e799b79ba66fce1d694"
 reference: "L0347"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # unnamed - 672779c1
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-e9c2e3ba35b04e799b79ba66fce1d694
 - **Reference:** L0347
 
 ### Location

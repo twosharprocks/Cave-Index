@@ -2,6 +2,8 @@
 title: "Lake Navarino"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-81e8ddf91dda4426a94d5ab2d37ac2ed"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Waroona"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lake Navarino
@@ -35,6 +61,7 @@ Lake Navarino, behind Waroona Dam, is a popular recreation area for water skiing
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-81e8ddf91dda4426a94d5ab2d37ac2ed
 
 ### Location
 

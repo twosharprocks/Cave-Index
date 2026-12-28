@@ -2,6 +2,8 @@
 title: "Coffee River Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e3f97c521f62495ba96de6e4b463e6c0"
 region: "[[Jamaica]]"
 state: "Manchester Parish"
 address: "B 10, Manchester Parish, JAM"
@@ -22,6 +24,30 @@ tags:
 status: seed
 created: 2024-12-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Coffee River Cave
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e3f97c521f62495ba96de6e4b463e6c0
 
 ### Location
 

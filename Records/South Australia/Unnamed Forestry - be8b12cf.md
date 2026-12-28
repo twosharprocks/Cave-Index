@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - be8b12cf"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-986c4a743e5f4b30a5840090bcd8c7e7"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - be8b12cf
@@ -35,6 +61,7 @@ BC 5/8/2023: Visited on foot. Deep brush that would require significant clearing
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-986c4a743e5f4b30a5840090bcd8c7e7
 
 ### Location
 

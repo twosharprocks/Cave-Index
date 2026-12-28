@@ -2,6 +2,8 @@
 title: "Tunnel Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-cf7add60ee814e90acf07f6633bfb935"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Lidster"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tunnel Cave
@@ -31,6 +57,7 @@ Borenore Karst Conservation Reserve features over 40 caves (wikipedia)
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-cf7add60ee814e90acf07f6633bfb935
 
 ### Location
 

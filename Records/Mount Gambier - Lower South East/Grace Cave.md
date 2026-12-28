@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: Cave
 aliases:
   - G14
+id: "ci-d3287b329be243b8ba995ce9f24b8c79"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
 state: Victoria
@@ -35,6 +36,30 @@ tags:
 status: seed
 created: 2025-11-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grace Cave
@@ -45,6 +70,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** G14
+- **ID:** ci-d3287b329be243b8ba995ce9f24b8c79
 
 ### Location
 

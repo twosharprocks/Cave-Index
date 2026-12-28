@@ -2,6 +2,8 @@
 title: "Karst- - abd3902e"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-80d8644bd6804e7e86785b0d68dc2953"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "The District Council of Grant"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-19
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Karst- - abd3902e
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-80d8644bd6804e7e86785b0d68dc2953
 
 ### Location
 

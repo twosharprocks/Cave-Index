@@ -1,6 +1,8 @@
 ---
 title: "Tunisia"
 catalog-type: "region"
+aliases: []
+id: "ci-8dd582c7e9954027b43209171f0bec42"
 region: "[[Africa]]"
 map: https://www.google.com/maps/place/
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/tunisia
@@ -10,6 +12,30 @@ tags:
 status: seed
 created: 2026-06-18
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Tunisia
@@ -40,6 +66,10 @@ While these sites offer underwater cave experiences, it's important to note that
 In summary, Tunisia offers intriguing limestone karst landscapes and a variety of diving experiences, including underwater caves. While technical cave diving opportunities may be limited, the country's geological features and coastal dive sites provide ample exploration possibilities for enthusiasts.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-8dd582c7e9954027b43209171f0bec42
 
 ### Location
 

@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Grotta dei Fantasmi"
+id: "ci-d9117c6ce7ff4eaaa38e17890305acbd"
 region: "[[Italy]]"
 state: "Sardinia"
 suburb: "Metropolitan City of Sassari"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2026-06-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ghost Cave
@@ -36,6 +61,7 @@ The cave joint has a maximum penetration of approximately 70 meters. The differe
 
 - **Feature type:** Cave
 - **Aliases:** Grotta dei Fantasmi
+- **ID:** ci-d9117c6ce7ff4eaaa38e17890305acbd
 
 ### Location
 

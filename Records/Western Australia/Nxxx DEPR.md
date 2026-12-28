@@ -2,6 +2,8 @@
 title: "Nxxx DEPR"
 catalog-type: "cave"
 feature_type: "NotFound"
+aliases: []
+id: "ci-462d8c5c265949ca9aedc3bc7084d9df"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-06-08
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Nxxx DEPR
@@ -30,6 +56,7 @@ BC 25/11/2024: Not found
 ### Identification
 
 - **Feature type:** Not Found
+- **ID:** ci-462d8c5c265949ca9aedc3bc7084d9df
 
 ### Location
 

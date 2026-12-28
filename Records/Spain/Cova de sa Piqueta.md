@@ -2,6 +2,8 @@
 title: "Cova de sa Piqueta"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-c771b3c90e304c9c8a189942adfd3957"
 system_name: "Pirata-Pont-Piqueta"
 region: "[[Spain]]"
 state: "Balearic Islands"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-07-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova de sa Piqueta
@@ -30,6 +56,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-c771b3c90e304c9c8a189942adfd3957
 - **System name:** Pirata-Pont-Piqueta
 
 ### Location

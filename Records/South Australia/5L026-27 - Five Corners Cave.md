@@ -6,6 +6,7 @@ aliases:
   - Boaz
   - Boars
   - Sassanosky's
+id: "ci-6a9df526e0804e119fb1e849a5c2e902"
 reference: "L0027"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-12-10
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # 5L026-27 - Five Corners Cave
@@ -37,6 +62,7 @@ This cave has two entrances; a roof window and an artificial shaft (for guano mi
 
 - **Feature type:** Cave
 - **Aliases:** Boaz; Boars; Sassanosky's
+- **ID:** ci-6a9df526e0804e119fb1e849a5c2e902
 - **Reference:** L0027
 
 ### Location

@@ -1,6 +1,8 @@
 ---
 title: "Italy"
 catalog-type: "region"
+aliases: []
+id: "ci-ebb6000918bf43b4877856116144b3b6"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/italy
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Italy
@@ -36,6 +62,10 @@ updated: 2026-09-11
 	- Pelagie Islands - [Lampedusa](https://en.wikipedia.org/wiki/Lampedusa), [Linosa](https://en.wikipedia.org/wiki/Linosa)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-ebb6000918bf43b4877856116144b3b6
 
 ### Location
 

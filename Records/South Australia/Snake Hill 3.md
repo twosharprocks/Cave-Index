@@ -2,6 +2,8 @@
 title: "Snake Hill 3"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-9b8c2691fa034e928daf6a67484266a0"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Glenburnie"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-04-20
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Snake Hill 3
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-9b8c2691fa034e928daf6a67484266a0
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Sinkhole - b651118d"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-c95bba9fc9b848a9a31375d7defd0faf"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Moorak"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-21
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole - b651118d
@@ -28,6 +54,7 @@ Scott's
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-c95bba9fc9b848a9a31375d7defd0faf
 
 ### Location
 

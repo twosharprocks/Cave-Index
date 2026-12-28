@@ -2,6 +2,8 @@
 title: "Cave Ridge Cave - 37b3e1b6"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-a15695c016de4418a34b5ed3b1b7f323"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
 suburb: "Mumbannar"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave Ridge Cave - 37b3e1b6
@@ -26,6 +52,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-a15695c016de4418a34b5ed3b1b7f323
 
 ### Location
 

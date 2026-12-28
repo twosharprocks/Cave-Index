@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Rădeasa's Fortress Cave"
+id: "ci-59b69410f6e14a59a532eab46cf2c67e"
 region: "[[Romania]]"
 suburb: "Budureasa"
 address: "Budureasa, ROU, 417100"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2024-08-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cetatea Radesei
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Rădeasa's Fortress Cave
+- **ID:** ci-59b69410f6e14a59a532eab46cf2c67e
 
 ### Location
 

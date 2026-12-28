@@ -2,6 +2,8 @@
 title: "Chudditch Lake"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-31a01833f84f48d09b780d4a179b2a67"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Collie"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Chudditch Lake
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-31a01833f84f48d09b780d4a179b2a67
 
 ### Location
 

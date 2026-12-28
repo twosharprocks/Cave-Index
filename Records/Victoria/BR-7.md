@@ -1,6 +1,8 @@
 ---
 title: "BR-7"
 catalog-type: "cave"
+aliases: []
+id: "ci-4002ddf941d64fefb4740e09ae2455a7"
 system_name: "Bats Ridge Caves"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-08-13
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # BR-7
@@ -23,6 +49,7 @@ updated: 2026-10-13
 
 ### Identification
 
+- **ID:** ci-4002ddf941d64fefb4740e09ae2455a7
 - **System name:** Bats Ridge Caves
 
 ### Location

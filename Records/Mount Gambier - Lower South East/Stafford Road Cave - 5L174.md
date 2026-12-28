@@ -6,6 +6,7 @@ aliases:
   - Crystal Cave
   - Crystal Palace
   - L174
+id: "ci-40bc69c3a70d45b3b4960c744ef5e828"
 reference: "L0174"
 region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
@@ -26,6 +27,30 @@ tags:
 status: seed
 created: 2025-11-03
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Stafford Road Cave - 5L174
@@ -40,6 +65,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Crystal Cave; Crystal Palace; L174
+- **ID:** ci-40bc69c3a70d45b3b4960c744ef5e828
 - **Reference:** L0174
 
 ### Location

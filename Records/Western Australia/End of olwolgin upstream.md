@@ -2,6 +2,8 @@
 title: "End of olwolgin upstream"
 catalog-type: "cave"
 feature_type: "Landmark"
+aliases: []
+id: "ci-b268dc9990ab4f1d81830aea65a56b0e"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Madura"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: landmark
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # End of olwolgin upstream
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Landmark
+- **ID:** ci-b268dc9990ab4f1d81830aea65a56b0e
 
 ### Location
 

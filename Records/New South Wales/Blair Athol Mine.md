@@ -2,6 +2,8 @@
 title: "Blair Athol Mine"
 catalog-type: "cave"
 feature_type: "Mine"
+aliases: []
+id: "ci-7253e7681a034a82bd5197e7e645c699"
 region: "[[Australia]]"
 sub-region: "[[New South Wales]]"
 suburb: "Blue Mountains City Council"
@@ -33,6 +35,30 @@ tags:
 status: seed
 created: 2025-04-27
 updated: 2026-10-13
+schema_version: 1
+entity_type: mine
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Blair Athol Mine
@@ -42,6 +68,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Mine
+- **ID:** ci-7253e7681a034a82bd5197e7e645c699
 
 ### Location
 

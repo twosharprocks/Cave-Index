@@ -2,6 +2,8 @@
 title: "Old Quarry-"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-911ad1d780804232959a0ab824ce1832"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Mount Schank"
@@ -15,6 +17,30 @@ tags:
 status: seed
 created: 2023-07-05
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Old Quarry-
@@ -24,6 +50,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-911ad1d780804232959a0ab824ce1832
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Unnamed - 2f2aef3c"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-47971b12888748fd84462d4a4945e64f"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 2f2aef3c
@@ -30,6 +56,7 @@ BC 23/8/2023: Large water logged depression but no signs of karst or anything li
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-47971b12888748fd84462d4a4945e64f
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: Cenote Coop One
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-8333c197bc974f8bb56bb5ddf202c94a"
 system_name: "Sistema K'oox Baal"
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2023-08-14
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cenote Coop One
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8333c197bc974f8bb56bb5ddf202c94a
 - **System name:** Sistema K'oox Baal
 
 ### Location

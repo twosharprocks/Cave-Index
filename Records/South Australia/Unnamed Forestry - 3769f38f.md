@@ -1,6 +1,8 @@
 ---
 title: "Unnamed Forestry - 3769f38f"
 catalog-type: "cave"
+aliases: []
+id: "ci-524d7293381843e2bf09565f40a93b3c"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caroline"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-07-31
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - 3769f38f
 
 ## Details
+
+### Identification
+
+- **ID:** ci-524d7293381843e2bf09565f40a93b3c
 
 ### Location
 

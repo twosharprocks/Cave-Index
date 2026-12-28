@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Entrance A"
+id: "ci-993a9cb7a75045a2a5f20ef5ed15eb8e"
 reference: "L0109"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Petroglyph Cave
@@ -36,6 +61,7 @@ L109, 110, 111, and 112 all in the same area
 
 - **Feature type:** Cave
 - **Aliases:** Entrance A
+- **ID:** ci-993a9cb7a75045a2a5f20ef5ed15eb8e
 - **Reference:** L0109
 
 ### Location

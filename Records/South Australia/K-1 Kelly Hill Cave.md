@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "K-1"
+id: "ci-871e56d9519b42d8a0f4a6843e687a8f"
 reference: "K-1"
 system_name: "Kelly Hill"
 region: "[[Australia]]"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-12-10
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # K-1 Kelly Hill Cave
@@ -29,6 +54,7 @@ updated: 2026-12-10
 
 - **Feature type:** Cave
 - **Aliases:** K-1
+- **ID:** ci-871e56d9519b42d8a0f4a6843e687a8f
 - **Reference:** K-1
 - **System name:** Kelly Hill
 

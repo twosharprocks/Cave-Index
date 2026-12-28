@@ -2,6 +2,8 @@
 title: "Surface Feature (SE) - c865fa79"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-1eb89f2b7e2745c8964e8050f5e1943e"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Burrungule"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Surface Feature (SE) - c865fa79
@@ -30,6 +56,7 @@ BC 8/9/2023: Visited and no sign of any interesting features
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-1eb89f2b7e2745c8964e8050f5e1943e
 
 ### Location
 

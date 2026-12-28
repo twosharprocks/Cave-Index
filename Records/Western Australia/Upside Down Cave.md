@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "N2783"
+id: "ci-ac6a59f907104c6d9c9aa2e37e6a092e"
 reference: "N2783"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-05-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Upside Down Cave
@@ -36,6 +61,7 @@ Reasonable sized doline. Small cave with multiple entrances, lots of loose slabb
 
 - **Feature type:** Cave
 - **Aliases:** N2783
+- **ID:** ci-ac6a59f907104c6d9c9aa2e37e6a092e
 - **Reference:** N2783
 
 ### Location

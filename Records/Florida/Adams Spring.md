@@ -2,6 +2,8 @@
 title: "Adams Spring"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-f7adfb3bad18476589712618b2acd6da"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Hamilton County"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Adams Spring
@@ -34,6 +60,7 @@ Local swimming pool
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-f7adfb3bad18476589712618b2acd6da
 
 ### Location
 

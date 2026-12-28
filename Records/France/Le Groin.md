@@ -2,6 +2,8 @@
 title: "Le Groin"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-012ecfc2c4e14c40bc7c47e66b019b63"
 region: "[[France]]"
 state: "Auvergne-Rhône-Alpes"
 suburb: "Valromey-sur-Séran"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-12-12
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Le Groin
@@ -27,6 +53,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-012ecfc2c4e14c40bc7c47e66b019b63
 
 ### Location
 

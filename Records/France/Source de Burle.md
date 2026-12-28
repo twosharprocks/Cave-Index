@@ -1,6 +1,8 @@
 ---
 title: "Source de Burle"
 catalog-type: "karst-spring"
+aliases: []
+id: "ci-f8377a6c83dc471bae4c64dd6ee50a95"
 region: "[[France]]"
 verification: "researched"
 tags:
@@ -8,6 +10,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: spring
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Source de Burle
@@ -21,6 +47,10 @@ Karst spring at Sainte-Énimie in the Gorges du Tarn, Lozère, France. It is a s
 The French geological survey describes a karst spring fed by the Causse de Sauveterre aquifer; Lozère tourism describes it as a vauclusian resurgence. A speleological bibliography documents dives into the source.
 
 ## Details
+
+### Identification
+
+- **ID:** ci-f8377a6c83dc471bae4c64dd6ee50a95
 
 ### Location
 

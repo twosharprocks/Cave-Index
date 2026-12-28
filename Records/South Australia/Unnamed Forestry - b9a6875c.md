@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - b9a6875c"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-ccf1380e750645309ddd62f3bee687c1"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wandilo"
@@ -21,6 +23,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - b9a6875c
@@ -34,6 +60,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-ccf1380e750645309ddd62f3bee687c1
 
 ### Location
 

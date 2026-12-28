@@ -1,6 +1,8 @@
 ---
 title: "Bosnia & Herzegovina"
 catalog-type: "region"
+aliases: []
+id: "ci-70e4ebf066cb41589d4bb0a716b2f4f6"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/bosnia-and-herzegovina
 tags:
@@ -8,11 +10,39 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Bosnia & Herzegovina
 
 ## Details
+
+### Identification
+
+- **ID:** ci-70e4ebf066cb41589d4bb0a716b2f4f6
 
 ### Location
 

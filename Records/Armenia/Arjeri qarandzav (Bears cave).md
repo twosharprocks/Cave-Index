@@ -2,6 +2,8 @@
 title: "Arjeri qarandzav (Bears cave)"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-2d64d7e40de64bf299684f8cfe452c9b"
 region: "[[Armenia]]"
 state: "Vayots Dzor Province"
 address: "Ananun Chanaparh, Vayots Dzor Province, ARM"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Arjeri qarandzav (Bears cave)
@@ -25,6 +51,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-2d64d7e40de64bf299684f8cfe452c9b
 
 ### Location
 

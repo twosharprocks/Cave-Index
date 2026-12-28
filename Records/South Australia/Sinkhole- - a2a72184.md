@@ -1,6 +1,8 @@
 ---
 title: "Sinkhole- - a2a72184"
 catalog-type: "cave"
+aliases: []
+id: "ci-09aa2a412e1b45329e3bee5697a5a7b0"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Wye"
@@ -15,11 +17,39 @@ tags:
 status: seed
 created: 2023-10-06
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sinkhole- - a2a72184
 
 ## Details
+
+### Identification
+
+- **ID:** ci-09aa2a412e1b45329e3bee5697a5a7b0
 
 ### Location
 

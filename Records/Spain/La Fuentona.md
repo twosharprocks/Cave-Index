@@ -2,6 +2,8 @@
 title: "La Fuentona"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b56afc44f0ad4477b425ec708fe95a67"
 system_name: "La Fuentona"
 region: "[[Spain]]"
 state: "Castile and León"
@@ -26,6 +28,30 @@ tags:
 status: seed
 created: 2023-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # La Fuentona
@@ -39,6 +65,7 @@ La Fuentona is a small lake with a a cave system that runs deep under its surfac
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b56afc44f0ad4477b425ec708fe95a67
 - **System name:** La Fuentona
 
 ### Location

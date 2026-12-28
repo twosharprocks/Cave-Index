@@ -2,6 +2,8 @@
 title: Riežupe sand caves
 catalog-type: cave
 feature_type: Cave
+aliases: []
+id: "ci-b0a92b8b4675447f97d39f3753637519"
 region: "[[Latvia]]"
 state: Kuldīga Municipality
 suburb: Rumba parish
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2024-12-09
 updated: 2026-10-29
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Riežupe sand caves
@@ -26,6 +52,7 @@ updated: 2026-10-29
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b0a92b8b4675447f97d39f3753637519
 
 ### Location
 

@@ -2,6 +2,8 @@
 title: "Lemeoc 2"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-6e3bc7a1ce774bc0a89c36de270ef2f5"
 region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "East Santo"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2025-01-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Lemeoc 2
@@ -31,6 +57,7 @@ Length : 28m
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-6e3bc7a1ce774bc0a89c36de270ef2f5
 
 ### Location
 

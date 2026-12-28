@@ -1,6 +1,8 @@
 ---
 title: "Mismark - Dan's Cave"
 catalog-type: "cave"
+aliases: []
+id: "ci-b1669bc7ba84486f9d9c29290dfd65fe"
 region: "[[Bahamas]]"
 state: "Abaco"
 address: "Abaco, BHS"
@@ -13,6 +15,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Mismark - Dan's Cave
@@ -22,6 +48,10 @@ updated: 2026-10-13
 Location for [Dan's Cave](Dan%27s%20Cave.md) given by Google Maps
 
 ## Details
+
+### Identification
+
+- **ID:** ci-b1669bc7ba84486f9d9c29290dfd65fe
 
 ### Location
 

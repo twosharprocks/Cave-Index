@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Goa Kakaha"
   - "Kakaha Cave"
+id: "ci-3a6ceb300c1048889dd7de74668d797e"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
 state: "South East Sulawesi"
@@ -21,6 +22,30 @@ tags:
 status: seed
 created: 2025-07-26
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Kakaha
@@ -31,6 +56,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Goa Kakaha; Kakaha Cave
+- **ID:** ci-3a6ceb300c1048889dd7de74668d797e
 
 ### Location
 

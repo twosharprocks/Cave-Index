@@ -40,6 +40,32 @@ tags:
 status: seed
 created: 2026-04-09
 updated: 2026-10-13
+id: "ci-6c2ebb1c2eaf4ee8adcb3436b547d41e"
+aliases: []
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Ewens Ponds - 5L159-161

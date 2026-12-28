@@ -2,6 +2,8 @@
 title: "Small Sea Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-95b93de860244cdca3bfd78ade51c9d6"
 region: "[[Italy]]"
 state: "Sardegna"
 suburb: "Carloforte"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Small Sea Cave
@@ -33,6 +59,7 @@ Italian Sea Cave identified in Turkish Journal of Zoology paper
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-95b93de860244cdca3bfd78ade51c9d6
 
 ### Location
 

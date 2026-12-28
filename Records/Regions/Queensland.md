@@ -1,12 +1,38 @@
 ---
 title: "Queensland"
 catalog-type: "region"
+aliases: []
+id: "ci-dba893914cf2439babab9613a5c46d1e"
 region: "[[Australia]]"
 tags:
   - caving
 status: seed
 created: 2026-06-19
 updated: 2026-09-11
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Queensland
@@ -24,6 +50,10 @@ updated: 2026-09-11
 	* [Cammoo Caves](../Queensland/Cammoo%20Caves.md) (100m elevation)
 
 ## Details
+
+### Identification
+
+- **ID:** ci-dba893914cf2439babab9613a5c46d1e
 
 ### Location
 

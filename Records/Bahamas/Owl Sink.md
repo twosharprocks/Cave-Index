@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Sinkhole"
 aliases:
   - "Owl Hole"
+id: "ci-c1a0ae4e5ab04379ba38d5580b2f4f45"
 region: "[[Bahamas]]"
 state: "Abaco"
 suburb: "Abaco"
@@ -19,6 +20,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Owl Sink
@@ -29,6 +54,7 @@ updated: 2026-10-13
 
 - **Feature type:** Sinkhole
 - **Aliases:** Owl Hole
+- **ID:** ci-c1a0ae4e5ab04379ba38d5580b2f4f45
 
 ### Location
 

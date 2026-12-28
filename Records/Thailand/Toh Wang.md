@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Tham To Wang"
   - "Tham Toh Wang"
+id: "ci-56dc1a8ed59541c59d455e4b5dd6c041"
 region: "[[Thailand]]"
 sub-region: "Satun"
 verification: "researched"
@@ -13,6 +14,30 @@ tags:
 status: "seed"
 created: "2026-10-22"
 updated: "2026-10-27"
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Toh Wang
@@ -31,6 +56,7 @@ Mikko Paasi's first-person account describes exploration of submerged passages i
 
 - **Feature type:** Cave
 - **Aliases:** Tham To Wang; Tham Toh Wang
+- **ID:** ci-56dc1a8ed59541c59d455e4b5dd6c041
 
 ### Location
 

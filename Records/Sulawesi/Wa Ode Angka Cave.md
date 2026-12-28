@@ -2,6 +2,8 @@
 title: "Wa Ode Angka Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-1b048f66546b4084a36073245a518b46"
 reference: "Likely mismark"
 region: "[[Indonesia]]"
 sub-region: "[[Sulawesi]]"
@@ -20,6 +22,30 @@ tags:
 status: seed
 created: 2025-09-15
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Wa Ode Angka Cave
@@ -29,6 +55,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-1b048f66546b4084a36073245a518b46
 - **Reference:** Likely mismark
 
 ### Location

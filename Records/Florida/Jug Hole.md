@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Jug Spring"
+id: "ci-d3cf80efbd6740a386b7170feb3bc22f"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 suburb: "Columbia County"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Jug Hole
@@ -32,6 +57,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Jug Spring
+- **ID:** ci-d3cf80efbd6740a386b7170feb3bc22f
 
 ### Location
 

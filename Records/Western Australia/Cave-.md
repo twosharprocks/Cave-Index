@@ -1,6 +1,8 @@
 ---
 title: "Cave-"
 catalog-type: "cave"
+aliases: []
+id: "ci-ab251d619d5f45899c9c772b0ba4d52c"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 suburb: "Warradarge"
@@ -14,6 +16,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cave-
@@ -23,6 +49,10 @@ updated: 2026-10-13
 Cave identified while adding "[Little Three Springs](Little%20Three%20Springs.md)"
 
 ## Details
+
+### Identification
+
+- **ID:** ci-ab251d619d5f45899c9c772b0ba4d52c
 
 ### Location
 

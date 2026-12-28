@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "River Cave"
   - "Grotte di Frasassi"
+id: "ci-d315c4aec5754683847ba56d4f95d026"
 system_name: "Vento-Fiume"
 region: "[[Italy]]"
 state: "Puglia"
@@ -23,6 +24,30 @@ tags:
 status: seed
 created: 2024-07-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta del Fiume
@@ -33,6 +58,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** River Cave; Grotte di Frasassi
+- **ID:** ci-d315c4aec5754683847ba56d4f95d026
 - **System name:** Vento-Fiume
 
 ### Location

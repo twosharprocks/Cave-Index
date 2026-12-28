@@ -5,6 +5,7 @@ feature_type: "Cave"
 aliases:
   - "Bear Cave of Nava's Bridge"
   - "Cave of the Poggio"
+id: "ci-666acc0d586c4e07a5ca7e29806f30f4"
 reference: "118 Pi/CN"
 region: "[[Italy]]"
 state: "Piedmont"
@@ -33,6 +34,30 @@ tags:
 status: seed
 created: 2025-06-29
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Grotta dell'Orso di Ponte di Nava
@@ -52,6 +77,7 @@ From a hydrogeological point of view, the cavity is crossed by an important stre
 
 - **Feature type:** Cave
 - **Aliases:** Bear Cave of Nava's Bridge; Cave of the Poggio
+- **ID:** ci-666acc0d586c4e07a5ca7e29806f30f4
 - **Reference:** 118 Pi/CN
 
 ### Location

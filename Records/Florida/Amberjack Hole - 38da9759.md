@@ -2,6 +2,8 @@
 title: "Amberjack Hole - 38da9759"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-8e195dd084ec4146b062e1a8161ba40c"
 region: "[[United States]]"
 sub-region: "[[Florida]]"
 latitude: 27.39670000000001
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-12-11
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Amberjack Hole - 38da9759
@@ -37,6 +63,7 @@ As part of a three-year study, a group of scientists set out in May and Septembe
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-8e195dd084ec4146b062e1a8161ba40c
 
 ### Location
 

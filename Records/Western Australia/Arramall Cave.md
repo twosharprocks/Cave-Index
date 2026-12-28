@@ -2,6 +2,8 @@
 title: "Arramall Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-e7ac0e09636e4de69f7a38a836b5e5f4"
 system_name: "Lake Arramell"
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-07-02
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Arramall Cave
@@ -29,6 +55,7 @@ Location from Arrowsmith Hydrogen Project Assessment paper
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-e7ac0e09636e4de69f7a38a836b5e5f4
 - **System name:** Lake Arramell
 
 ### Location

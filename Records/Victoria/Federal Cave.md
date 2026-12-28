@@ -2,6 +2,8 @@
 title: "Federal Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-b3867cda67f7463db4a6f268f7167db1"
 system_name: "[[Buchan Caves]]"
 region: "[[Australia]]"
 sub-region: "[[Victoria]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-04-16
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Federal Cave
@@ -31,6 +57,7 @@ Federal Cave in the [Buchan Caves](Buchan%20Caves.md) Reserve was originally dev
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-b3867cda67f7463db4a6f268f7167db1
 - **System name:** Buchan Caves
 
 ### Location

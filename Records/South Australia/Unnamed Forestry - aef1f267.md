@@ -2,6 +2,8 @@
 title: "Unnamed Forestry - aef1f267"
 catalog-type: "cave"
 feature_type: "SolutionTube"
+aliases: []
+id: "ci-17ca075aa4be41669e7c8d41847f1006"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Caveton"
@@ -18,6 +20,30 @@ tags:
 status: seed
 created: 2023-07-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: solution_tube
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed Forestry - aef1f267
@@ -31,6 +57,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Solution Tube
+- **ID:** ci-17ca075aa4be41669e7c8d41847f1006
 
 ### Location
 

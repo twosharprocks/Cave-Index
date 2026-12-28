@@ -2,6 +2,8 @@
 title: "Quarry Lake"
 catalog-type: "cave"
 feature_type: "Sinkhole"
+aliases: []
+id: "ci-59abfe78d47a41b486106484fb675308"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Adelaide"
@@ -17,6 +19,30 @@ tags:
 status: seed
 created: 2023-06-28
 updated: 2026-10-13
+schema_version: 1
+entity_type: sinkhole
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Quarry Lake
@@ -30,6 +56,7 @@ Site mentioned by Ryan K and Nino B multiple times.
 ### Identification
 
 - **Feature type:** Sinkhole
+- **ID:** ci-59abfe78d47a41b486106484fb675308
 
 ### Location
 

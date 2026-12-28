@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "Cave"
 aliases:
   - "Donkeys' Cave"
+id: "ci-964bd03be4504b53bdc4c41959b9b667"
 region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Felanitx"
@@ -18,6 +19,30 @@ tags:
 status: seed
 created: 2023-08-10
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Cova dets Ases
@@ -28,6 +53,7 @@ updated: 2026-10-13
 
 - **Feature type:** Cave
 - **Aliases:** Donkeys' Cave
+- **ID:** ci-964bd03be4504b53bdc4c41959b9b667
 
 ### Location
 

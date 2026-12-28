@@ -2,6 +2,8 @@
 title: "Utopia"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-151a396fe08346b4b52317b32e96d5ab"
 system_name: "Supramonte"
 region: "[[Italy]]"
 state: "Sardegna"
@@ -28,6 +30,30 @@ tags:
 status: seed
 created: 2023-06-30
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Utopia
@@ -37,6 +63,7 @@ updated: 2026-10-13
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-151a396fe08346b4b52317b32e96d5ab
 - **System name:** Supramonte
 
 ### Location

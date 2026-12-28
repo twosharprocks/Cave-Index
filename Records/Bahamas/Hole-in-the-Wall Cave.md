@@ -2,6 +2,8 @@
 title: "Hole-in-the-Wall Cave"
 catalog-type: "cave"
 feature_type: "Cave"
+aliases: []
+id: "ci-f875562ee8de464588ae89fa32df146f"
 region: "[[Bahamas]]"
 state: "Abaco"
 address: "Abaco, BHS"
@@ -19,6 +21,30 @@ tags:
 status: seed
 created: 2023-07-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Hole-in-the-Wall Cave
@@ -32,6 +58,7 @@ Location
 ### Identification
 
 - **Feature type:** Cave
+- **ID:** ci-f875562ee8de464588ae89fa32df146f
 
 ### Location
 

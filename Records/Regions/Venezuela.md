@@ -1,6 +1,8 @@
 ---
 title: "Venezuela"
 catalog-type: "region"
+aliases: []
+id: "ci-1aa17f641a8944f0822cfd9b67d15c61"
 region: "[[South America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/venezuela
 tags:
@@ -8,11 +10,39 @@ tags:
 status: seed
 created: 2026-06-19
 updated: 2026-10-22
+schema_version: 1
+entity_type: region
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Venezuela
 
 ## Details
+
+### Identification
+
+- **ID:** ci-1aa17f641a8944f0822cfd9b67d15c61
 
 ### Location
 

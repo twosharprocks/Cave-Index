@@ -2,6 +2,8 @@
 title: "Unnamed - 8ea65ce8"
 catalog-type: "cave"
 feature_type: "Depression"
+aliases: []
+id: "ci-c55f47f6f6984018a8146b26359ae65b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
 suburb: "Tantanoola"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2024-03-22
 updated: 2026-10-13
+schema_version: 1
+entity_type: depression
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: []
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 8ea65ce8
@@ -29,6 +55,7 @@ large depression wirh 45 deg bank to one side that has rocky outcrops.  one poss
 ### Identification
 
 - **Feature type:** Depression
+- **ID:** ci-c55f47f6f6984018a8146b26359ae65b
 
 ### Location
 

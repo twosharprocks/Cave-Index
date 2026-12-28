@@ -4,6 +4,7 @@ catalog-type: "cave"
 feature_type: "RockyOutcrop"
 aliases:
   - "One Fourty Four"
+id: "ci-3131be47ac994f408c561e424e8f11be"
 reference: "L0144b"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -22,6 +23,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: outcrop
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Sheathers B
@@ -36,6 +61,7 @@ Collapse - part of Sheathers but no obvious entrance
 
 - **Feature type:** Rocky Outcrop
 - **Aliases:** One Fourty Four
+- **ID:** ci-3131be47ac994f408c561e424e8f11be
 - **Reference:** L0144b
 
 ### Location

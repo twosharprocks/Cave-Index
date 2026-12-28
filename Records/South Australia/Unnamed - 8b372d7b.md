@@ -1,6 +1,8 @@
 ---
 title: "Unnamed - 8b372d7b"
 catalog-type: "cave"
+aliases: []
+id: "ci-ada6a3e803174ccfa915049b094be8c2"
 reference: "L666"
 region: "[[Australia]]"
 sub-region: "[[South Australia]]"
@@ -16,6 +18,30 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-10-13
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#Details]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Unnamed - 8b372d7b
@@ -28,6 +54,7 @@ From Kevin Mott's file
 
 ### Identification
 
+- **ID:** ci-ada6a3e803174ccfa915049b094be8c2
 - **Reference:** L666
 
 ### Location

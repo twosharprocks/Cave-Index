@@ -4,6 +4,7 @@ catalog-type: "cave"
 aliases:
   - "Tok Sheikh"
   - "Gua Tok Sheikh"
+id: "ci-0c4e352191c640e8b5c577a3403c3bf9"
 region: "[[Malaysia]]"
 verification: "researched"
 tags:
@@ -11,6 +12,30 @@ tags:
 status: seed
 created: 2026-10-24
 updated: 2026-10-24
+schema_version: 1
+entity_type: unclassified
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of:
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Gua Tok Sheik
@@ -28,6 +53,7 @@ Grotto Map lists it as Gua 9 and attributes its description to the Malaysia–Sw
 ### Identification
 
 - **Aliases:** Tok Sheikh; Gua Tok Sheikh
+- **ID:** ci-0c4e352191c640e8b5c577a3403c3bf9
 
 ### Location
 

@@ -33,6 +33,31 @@ tags:
 status: seed
 created: 2023-02-04
 updated: 2026-11-15
+id: "ci-edea480b7e0f45c3a672c995957119a5"
+schema_version: 1
+entity_type: underground_cavity
+identifiers:
+  asf:
+  grottocenter_cave:
+  grottocenter_entrance:
+  divers_atlas:
+relationships:
+  part_of: "[[Englebrecht's Cave - 5L19-20]]"
+  components: []
+  entrances: []
+  related_systems: []
+provenance:
+  contributor:
+  sources: ["[[#References]]", "[[#Source notes]]"]
+  verified_date:
+permissions:
+  licence:
+  location_disclosure: withhold
+  redistribution: hold
+experiences:
+  surveys: []
+  models: []
+  speleonaut: []
 ---
 
 # Englebrecht's East
