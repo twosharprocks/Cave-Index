@@ -175,7 +175,7 @@ Region Kapantareh
 
 ## Trips
 
-- [Trip - Sulawesi - 2025 Aug](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Sulawesi%20-%202025%20Aug.md)
+- [Trip - Sulawesi - 2025 Aug](https://github.com/twosharprocks/Digital-Garden/blob/1777335a954af593e4364840211192f0c67a9914/content/posts/Trip%20-%20Sulawesi%20-%202025%20Aug.md)
 ---
 
 ## Source notes

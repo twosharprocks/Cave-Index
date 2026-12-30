@@ -123,4 +123,4 @@ Previous studies have stated that "this section was affected by the former inten
 
 ## Trips
 
-- [Trip - Akiyoshidai - 2026 May](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Akiyoshidai%20-%202026%20May.md)
+- [Trip - Akiyoshidai - 2026 May](https://github.com/twosharprocks/Digital-Garden/blob/1777335a954af593e4364840211192f0c67a9914/content/posts/Trip%20-%20Akiyoshidai%20-%202026%20May.md)

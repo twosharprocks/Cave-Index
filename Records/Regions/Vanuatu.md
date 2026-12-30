@@ -122,5 +122,5 @@ Vanuatu offers **year-round diving**, but the **dry season** from **October to M
 
 ## References
 
-- [Script - Cave Finder - Vanuatu](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Script%20-%20Cave%20Finder%20-%20Vanuatu.md)
+- [Script - Cave Finder - Vanuatu](https://github.com/twosharprocks/Digital-Garden/blob/1777335a954af593e4364840211192f0c67a9914/content/posts/Script%20-%20Cave%20Finder%20-%20Vanuatu.md)
 - [I Explored the Islands of Vanuatu – Here’s Why it Should be on Your 2025 Bucket List](https://weareexplorers.co/vanuatu-2025-bucket-list/)

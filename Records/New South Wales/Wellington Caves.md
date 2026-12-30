@@ -50,7 +50,7 @@ experiences:
 Tourist Caves
 
 ### About
-[Trip - Wellington Caves - 2025 Sept](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Wellington%20Caves%20-%202025%20Sept.md)
+[Trip - Wellington Caves - 2025 Sept](https://github.com/twosharprocks/Digital-Garden/blob/1777335a954af593e4364840211192f0c67a9914/content/posts/Trip%20-%20Wellington%20Caves%20-%202025%20Sept.md)
 
 Accommodation
 - [Booking Cabins & Campsites](https://bookingsau.newbook.cloud/wellingtoncaves/index.php?place_booking&rand=12917)
